@@ -13,9 +13,10 @@ Home shows a numbered path. Each lesson depends on the one before it:
 | 1 | وضو (Wudu) | Needed before every namaz |
 | 2 | غسل (Ghusl) | Complete purity, needed in some situations |
 | 3 | نماز (Namaz) | Uses the wudu; teaches Sana, Fatiha, Tashahhud, Durood, and other duas |
-| 4 | نمازِ جنازہ (Janaza) | Builds on namaz: 4 takbeers, no ruku or sajdah |
-| 5 | عید کی نماز (Eid) | Builds on namaz: extra takbeers |
-| 6 | دعائیں اور کلمے | Library: memorise every dua and kalima by voice |
+| 4 | میت کا غسل (Ghusl-e-Mayyit) | Builds on ghusl; comes before the funeral prayer, with the kafan |
+| 5 | نمازِ جنازہ (Janaza) | Builds on namaz: 4 takbeers, no ruku or sajdah |
+| 6 | عید کی نماز (Eid) | Builds on namaz: extra takbeers |
+| 7 | تسبیح / دعائیں اور کلمے | Library: memorise every dua and kalima by voice |
 
 Order comes from `topic.order` in `topics.json`. The first unfinished lesson shows the badge
 "یہاں سے شروع کریں" (start here) or "جاری رکھیں" (continue).
@@ -24,7 +25,7 @@ Order comes from `topic.order` in `topics.json`. The first unfinished lesson sho
 
 ```mermaid
 flowchart TD
-    H[Home<br/>بسم اللہ header · voice banner · learning path 1→5] -->|tap lesson card| T
+    H[Home<br/>بسم اللہ header · voice banner · learning path 1→6] -->|tap lesson card| T
     H -->|دعائیں یاد کریں| L[Dua list<br/>category chips · ✓ badges]
     T[Lesson / step player<br/>tabs: طریقہ · مسائل و معلومات] -->|swipe or پچھلا / اگلا| T
     T -->|خودکار| A((Auto-play:<br/>recite → wait → next step))
@@ -42,8 +43,9 @@ Routes: `home`, `topic/{id}`, `duas`, `dua/{id}` (opens on the full view), `memo
 Home ─┬─ 1 Wudu ─┐
       ├─ 2 Ghusl │   Step player  ──▶ Dua detail ─▶ Memorise ─▶ Self-test
       ├─ 3 Namaz ├──▶ (pager)      ──▶ مسائل tab ──▶ Next lesson
-      ├─ 4 Janaza│
-      ├─ 5 Eid ──┘
+      ├─ 4 Ghusl-e-Mayyit
+      ├─ 5 Janaza│
+      ├─ 6 Eid ──┘
       └─ Duas & Kalimas library ──▶ Dua detail …
 ```
 

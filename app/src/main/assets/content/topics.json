@@ -631,8 +631,174 @@
       "source": "Sahih al-Bukhari 757 (hadith of the man who prayed badly), 828, 831, 834; Sahih Muslim 390, 402, 498, 772; Sunan Abi Dawud 775; Jami at-Tirmidhi 243; Nur al-Idah (Kitab al-Salah); Bahishti Zewar (Hissa 2); Darul Ifta Deoband and Banuri Town fatawa on women's salah"
     },
     {
-      "id": "namaz_janaza",
+      "id": "ghusl_mayyit",
       "order": 4,
+      "titleUr": "میت کا غسل",
+      "titleEn": "Ghusl-e-Mayyit (washing the deceased)",
+      "subtitleUr": "فقہ حنفی کے مطابق مسنون طریقہ اور کفن",
+      "introUr": "مسلمان میت کو غسل دینا فرضِ کفایہ ہے، یعنی کچھ لوگ ادا کر دیں تو سب کی طرف سے ادا ہو جاتا ہے۔ غسل نرمی اور پردے کے ساتھ دیا جائے، جیسے زندہ انسان کو تکلیف نہ ہو۔ یہ طریقہ سیکھ لینا بڑے ثواب کا کام ہے۔",
+      "steps": [
+        {
+          "titleUr": "نیت اور تیاری",
+          "titleEn": "Intention and preparation",
+          "pose": "niyyah",
+          "instructionUr": "غسل دینے والا پاک اور با وضو ہو۔ تختے کو تین، پانچ یا سات بار لوبان یا اگربتی کی دھونی دیں۔ نیم گرم پانی تیار کریں — بیری کے پتے ڈال کر ابلا ہوا ہو تو بہتر — اور ایک برتن میں کافور ملا پانی الگ رکھیں۔",
+          "instructionEn": "The washer should be clean and in wudu. Perfume the plank with incense an odd number of times. Prepare lukewarm water (ideally boiled with lote/beri leaves) and separate water mixed with camphor.",
+          "duaIds": [
+            "ghusl_mayyit_niyyah"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "میت کو تختے پر لٹانا",
+          "titleEn": "Lay the deceased on the plank",
+          "pose": "mayyit",
+          "instructionUr": "میت کو تختے پر چت لٹائیں۔ ناف سے گھٹنوں تک موٹا کپڑا ڈال دیں، پھر اس کپڑے کے نیچے سے میت کے کپڑے اتاریں۔ ستر کسی صورت نہ کھلے اور نہ اسے دیکھا جائے۔",
+          "instructionEn": "Lay the body on its back. Cover it from navel to knees with a thick cloth, then remove the clothes from under the cover. The satr must never be exposed or looked at.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "استنجا کرانا",
+          "titleEn": "Wash the private parts",
+          "pose": "mayyit",
+          "instructionUr": "بسم اللہ پڑھ کر بائیں ہاتھ پر دستانہ یا کپڑا لپیٹیں اور کپڑے کے نیچے سے، بغیر دیکھے اور بغیر براہِ راست ہاتھ لگائے، استنجے کی جگہ پانی سے دھو دیں۔",
+          "instructionEn": "Say Bismillah, wrap a glove or cloth on the left hand, and wash the private parts with water under the cover without looking or touching directly.",
+          "duaIds": [
+            "tasmiya"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "وضو کرانا",
+          "titleEn": "Perform wudu for the deceased",
+          "pose": "mayyit_wash",
+          "instructionUr": "نماز والا وضو کرائیں، مگر میت کے پہلے ہاتھ نہ دھوئیں اور نہ کلی کرائیں نہ ناک میں پانی ڈالیں؛ چہرے سے شروع کریں۔ گیلی روئی سے دانت، مسوڑھے اور نتھنے صاف کر سکتے ہیں۔ پانی اندر نہ جائے اس لیے ناک، منہ اور کانوں میں روئی رکھ دیں۔ پھر کہنیوں سمیت بازو، سر کا مسح اور پاؤں دھوئیں۔",
+          "instructionEn": "Give wudu as for prayer, but start with the face: do not wash the hands first, rinse the mouth or put water in the nose. Wet cotton may clean the teeth, gums and nostrils; place cotton in the nose, mouth and ears. Then wash the arms, wipe the head and wash the feet.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "سر اور داڑھی دھونا",
+          "titleEn": "Wash the head and beard",
+          "pose": "mayyit_wash",
+          "instructionUr": "سر اور داڑھی (اگر ہو) کو صابن یا گلِ خیرو سے اچھی طرح دھوئیں۔",
+          "instructionEn": "Wash the hair and beard well with soap or khatmi (gul-e-khairu).",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "بائیں کروٹ — دایاں حصہ",
+          "titleEn": "Left side down — wash the right side",
+          "pose": "mayyit_wash",
+          "instructionUr": "میت کو بائیں کروٹ لٹائیں اور بیری والا نیم گرم پانی سر سے پاؤں تک دائیں حصے پر اتنا بہائیں کہ نیچے تختے والی جانب تک پہنچ جائے۔",
+          "instructionEn": "Turn the body onto its left side and pour the lukewarm beri water over the right side from head to feet until it reaches the underside.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "دائیں کروٹ — بایاں حصہ",
+          "titleEn": "Right side down — wash the left side",
+          "pose": "mayyit_wash",
+          "instructionUr": "پھر دائیں کروٹ لٹا کر اسی طرح سر سے پاؤں تک بائیں حصے پر پانی بہائیں۔",
+          "instructionEn": "Then turn it onto its right side and pour water over the left side in the same way.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "پیٹ پر ہاتھ پھیرنا",
+          "titleEn": "Gently press the stomach",
+          "pose": "mayyit",
+          "instructionUr": "میت کو سہارا دے کر ذرا بٹھانے کے قریب کریں اور پیٹ پر اوپر سے نیچے کی طرف آہستہ آہستہ ہاتھ پھیریں۔ اگر کچھ نکلے تو صرف اسے دھو دیں؛ وضو یا غسل دوبارہ کرانے کی ضرورت نہیں۔",
+          "instructionEn": "Support the body in a half-sitting position and gently stroke the stomach downwards. If anything comes out, just wash it away; wudu or ghusl does not need repeating.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "کافور کا پانی",
+          "titleEn": "Camphor water",
+          "pose": "mayyit_wash",
+          "instructionUr": "پھر بائیں کروٹ لٹا کر کافور ملا پانی سر سے پاؤں تک پورے جسم پر بہائیں۔",
+          "instructionEn": "Then turn it onto the left side and pour the camphor water over the whole body from head to feet.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "خشک کرنا اور خوشبو",
+          "titleEn": "Dry and perfume",
+          "pose": "mayyit",
+          "instructionUr": "صاف کپڑے سے جسم آہستہ سے خشک کریں۔ سر اور داڑھی پر خوشبو (مرد کو زعفران والی نہیں) لگائیں، اور سجدے کی جگہوں — پیشانی، ناک، دونوں ہتھیلیوں، گھٹنوں اور پاؤں — پر کافور لگائیں۔ بالوں میں کنگھی نہ کریں اور ناخن یا بال نہ کاٹیں۔",
+          "instructionEn": "Dry the body gently with a clean towel. Apply perfume to the head and beard (not saffron for men) and camphor to the places of sajdah: forehead, nose, palms, knees and feet. Do not comb the hair or cut nails or hair.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "کفن پہنانا",
+          "titleEn": "Shroud in the kafan",
+          "pose": "none",
+          "instructionUr": "اب میت کو مسنون کفن پہنائیں — مرد کے لیے تین کپڑے اور عورت کے لیے پانچ۔ تفصیل \"مسائل و معلومات\" میں جدول میں دیکھیں۔ اس کے بعد نمازِ جنازہ ادا کی جاتی ہے۔",
+          "instructionEn": "Now shroud the body in the sunnah kafan: three cloths for a man, five for a woman (see the table in the notes tab). Then the funeral prayer is offered.",
+          "duaIds": [],
+          "repeatUr": ""
+        }
+      ],
+      "notesUr": [
+        "میت کو غسل دینا فرضِ کفایہ ہے۔ پورے جسم پر ایک بار پانی بہانا فرض ہے اور تین بار بہانا سنت ہے۔",
+        "مرد کو مرد اور عورت کو عورت غسل دے۔ بیوی اپنے شوہر کو غسل دے سکتی ہے، لیکن فقہ حنفی میں شوہر اپنی بیوی کو غسل نہیں دے سکتا (البتہ چہرہ دیکھ سکتا ہے)۔ چھوٹے بچے یا بچی کو مرد یا عورت کوئی بھی غسل دے سکتا ہے۔",
+        "بہتر ہے کہ غسل وہ قریبی رشتہ دار دے جو مسائل جانتا ہو اور پرہیزگار ہو۔ ورنہ کوئی بھی دیانت دار شخص دے۔",
+        "غسل کے دوران میت میں کوئی عیب نظر آئے تو کسی کو نہ بتائیں۔ حدیث میں ہے کہ جو میت کو غسل دے اور اس کا عیب چھپائے، اللہ تعالیٰ اسے بہت زیادہ بخشش عطا فرماتا ہے۔ (المستدرک للحاکم)",
+        "ستر یعنی ناف سے گھٹنوں تک کا حصہ ہر وقت ڈھکا رہے۔ غسل کی جگہ پردے والی ہو اور وہاں صرف ضرورت کے لوگ موجود ہوں۔",
+        "پانی نیم گرم ہو، نہ بہت گرم نہ ٹھنڈا۔ اگر پانی میسر نہ ہو تو میت کو تیمم کرایا جائے۔",
+        "میدانِ جنگ میں شہید ہونے والے کو غسل نہیں دیا جاتا؛ اسے اس کے کپڑوں میں دفن کیا جاتا ہے۔ (صحیح بخاری)",
+        "غسل دینے والے کے لیے بعد میں خود غسل کر لینا مستحب ہے۔ (سنن ابی داؤد)",
+        "کفن سفید اور سادہ ہو۔ مرد کو ریشمی کفن نہ دیا جائے۔ عورت کے بال دو حصے کر کے سینے پر سینہ بند کے نیچے رکھے جائیں۔",
+        "یہ خلاصہ ہے؛ عملی طور پر پہلی بار غسل دیتے وقت کسی تجربہ کار شخص یا مقامی عالم کی رہنمائی ضرور لیں۔"
+      ],
+      "table": {
+        "headersUr": [
+          "کفن کا کپڑا",
+          "لمبائی / جگہ",
+          "مرد",
+          "عورت"
+        ],
+        "rows": [
+          [
+            "ازار (تہبند)",
+            "سر سے پاؤں تک",
+            "✓",
+            "✓"
+          ],
+          [
+            "قمیص / کفنی",
+            "گردن سے پاؤں تک، بغیر آستین",
+            "✓",
+            "✓"
+          ],
+          [
+            "لفافہ (بڑی چادر)",
+            "ازار سے ذرا لمبا، دونوں طرف باندھیں",
+            "✓",
+            "✓"
+          ],
+          [
+            "سینہ بند",
+            "بغلوں سے رانوں تک",
+            "—",
+            "✓"
+          ],
+          [
+            "اوڑھنی (سر بند)",
+            "سر اور بالوں پر، تقریباً تین ہاتھ",
+            "—",
+            "✓"
+          ]
+        ]
+      },
+      "source": "Sahih al-Bukhari 1253, 1255, 1343 and Sahih Muslim 939 (washing with water and lote leaves, odd times, starting from the right and the places of wudu, camphor in the last wash); Sunan Abi Dawud 3161; al-Mustadrak al-Hakim (concealing faults); Bahishti Zewar; Nur al-Idah; al-Hidayah, Kitab al-Jana'iz."
+    },
+    {
+      "id": "namaz_janaza",
+      "order": 5,
       "titleUr": "نمازِ جنازہ کا طریقہ",
       "titleEn": "How to pray Salat al-Janaza",
       "subtitleUr": "چار تکبیروں والی نماز — حنفی طریقہ",
@@ -755,7 +921,7 @@
     },
     {
       "id": "eid_namaz",
-      "order": 5,
+      "order": 6,
       "titleUr": "نمازِ عید کا طریقہ",
       "titleEn": "How to pray Eid Salah",
       "subtitleUr": "دو رکعت، چھ زائد تکبیروں کے ساتھ — حنفی طریقہ",
@@ -1110,6 +1276,375 @@
       ],
       "table": null,
       "source": "Sahih al-Bukhari 953 (eating dates before Eid al-Fitr), 956, 986 (different route); Jami at-Tirmidhi 542; Sunan Abi Dawud 1153 (four takbeers like janaza, Abu Musa and Hudhayfah); Musannaf Ibn Abi Shaybah (Ibn Mas'ud's practice of takbeers and takbeer wording); al-Hidayah (Bab al-Idayn); Nur al-Idah; Bahishti Zewar"
+    },
+    {
+      "id": "roza",
+      "order": 7,
+      "titleUr": "روزہ",
+      "titleEn": "Roza (Fasting)",
+      "subtitleUr": "سحری سے افطار تک، تراویح اور شبِ قدر",
+      "introUr": "رمضان کے روزے ہر عاقل، بالغ اور تندرست مسلمان پر فرض ہیں۔ روزہ صبحِ صادق سے سورج غروب ہونے تک کھانے، پینے اور ازدواجی تعلق سے رکنے کا نام ہے، اور ساتھ زبان، آنکھ اور دل کو بھی گناہ سے بچانا ہے۔",
+      "steps": [
+        {
+          "titleUr": "نیت",
+          "titleEn": "Intention",
+          "pose": "niyyah",
+          "instructionUr": "روزے کی نیت دل کے ارادے کا نام ہے۔ زبان سے کہنا بہتر ہے مگر ضروری نہیں۔ رمضان کے روزے کی نیت رات سے لے کر اگلے دن نصف النہار (دوپہر سے کچھ پہلے) تک کی جا سکتی ہے، بشرطیکہ صبحِ صادق کے بعد کچھ کھایا پیا نہ ہو۔",
+          "instructionEn": "The intention is in the heart; saying it is good but not required. For Ramadan it can be made from the night until before midday, if nothing was eaten after dawn.",
+          "duaIds": [
+            "roza_niyyah"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "سحری",
+          "titleEn": "Sehri (pre-dawn meal)",
+          "pose": "sehri",
+          "instructionUr": "صبحِ صادق سے پہلے سحری کھائیں — یہ سنت ہے اور اس میں برکت ہے، چاہے چند لقمے یا پانی ہی ہو۔ سحری دیر سے (مگر وقت ختم ہونے سے پہلے) کھانا مستحب ہے۔ اذانِ فجر یا سحری کا وقت ختم ہوتے ہی کھانا پینا بند کر دیں۔",
+          "instructionEn": "Eat sehri before true dawn: it is sunnah and blessed, even a few bites or water. Delay it, but stop when the time ends.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دن بھر روزہ",
+          "titleEn": "Fasting through the day",
+          "pose": "stand",
+          "instructionUr": "صبحِ صادق سے غروبِ آفتاب تک کھانے، پینے اور ازدواجی تعلق سے رکے رہیں۔ جھوٹ، غیبت، گالی اور جھگڑے سے بچیں؛ نماز، تلاوت اور ذکر کا اہتمام کریں۔ بھول کر کھا پی لیا تو روزہ نہیں ٹوٹتا — یاد آتے ہی رک جائیں۔",
+          "instructionEn": "From dawn to sunset avoid food, drink and marital relations. Avoid lies, backbiting and quarrels; pray, recite and remember Allah. Eating by mistake does not break the fast — stop once you remember.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "افطار",
+          "titleEn": "Iftar (breaking the fast)",
+          "pose": "iftar",
+          "instructionUr": "سورج غروب ہوتے ہی جلدی افطار کریں — یہ سنت ہے۔ کھجور سے افطار کریں، نہ ہو تو پانی سے۔ افطار کے وقت دعا قبول ہوتی ہے۔",
+          "instructionEn": "Break the fast as soon as the sun sets — hastening is sunnah. Use dates, or water if none. Duas at iftar are accepted.",
+          "duaIds": [
+            "iftar_dua",
+            "iftar_dua_2"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "تراویح",
+          "titleEn": "Taraweeh",
+          "pose": "qiyam",
+          "instructionUr": "رمضان کی راتوں میں عشاء کے بعد بیس رکعت تراویح سنتِ مؤکدہ ہے (فقہ حنفی)، دو دو رکعت کر کے۔ ہر چار رکعت کے بعد کچھ دیر آرام (ترویحہ) کریں۔ پھر وتر پڑھیں۔",
+          "instructionEn": "In Ramadan nights, 20 rakat of taraweeh after Isha is sunnah mu'akkadah (Hanafi), in sets of two, resting after every four. Then pray witr.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "شبِ قدر",
+          "titleEn": "Laylat al-Qadr",
+          "pose": "dua",
+          "instructionUr": "رمضان کی آخری دس راتوں کی طاق راتوں (21، 23، 25، 27، 29) میں شبِ قدر تلاش کریں۔ یہ رات ہزار مہینوں سے بہتر ہے۔ نماز، تلاوت، ذکر اور دعا میں رات گزاریں۔",
+          "instructionEn": "Seek Laylat al-Qadr in the odd nights of the last ten (21, 23, 25, 27, 29). It is better than a thousand months: spend it in prayer, recitation, dhikr and dua.",
+          "duaIds": [
+            "laylatul_qadr_dua"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "صدقۂ فطر",
+          "titleEn": "Sadaqat al-Fitr",
+          "pose": "none",
+          "instructionUr": "عید الفطر کی نماز سے پہلے ہر صاحبِ نصاب مسلمان اپنی اور اپنے نابالغ بچوں کی طرف سے صدقۂ فطر ادا کرے۔ اس کی مقدار ہر سال مقامی علماء اعلان کرتے ہیں۔ رمضان میں ادا کر دینا بہتر ہے تاکہ غریب بھی عید منا سکیں۔",
+          "instructionEn": "Before the Eid al-Fitr prayer, every Muslim with nisab pays sadaqat al-fitr for themselves and their young children. Local scholars announce the amount each year; paying in Ramadan is better so the poor can celebrate too.",
+          "duaIds": [],
+          "repeatUr": ""
+        }
+      ],
+      "notesUr": [
+        "روزہ ٹوٹ جاتا ہے: جان بوجھ کر کھانا پینا، سگریٹ یا حقہ پینا، جان بوجھ کر منہ بھر قے کرنا، ازدواجی تعلق۔ ان سے روزہ ٹوٹے تو قضا لازم ہے۔",
+        "رمضان کا روزہ جان بوجھ کر کھا پی کر یا ازدواجی تعلق سے توڑا تو قضا کے ساتھ کفارہ بھی لازم ہے: مسلسل ساٹھ روزے رکھنا (فقہ حنفی)۔ تفصیل کے لیے عالم سے پوچھیں۔",
+        "روزہ نہیں ٹوٹتا: بھول کر کھانا پینا، خود بخود قے آ جانا، مسواک کرنا، سرمہ لگانا، غسل کرنا، خوشبو سونگھنا (دھواں یا بخور نہیں)، احتلام ہونا۔",
+        "مریض اور مسافر (48 میل یعنی تقریباً 78 کلومیٹر یا زیادہ کا سفر) کو روزہ چھوڑنے کی اجازت ہے؛ بعد میں قضا کریں۔ حاملہ یا دودھ پلانے والی عورت کو اپنی یا بچے کی صحت کا خطرہ ہو تو وہ بھی بعد میں قضا کرے۔",
+        "حیض اور نفاس کی حالت میں عورت روزہ نہ رکھے؛ بعد میں ان روزوں کی قضا کرے (نماز کی قضا نہیں)۔",
+        "بہت بوڑھا یا ایسا مریض جسے صحت کی امید نہ ہو، ہر روزے کے بدلے فدیہ دے — یعنی ایک صدقۂ فطر کے برابر۔",
+        "انجکشن، ڈرپ، انہیلر اور دوسری دواؤں کے بارے میں مسائل تفصیلی ہیں؛ اپنے مفتی سے پوچھیں۔",
+        "حدیث: جو ایمان اور ثواب کی امید سے رمضان کے روزے رکھے، اس کے پچھلے گناہ معاف کر دیے جاتے ہیں۔ (صحیح بخاری 38)"
+      ],
+      "table": null,
+      "source": "Sahih al-Bukhari 38, 1903, 1923, 1933, 1957, 2017; Sunan Abi Dawud 2356–2358; Jami' at-Tirmidhi 3513; al-Hidayah, Kitab al-Sawm; Bahishti Zewar."
+    },
+    {
+      "id": "umrah",
+      "order": 8,
+      "titleUr": "عمرہ",
+      "titleEn": "Umrah",
+      "subtitleUr": "احرام، طواف، سعی اور حلق — مرحلہ وار",
+      "introUr": "عمرہ زندگی میں ایک بار سنتِ مؤکدہ ہے اور سال میں کسی بھی وقت ادا کیا جا سکتا ہے (سوائے 9 سے 13 ذوالحجہ کے، جب مکروہ ہے)۔ اس کے چار کام ہیں: احرام، طواف، سعی، اور سر منڈوانا یا بال کٹوانا۔",
+      "steps": [
+        {
+          "titleUr": "احرام کی تیاری",
+          "titleEn": "Prepare for ihram",
+          "pose": "ihram",
+          "instructionUr": "ناخن اور غیر ضروری بال صاف کر لیں، غسل یا وضو کریں اور جسم پر خوشبو لگائیں (کپڑوں پر نہیں)۔ مرد دو سفید بغیر سلی چادریں پہنیں — ایک تہبند، ایک اوپر — اور ایسی چپل جس سے پاؤں کی اوپر والی ابھری ہڈی کھلی رہے۔ عورتیں عام پردے والا لباس پہنیں؛ ان کا چہرہ کھلا رہے مگر نقاب چہرے سے لگے بغیر کر سکتی ہیں۔",
+          "instructionEn": "Trim nails, take a bath or wudu and apply perfume to the body (not the cloth). Men wear two white unstitched sheets and sandals that leave the top of the foot bare. Women wear normal modest clothes with the face uncovered (a veil may hang without touching it).",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "احرام کے دو نفل",
+          "titleEn": "Two rakat of ihram",
+          "pose": "qiyam",
+          "instructionUr": "اگر مکروہ وقت نہ ہو تو سر ڈھانپ کر دو رکعت نفل پڑھیں (پہلی میں سورۃ الکافرون، دوسری میں سورۃ الاخلاص پڑھنا بہتر ہے)۔ پھر مرد سر کھول دیں۔",
+          "instructionEn": "If it is not a disliked time, pray two rakat with the head covered (Al-Kafirun then Al-Ikhlas is best). Then men uncover the head.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "نیت اور تلبیہ",
+          "titleEn": "Intention and talbiyah",
+          "pose": "ihram",
+          "instructionUr": "میقات سے پہلے عمرے کی نیت کریں اور تلبیہ پڑھیں۔ نیت کے ساتھ تلبیہ پڑھتے ہی احرام شروع ہو جاتا ہے اور اس کی پابندیاں لاگو ہو جاتی ہیں۔ مرد تلبیہ بلند آواز سے، عورتیں آہستہ پڑھیں، اور مکہ پہنچنے تک کثرت سے پڑھتے رہیں۔ پاکستان سے ہوائی جہاز سے جانے والوں کا میقات یلملم ہے؛ اس سے پہلے احرام باندھ لیں۔",
+          "instructionEn": "Before the miqat make the intention of Umrah and say the talbiyah: ihram begins and its rules apply. Men say it aloud, women softly, often until Makkah. For flights from Pakistan the miqat is Yalamlam — enter ihram before it.",
+          "duaIds": [
+            "umrah_niyyah",
+            "talbiyah"
+          ],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "مسجدِ حرام میں داخلہ",
+          "titleEn": "Enter Masjid al-Haram",
+          "pose": "arafat_dua",
+          "instructionUr": "دایاں پاؤں پہلے رکھ کر مسجد میں داخل ہونے کی دعا پڑھیں۔ کعبہ پر پہلی نظر پڑے تو تکبیر و تہلیل کہیں اور جو چاہیں دعا مانگیں۔ طواف شروع کرنے سے پہلے تلبیہ بند کر دیں۔",
+          "instructionEn": "Enter with the right foot and the dua for entering a mosque. On first seeing the Kaaba say takbeer and tahleel and make any dua. Stop the talbiyah before starting tawaf.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "طواف (سات چکر)",
+          "titleEn": "Tawaf — seven rounds",
+          "pose": "tawaf",
+          "instructionUr": "با وضو ہو کر حجرِ اسود کی سیدھ (سبز لائٹ) سے طواف شروع کریں۔ مرد اضطباع کریں (چادر دائیں بغل کے نیچے سے نکال کر دایاں کندھا کھلا رکھیں)۔ حجرِ اسود کی طرف ہاتھوں سے اشارہ کر کے بسم اللہ اللہ اکبر کہیں اور ہاتھ چوم لیں (استلام)۔ کعبہ کو بائیں ہاتھ رکھ کر سات چکر لگائیں؛ مرد پہلے تین چکروں میں رمل کریں (کندھے ہلا کر چھوٹے قدموں سے تیز چلنا)۔ ہر چکر حجرِ اسود پر ختم ہوتا ہے اور ہر چکر کے شروع میں استلام کریں۔ رکنِ یمانی اور حجرِ اسود کے درمیان ربنا آتنا پڑھیں؛ باقی چکر میں کوئی بھی دعا یا ذکر کریں۔",
+          "instructionEn": "In wudu, start at the line of the Black Stone (green light). Men uncover the right shoulder (idtiba). Point to the Black Stone saying Bismillah Allahu Akbar and kiss your hand (istilam). Walk seven rounds with the Kaaba on your left; men walk briskly (ramal) in the first three. Each round ends at the Black Stone; repeat istilam each time. Between the Yemeni Corner and the Black Stone recite Rabbana atina.",
+          "duaIds": [
+            "bismillah_allahu_akbar",
+            "rabbana_atina"
+          ],
+          "repeatUr": "۷ چکر"
+        },
+        {
+          "titleUr": "طواف کے دو نفل",
+          "titleEn": "Two rakat after tawaf",
+          "pose": "qiyam",
+          "instructionUr": "طواف کے بعد مرد کندھا ڈھانپ لیں اور ممکن ہو تو مقامِ ابراہیم کے پیچھے، ورنہ مسجد میں کہیں بھی، دو رکعت واجب الطواف پڑھیں۔ پھر خوب دعا کریں، ملتزم پر دعا مانگیں اگر بھیڑ نہ ہو، اور قبلہ رخ کھڑے ہو کر زمزم پیٹ بھر کر پئیں۔",
+          "instructionEn": "After tawaf men cover the shoulder and pray two wajib rakat behind Maqam Ibrahim if possible, otherwise anywhere in the mosque. Make dua (at the Multazam if not crowded) and drink Zamzam facing the Qibla.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "سعی — صفا سے مروہ (سات پھیرے)",
+          "titleEn": "Sa'i — Safa to Marwa, seven laps",
+          "pose": "sai",
+          "instructionUr": "صفا پر چڑھ کر آیت پڑھیں، کعبہ کی طرف رخ کر کے دعا کی طرح ہاتھ اٹھائیں اور تکبیر، تہلیل اور دعا کریں۔ پھر مروہ کی طرف چلیں؛ مرد سبز لائٹوں کے درمیان دوڑ کر (ہلکا تیز) چلیں۔ صفا سے مروہ ایک پھیرا اور مروہ سے صفا دوسرا — ساتواں پھیرا مروہ پر ختم ہوگا۔ سعی کے لیے وضو مستحب ہے، شرط نہیں۔",
+          "instructionEn": "Climb Safa, recite the ayah, face the Kaaba, raise the hands as in dua and say takbeer, tahleel and dua. Walk to Marwa; men jog between the green lights. Safa to Marwa is one lap, back is the second — the seventh ends at Marwa. Wudu is recommended, not required.",
+          "duaIds": [
+            "safa_marwa_ayah"
+          ],
+          "repeatUr": "۷ پھیرے"
+        },
+        {
+          "titleUr": "حلق یا قصر",
+          "titleEn": "Shave or trim the hair",
+          "pose": "none",
+          "instructionUr": "مرد پورا سر منڈوائیں (افضل) یا کم از کم چوتھائی سر کے بال انگلی کے پور (تقریباً ایک انچ) کے برابر کٹوائیں۔ عورتیں سر کے بالوں کی چوٹی کے سرے سے انگلی کے پور کے برابر بال کاٹیں۔ اس کے بعد احرام کی پابندیاں ختم ہو جاتی ہیں اور عمرہ مکمل ہو جاتا ہے۔ الحمدللہ!",
+          "instructionEn": "Men shave the head (best) or cut at least a fingertip-length (about an inch) from a quarter of the head. Women cut a fingertip-length from the ends of their hair. The ihram ends and the Umrah is complete. Alhamdulillah!",
+          "duaIds": [],
+          "repeatUr": ""
+        }
+      ],
+      "notesUr": [
+        "عمرے میں فرض: احرام (نیت اور تلبیہ) اور طواف۔ واجب: سعی اور حلق یا قصر۔",
+        "احرام کی پابندیاں — سب کے لیے: خوشبو لگانا، بال یا ناخن کاٹنا، شکار کرنا، ازدواجی تعلق اور اس کی باتیں، لڑائی جھگڑا۔ مردوں کے لیے مزید: سلا ہوا لباس پہننا، سر اور چہرہ ڈھانپنا، موزے یا پاؤں کی ابھری ہڈی ڈھانپنے والے جوتے۔ عورت کا چہرہ کپڑے سے نہ ڈھکے۔",
+        "احرام میں غسل کرنا، بغیر خوشبو کا صابن استعمال کرنا، چھتری، بیلٹ، گھڑی اور چشمہ استعمال کرنا جائز ہے۔",
+        "احرام کی کوئی پابندی ٹوٹ جائے تو اس کا کفارہ (دم یا صدقہ) لازم ہو سکتا ہے؛ فوراً کسی عالم سے پوچھیں۔",
+        "حیض والی عورت احرام باندھ سکتی ہے اور تلبیہ پڑھ سکتی ہے، لیکن پاک ہونے تک طواف نہ کرے۔",
+        "طواف میں وضو واجب ہے۔ طواف کے دوران وضو ٹوٹ جائے تو وضو کر کے باقی چکر پورے کریں۔",
+        "چکروں کی گنتی میں شک ہو تو کم والی گنتی مان کر پورا کریں۔",
+        "حدیث: ایک عمرہ دوسرے عمرے تک کے گناہوں کا کفارہ ہے۔ (صحیح بخاری 1773)"
+      ],
+      "table": null,
+      "source": "Sahih al-Bukhari 1549, 1613, 1773; Sahih Muslim 1184, 1218; Sunan Abi Dawud 1892; Quran 2:158, 2:201; al-Hidayah, Kitab al-Hajj; Mu'allim al-Hujjaj; Bahishti Zewar."
+    },
+    {
+      "id": "hajj",
+      "order": 9,
+      "titleUr": "حج",
+      "titleEn": "Hajj",
+      "subtitleUr": "حجِ تمتع — 8 سے 13 ذوالحجہ تک دن بہ دن",
+      "introUr": "حج اسلام کا پانچواں رکن ہے اور ہر اس عاقل، بالغ مسلمان پر زندگی میں ایک بار فرض ہے جو مالی اور جسمانی طور پر استطاعت رکھتا ہو۔ یہاں حجِ تمتع کا طریقہ ہے جو پاکستان سے جانے والے زیادہ تر حجاج کرتے ہیں: پہلے عمرہ، پھر 8 ذوالحجہ کو حج کا احرام۔",
+      "steps": [
+        {
+          "titleUr": "پہلے عمرہ",
+          "titleEn": "First, Umrah",
+          "pose": "tawaf",
+          "instructionUr": "حجِ تمتع میں حج کے مہینوں میں پہلے عمرہ کریں (طریقہ \"عمرہ\" سبق میں ہے)، پھر بال کٹوا کر احرام کھول دیں اور 8 ذوالحجہ تک مکہ میں عام حالت میں رہیں۔",
+          "instructionEn": "In Hajj Tamattu', first perform Umrah in the months of Hajj (see the Umrah lesson), leave ihram and stay in Makkah normally until 8 Dhul Hijjah.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "8 ذوالحجہ — حج کا احرام اور منیٰ",
+          "titleEn": "8th — Ihram for Hajj, go to Mina",
+          "pose": "ihram",
+          "instructionUr": "مکہ میں اپنی رہائش سے غسل کر کے احرام باندھیں، دو نفل پڑھیں، حج کی نیت کریں اور تلبیہ پڑھیں۔ پھر منیٰ جائیں اور وہاں ظہر، عصر، مغرب، عشاء اور 9 تاریخ کی فجر پڑھیں۔",
+          "instructionEn": "Put on ihram in Makkah, pray two rakat, make the intention of Hajj and say talbiyah. Go to Mina and pray Zuhr, Asr, Maghrib, Isha and the Fajr of the 9th there.",
+          "duaIds": [
+            "hajj_niyyah",
+            "talbiyah"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "9 ذوالحجہ — وقوفِ عرفات",
+          "titleEn": "9th — Standing at Arafat",
+          "pose": "arafat_dua",
+          "instructionUr": "سورج نکلنے کے بعد عرفات جائیں۔ زوال سے غروبِ آفتاب تک عرفات میں ٹھہرنا حج کا سب سے بڑا رکن ہے — اس کے بغیر حج نہیں ہوتا۔ کھڑے ہو کر، قبلہ رخ، ہاتھ اٹھا کر خوب دعا، توبہ، ذکر اور تلبیہ کریں۔ ظہر اور عصر اپنے خیمے میں اپنے اپنے وقت پر پڑھیں (فقہ حنفی میں دونوں کو جمع صرف مسجدِ نمرہ کے امام کے پیچھے کیا جاتا ہے)۔",
+          "instructionEn": "After sunrise go to Arafat. Staying there from midday to sunset is the greatest pillar of Hajj — without it there is no Hajj. Stand facing the Qibla, raise your hands, and make much dua, repentance, dhikr and talbiyah. In Hanafi fiqh, Zuhr and Asr are combined only behind the imam of Masjid Namirah; otherwise pray each in its time.",
+          "duaIds": [
+            "arafah_dua",
+            "talbiyah"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "9 کی رات — مزدلفہ",
+          "titleEn": "Night of the 9th — Muzdalifah",
+          "pose": "dua",
+          "instructionUr": "غروبِ آفتاب کے بعد مغرب پڑھے بغیر مزدلفہ جائیں۔ وہاں عشاء کے وقت مغرب اور عشاء ایک اذان اور ایک اقامت سے ملا کر پڑھیں۔ رات کھلے آسمان تلے گزاریں اور رمی کے لیے چنے کے دانے کے برابر کنکریاں چن لیں (49، یا احتیاطاً 70)۔ فجر کے بعد سورج نکلنے سے پہلے تک وقوفِ مزدلفہ واجب ہے۔",
+          "instructionEn": "After sunset go to Muzdalifah without praying Maghrib. There pray Maghrib and Isha together at Isha time with one adhan and one iqamah. Spend the night there and collect chickpea-sized pebbles (49, or 70 to be safe). Staying after Fajr until just before sunrise is wajib.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "10 ذوالحجہ — بڑے شیطان کی رمی",
+          "titleEn": "10th — Stone the big Jamrah",
+          "pose": "rami",
+          "instructionUr": "منیٰ واپس آ کر صرف جمرۂ عقبہ (بڑے شیطان) کو سات کنکریاں ایک ایک کر کے ماریں اور ہر کنکری کے ساتھ بسم اللہ اللہ اکبر کہیں۔ پہلی کنکری کے ساتھ تلبیہ بند کر دیں۔ مسنون وقت سورج نکلنے سے زوال تک ہے۔",
+          "instructionEn": "Back in Mina, throw seven pebbles one by one at Jamrat al-Aqabah (the big pillar), saying Bismillah Allahu Akbar with each. Stop the talbiyah with the first pebble. The sunnah time is from sunrise to midday.",
+          "duaIds": [
+            "bismillah_allahu_akbar"
+          ],
+          "repeatUr": "۷ کنکریاں"
+        },
+        {
+          "titleUr": "10 ذوالحجہ — قربانی",
+          "titleEn": "10th — Sacrifice",
+          "pose": "none",
+          "instructionUr": "حجِ تمتع اور قِران کرنے والے پر شکرانے کی قربانی واجب ہے (حجِ اِفراد والے پر مستحب)۔ فقہ حنفی میں ترتیب واجب ہے: پہلے رمی، پھر قربانی، پھر حلق۔ اپنی قربانی ہونے کی تصدیق کے بعد ہی سر منڈوائیں۔",
+          "instructionEn": "For Tamattu' and Qiran a sacrifice of thanks is wajib (recommended for Ifrad). In Hanafi fiqh the order is wajib: rami, then sacrifice, then shaving. Shave only after you are sure the sacrifice is done.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "10 ذوالحجہ — حلق یا قصر",
+          "titleEn": "10th — Shave or trim",
+          "pose": "none",
+          "instructionUr": "مرد سر منڈوائیں (افضل) یا کٹوائیں، عورتیں انگلی کے پور کے برابر بال کاٹیں۔ اب ازدواجی تعلق کے سوا احرام کی سب پابندیاں ختم ہو جاتی ہیں۔",
+          "instructionEn": "Men shave (best) or trim; women cut a fingertip-length. Now all ihram restrictions end except marital relations.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "طوافِ زیارت اور سعی",
+          "titleEn": "Tawaf al-Ziyarah and Sa'i",
+          "pose": "tawaf",
+          "instructionUr": "مکہ جا کر طوافِ زیارت کریں — یہ حج کا فرض ہے۔ بہتر ہے 10 کو، ورنہ 12 ذوالحجہ کے غروب سے پہلے تک۔ تمتع والے اس کے بعد حج کی سعی بھی کریں۔ اس طواف کے بعد ازدواجی تعلق بھی حلال ہو جاتا ہے۔ پھر منیٰ واپس آ جائیں۔",
+          "instructionEn": "Go to Makkah for Tawaf al-Ziyarah — a fard of Hajj — best on the 10th, otherwise before sunset on the 12th. Tamattu' pilgrims then perform the Sa'i of Hajj. After this tawaf marital relations become permitted. Return to Mina.",
+          "duaIds": [
+            "bismillah_allahu_akbar",
+            "rabbana_atina"
+          ],
+          "repeatUr": "۷ چکر"
+        },
+        {
+          "titleUr": "11 اور 12 ذوالحجہ — تینوں جمرات کی رمی",
+          "titleEn": "11th and 12th — Stone all three Jamarat",
+          "pose": "rami",
+          "instructionUr": "منیٰ میں راتیں گزاریں۔ ہر دن زوال کے بعد ترتیب سے تینوں جمرات کو سات سات کنکریاں ماریں: پہلے چھوٹا، پھر درمیانہ، پھر بڑا۔ چھوٹے اور درمیانے کے بعد ذرا ہٹ کر قبلہ رخ ہاتھ اٹھا کر دعا کریں؛ بڑے کے بعد نہ ٹھہریں۔ 12 کو غروب سے پہلے منیٰ سے نکل سکتے ہیں، ورنہ 13 کی رمی بھی واجب ہو جاتی ہے۔",
+          "instructionEn": "Spend the nights in Mina. Each day after midday throw seven pebbles at each pillar in order: small, middle, then big. After the small and middle ones step aside, face the Qibla and make dua; do not stop after the big one. You may leave Mina before sunset on the 12th; otherwise the 13th's rami becomes wajib.",
+          "duaIds": [
+            "bismillah_allahu_akbar"
+          ],
+          "repeatUr": "۳ × ۷ کنکریاں"
+        },
+        {
+          "titleUr": "طوافِ وداع",
+          "titleEn": "Farewell tawaf",
+          "pose": "tawaf",
+          "instructionUr": "مکہ سے روانگی سے پہلے آفاقی (میقات سے باہر رہنے والے) حاجی پر طوافِ وداع واجب ہے — اس میں رمل، اضطباع اور سعی نہیں۔ حیض والی عورت کو یہ معاف ہے۔ اللہ تعالیٰ آپ کا حج قبول فرمائے!",
+          "instructionEn": "Before leaving Makkah, pilgrims from outside the miqat must perform the farewell tawaf — no ramal, idtiba or sa'i. A menstruating woman is excused. May Allah accept your Hajj!",
+          "duaIds": [
+            "rabbana_atina"
+          ],
+          "repeatUr": "۷ چکر"
+        }
+      ],
+      "notesUr": [
+        "حج کے فرائض (فقہ حنفی): احرام، وقوفِ عرفات، طوافِ زیارت۔ ان میں سے کوئی رہ جائے تو حج نہیں ہوتا۔",
+        "حج کے واجبات: وقوفِ مزدلفہ، صفا و مروہ کی سعی، رمی، حلق یا قصر، تمتع اور قران میں قربانی، اور آفاقی کے لیے طوافِ وداع۔ کوئی واجب رہ جائے تو دم لازم ہوتا ہے۔",
+        "حج کی تین قسمیں: اِفراد (صرف حج)، قِران (عمرہ اور حج ایک ہی احرام میں)، تمتع (پہلے عمرہ، پھر الگ احرام سے حج)۔",
+        "احرام کی پابندیاں وہی ہیں جو عمرے کے سبق میں لکھی ہیں۔ کوئی پابندی ٹوٹ جائے یا واجب رہ جائے تو فوراً کسی عالم سے دم یا صدقے کا مسئلہ پوچھیں۔",
+        "فقہ حنفی میں عورت کے لیے حج کے سفر میں محرم کا ساتھ ہونا شرط ہے۔ سعودی حکومت کے موجودہ قوانین الگ ہو سکتے ہیں؛ اپنے مفتی سے رہنمائی لیں۔",
+        "بیمار، کمزور اور عورتیں بھیڑ سے بچنے کے لیے رمی رات کو بھی کر سکتی ہیں؛ معذور کی طرف سے نائب بھی رمی کر سکتا ہے۔ تفصیل اپنے گروپ کے عالم سے پوچھیں۔",
+        "مدینہ منورہ کی زیارت اور مسجدِ نبوی میں نماز بڑی فضیلت والا عمل ہے، لیکن حج کا حصہ نہیں۔",
+        "حدیث: جس نے اللہ کے لیے حج کیا اور فحش بات اور گناہ سے بچا، وہ ایسا لوٹتا ہے جیسے آج ہی ماں کے پیٹ سے پیدا ہوا ہو۔ (صحیح بخاری 1521)"
+      ],
+      "table": {
+        "headersUr": [
+          "تاریخ",
+          "جگہ",
+          "کام"
+        ],
+        "rows": [
+          [
+            "حج سے پہلے",
+            "مکہ",
+            "عمرہ، پھر احرام کھولنا (تمتع)"
+          ],
+          [
+            "8 ذوالحجہ",
+            "مکہ ← منیٰ",
+            "حج کا احرام، منیٰ میں پانچ نمازیں"
+          ],
+          [
+            "9 ذوالحجہ",
+            "عرفات ← مزدلفہ",
+            "وقوفِ عرفات (فرض)، مزدلفہ میں مغرب و عشاء، رات"
+          ],
+          [
+            "10 ذوالحجہ",
+            "مزدلفہ ← منیٰ ← مکہ",
+            "وقوفِ مزدلفہ، بڑے جمرہ کی رمی، قربانی، حلق، طوافِ زیارت و سعی"
+          ],
+          [
+            "11 ذوالحجہ",
+            "منیٰ",
+            "تینوں جمرات کی رمی (زوال کے بعد)"
+          ],
+          [
+            "12 ذوالحجہ",
+            "منیٰ",
+            "تینوں جمرات کی رمی؛ غروب سے پہلے روانگی جائز"
+          ],
+          [
+            "13 ذوالحجہ",
+            "منیٰ",
+            "رمی (اگر 12 کو نہیں نکلے)"
+          ],
+          [
+            "روانگی سے پہلے",
+            "مکہ",
+            "طوافِ وداع"
+          ]
+        ]
+      },
+      "source": "Quran 2:196–203, 3:97; Sahih al-Bukhari 1521, 1549, 1751, 1753; Sahih Muslim 1218 (the Hajj of the Prophet ﷺ narrated by Jabir); Jami' at-Tirmidhi 3585; al-Hidayah, Kitab al-Hajj; Mu'allim al-Hujjaj; Bahishti Zewar."
     }
   ]
 }

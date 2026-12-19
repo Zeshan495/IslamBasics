@@ -59,7 +59,7 @@ data class Topic(
 )
 
 object Categories {
-    val ORDER = listOf("tasbeeh", "namaz", "janaza", "eid", "wudu", "ghusl", "kalima", "daily")
+    val ORDER = listOf("tasbeeh", "namaz", "janaza", "eid", "wudu", "ghusl", "roza", "hajj", "kalima", "daily")
     fun titleUr(category: String): String = when (category) {
         "namaz" -> "نماز"
         "janaza" -> "نمازِ جنازہ"
@@ -69,6 +69,8 @@ object Categories {
         "kalima" -> "کلمے"
         "daily" -> "روزمرہ دعائیں"
         "tasbeeh" -> "تسبیحات"
+        "roza" -> "روزہ"
+        "hajj" -> "حج و عمرہ"
         else -> category
     }
 }

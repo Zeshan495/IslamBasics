@@ -1028,6 +1028,25 @@
       ]
     },
     {
+      "id": "ghusl_mayyit_niyyah",
+      "titleUr": "میت کو غسل دینے کی نیت",
+      "titleEn": "Intention for washing the deceased",
+      "category": "ghusl",
+      "arabic": "",
+      "translit": "",
+      "urdu": "میں اللہ تعالیٰ کی رضا کے لیے اس میت کو غسل دیتا ہوں / دیتی ہوں۔",
+      "english": "I wash this deceased person for the pleasure of Allah.",
+      "whenUr": "غسل شروع کرنے سے پہلے — نیت دل کے ارادے کا نام ہے",
+      "source": "Nur al-Idah; Bahishti Zewar",
+      "lines": [
+        {
+          "arabic": "",
+          "translit": "",
+          "urdu": "میں اللہ تعالیٰ کی رضا کے لیے اس میت کو غسل دیتا ہوں / دیتی ہوں۔"
+        }
+      ]
+    },
+    {
       "id": "kalima_1",
       "titleUr": "پہلا کلمہ طیب",
       "titleEn": "First Kalima – Tayyib",
@@ -1502,6 +1521,280 @@
           "arabic": "مَا هُوَ أَهْلُهُ",
           "translit": "maa huwa ahluh",
           "urdu": "جس کے وہ اہل ہیں"
+        }
+      ]
+    },
+    {
+      "id": "roza_niyyah",
+      "titleUr": "روزے کی نیت",
+      "titleEn": "Intention for fasting",
+      "category": "roza",
+      "arabic": "وَبِصَوْمِ غَدٍ نَوَيْتُ مِنْ شَهْرِ رَمَضَانَ",
+      "translit": "Wa bisawmi ghadin nawaitu min shahri Ramadaan",
+      "urdu": "اور میں نے کل کے رمضان کے روزے کی نیت کی",
+      "english": "I intend to fast tomorrow in the month of Ramadan",
+      "whenUr": "سحری کے وقت — نیت دل کا ارادہ ہے؛ یہ الفاظ ضروری نہیں",
+      "source": "Commonly taught wording in South Asia; not from a hadith. The intention in the heart is what counts (al-Hidayah).",
+      "lines": [
+        {
+          "arabic": "وَبِصَوْمِ غَدٍ نَوَيْتُ مِنْ شَهْرِ رَمَضَانَ",
+          "translit": "Wa bisawmi ghadin nawaitu min shahri Ramadaan",
+          "urdu": "اور میں نے کل کے رمضان کے روزے کی نیت کی"
+        }
+      ]
+    },
+    {
+      "id": "iftar_dua",
+      "titleUr": "افطار کی دعا",
+      "titleEn": "Dua at iftar",
+      "category": "roza",
+      "arabic": "اللَّهُمَّ لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ",
+      "translit": "Allaahumma laka sumtu wa 'alaa rizqika aftartu",
+      "urdu": "اے اللہ! میں نے تیرے لیے روزہ رکھا اور تیرے دیے ہوئے رزق سے افطار کیا",
+      "english": "O Allah, for You I fasted and with Your provision I break my fast",
+      "whenUr": "روزہ افطار کرتے وقت",
+      "source": "Sunan Abi Dawud 2358 (mursal)",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ لَكَ صُمْتُ",
+          "translit": "Allaahumma laka sumtu",
+          "urdu": "اے اللہ! میں نے تیرے لیے روزہ رکھا"
+        },
+        {
+          "arabic": "وَعَلَى رِزْقِكَ أَفْطَرْتُ",
+          "translit": "wa 'alaa rizqika aftartu",
+          "urdu": "اور تیرے رزق سے افطار کیا"
+        }
+      ]
+    },
+    {
+      "id": "iftar_dua_2",
+      "titleUr": "افطار کے بعد کی دعا",
+      "titleEn": "Dua after breaking the fast",
+      "category": "roza",
+      "arabic": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+      "translit": "Dhahabaz-zama'u wabtallatil-'urooqu wa thabatal-ajru in shaa' Allaah",
+      "urdu": "پیاس چلی گئی، رگیں تر ہو گئیں اور اجر ثابت ہو گیا، اگر اللہ نے چاہا",
+      "english": "The thirst is gone, the veins are moistened, and the reward is confirmed, if Allah wills",
+      "whenUr": "افطار کر لینے کے بعد",
+      "source": "Sunan Abi Dawud 2357 (hasan)",
+      "lines": [
+        {
+          "arabic": "ذَهَبَ الظَّمَأُ",
+          "translit": "Dhahabaz-zama'u",
+          "urdu": "پیاس چلی گئی"
+        },
+        {
+          "arabic": "وَابْتَلَّتِ الْعُرُوقُ",
+          "translit": "wabtallatil-'urooqu",
+          "urdu": "اور رگیں تر ہو گئیں"
+        },
+        {
+          "arabic": "وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+          "translit": "wa thabatal-ajru in shaa' Allaah",
+          "urdu": "اور اجر ثابت ہو گیا، ان شاء اللہ"
+        }
+      ]
+    },
+    {
+      "id": "laylatul_qadr_dua",
+      "titleUr": "شبِ قدر کی دعا",
+      "titleEn": "Dua for Laylat al-Qadr",
+      "category": "roza",
+      "arabic": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+      "translit": "Allaahumma innaka 'Afuwwun tuhibbul-'afwa fa'fu 'annee",
+      "urdu": "اے اللہ! تو بہت معاف کرنے والا ہے، معاف کرنے کو پسند کرتا ہے، پس مجھے معاف فرما دے",
+      "english": "O Allah, You are Most Forgiving and love to forgive, so forgive me",
+      "whenUr": "رمضان کی آخری دس راتوں میں، خاص طور پر طاق راتوں میں",
+      "source": "Jami' at-Tirmidhi 3513; Sunan Ibn Majah 3850",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ إِنَّكَ عَفُوٌّ",
+          "translit": "Allaahumma innaka 'Afuwwun",
+          "urdu": "اے اللہ! تو بہت معاف کرنے والا ہے"
+        },
+        {
+          "arabic": "تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+          "translit": "tuhibbul-'afwa fa'fu 'annee",
+          "urdu": "معاف کرنا پسند کرتا ہے، پس مجھے معاف فرما"
+        }
+      ]
+    },
+    {
+      "id": "umrah_niyyah",
+      "titleUr": "عمرے کی نیت",
+      "titleEn": "Intention for Umrah",
+      "category": "hajj",
+      "arabic": "اللَّهُمَّ إِنِّي أُرِيدُ الْعُمْرَةَ فَيَسِّرْهَا لِي وَتَقَبَّلْهَا مِنِّي",
+      "translit": "Allaahumma innee ureedul-'umrata fa yassirhaa lee wa taqabbalhaa minnee",
+      "urdu": "اے اللہ! میں عمرے کا ارادہ کرتا ہوں، اسے میرے لیے آسان فرما اور مجھ سے قبول فرما",
+      "english": "O Allah, I intend Umrah, so make it easy for me and accept it from me",
+      "whenUr": "میقات سے پہلے، احرام کے نفل کے بعد — پھر تلبیہ پڑھیں",
+      "source": "Hanafi manuals (al-Hidayah; Mu'allim al-Hujjaj)",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ إِنِّي أُرِيدُ الْعُمْرَةَ",
+          "translit": "Allaahumma innee ureedul-'umrata",
+          "urdu": "اے اللہ! میں عمرے کا ارادہ کرتا ہوں"
+        },
+        {
+          "arabic": "فَيَسِّرْهَا لِي وَتَقَبَّلْهَا مِنِّي",
+          "translit": "fa yassirhaa lee wa taqabbalhaa minnee",
+          "urdu": "اسے میرے لیے آسان فرما اور قبول فرما"
+        }
+      ]
+    },
+    {
+      "id": "hajj_niyyah",
+      "titleUr": "حج کی نیت",
+      "titleEn": "Intention for Hajj",
+      "category": "hajj",
+      "arabic": "اللَّهُمَّ إِنِّي أُرِيدُ الْحَجَّ فَيَسِّرْهُ لِي وَتَقَبَّلْهُ مِنِّي",
+      "translit": "Allaahumma innee ureedul-hajja fa yassirhu lee wa taqabbalhu minnee",
+      "urdu": "اے اللہ! میں حج کا ارادہ کرتا ہوں، اسے میرے لیے آسان فرما اور مجھ سے قبول فرما",
+      "english": "O Allah, I intend Hajj, so make it easy for me and accept it from me",
+      "whenUr": "8 ذوالحجہ کو احرام باندھتے وقت — پھر تلبیہ",
+      "source": "al-Hidayah, Kitab al-Hajj",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ إِنِّي أُرِيدُ الْحَجَّ",
+          "translit": "Allaahumma innee ureedul-hajja",
+          "urdu": "اے اللہ! میں حج کا ارادہ کرتا ہوں"
+        },
+        {
+          "arabic": "فَيَسِّرْهُ لِي وَتَقَبَّلْهُ مِنِّي",
+          "translit": "fa yassirhu lee wa taqabbalhu minnee",
+          "urdu": "اسے میرے لیے آسان فرما اور قبول فرما"
+        }
+      ]
+    },
+    {
+      "id": "talbiyah",
+      "titleUr": "تلبیہ",
+      "titleEn": "Talbiyah",
+      "category": "hajj",
+      "arabic": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ لَا شَرِيكَ لَكَ",
+      "translit": "Labbaik Allaahumma labbaik, labbaika laa shareeka laka labbaik, innal-hamda wan-ni'mata laka wal-mulk, laa shareeka lak",
+      "urdu": "میں حاضر ہوں، اے اللہ میں حاضر ہوں، میں حاضر ہوں، تیرا کوئی شریک نہیں، میں حاضر ہوں۔ بے شک سب تعریف اور نعمت تیری ہے اور بادشاہی بھی، تیرا کوئی شریک نہیں",
+      "english": "Here I am, O Allah, here I am. Here I am, You have no partner, here I am. All praise, blessings and sovereignty are Yours. You have no partner.",
+      "whenUr": "احرام کی نیت کے ساتھ اور پھر کثرت سے — مرد بلند آواز سے، عورتیں آہستہ",
+      "source": "Sahih al-Bukhari 1549; Sahih Muslim 1184",
+      "lines": [
+        {
+          "arabic": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ",
+          "translit": "Labbaik Allaahumma labbaik",
+          "urdu": "میں حاضر ہوں، اے اللہ میں حاضر ہوں"
+        },
+        {
+          "arabic": "لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ",
+          "translit": "labbaika laa shareeka laka labbaik",
+          "urdu": "میں حاضر ہوں، تیرا کوئی شریک نہیں، میں حاضر ہوں"
+        },
+        {
+          "arabic": "إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ",
+          "translit": "innal-hamda wan-ni'mata laka wal-mulk",
+          "urdu": "بے شک تعریف، نعمت اور بادشاہی تیری ہے"
+        },
+        {
+          "arabic": "لَا شَرِيكَ لَكَ",
+          "translit": "laa shareeka lak",
+          "urdu": "تیرا کوئی شریک نہیں"
+        }
+      ]
+    },
+    {
+      "id": "bismillah_allahu_akbar",
+      "titleUr": "بسم اللہ اللہ اکبر",
+      "titleEn": "Bismillah, Allahu Akbar",
+      "category": "hajj",
+      "arabic": "بِسْمِ اللَّهِ اللَّهُ أَكْبَرُ",
+      "translit": "Bismillaahi Allaahu akbar",
+      "urdu": "اللہ کے نام سے، اللہ سب سے بڑا ہے",
+      "english": "In the name of Allah, Allah is the Greatest",
+      "whenUr": "حجرِ اسود کے استلام پر (ہر چکر کے شروع میں) اور رمی میں ہر کنکری کے ساتھ",
+      "source": "Sahih al-Bukhari 1613 (takbeer at the Black Stone); Sahih Muslim 1218 (takbeer with each pebble); Bayhaqi",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللَّهِ اللَّهُ أَكْبَرُ",
+          "translit": "Bismillaahi Allaahu akbar",
+          "urdu": "اللہ کے نام سے، اللہ سب سے بڑا ہے"
+        }
+      ]
+    },
+    {
+      "id": "rabbana_atina",
+      "titleUr": "رکنِ یمانی اور حجرِ اسود کے درمیان",
+      "titleEn": "Rabbana atina",
+      "category": "hajj",
+      "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "translit": "Rabbanaa aatinaa fid-dunyaa hasanatan wa fil-aakhirati hasanatan wa qinaa 'adhaaban-naar",
+      "urdu": "اے ہمارے رب! ہمیں دنیا میں بھلائی دے اور آخرت میں بھلائی دے اور ہمیں آگ کے عذاب سے بچا",
+      "english": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire",
+      "whenUr": "طواف میں رکنِ یمانی سے حجرِ اسود تک؛ ویسے بھی ہر وقت",
+      "source": "Quran 2:201; Sunan Abi Dawud 1892",
+      "lines": [
+        {
+          "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً",
+          "translit": "Rabbanaa aatinaa fid-dunyaa hasanatan",
+          "urdu": "اے ہمارے رب! ہمیں دنیا میں بھلائی دے"
+        },
+        {
+          "arabic": "وَفِي الْآخِرَةِ حَسَنَةً",
+          "translit": "wa fil-aakhirati hasanatan",
+          "urdu": "اور آخرت میں بھلائی دے"
+        },
+        {
+          "arabic": "وَقِنَا عَذَابَ النَّارِ",
+          "translit": "wa qinaa 'adhaaban-naar",
+          "urdu": "اور ہمیں آگ کے عذاب سے بچا"
+        }
+      ]
+    },
+    {
+      "id": "safa_marwa_ayah",
+      "titleUr": "صفا پر پڑھنے کی آیت",
+      "titleEn": "At Safa",
+      "category": "hajj",
+      "arabic": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ",
+      "translit": "Innas-Safaa wal-Marwata min sha'aa'irillaah",
+      "urdu": "بے شک صفا اور مروہ اللہ کی نشانیوں میں سے ہیں",
+      "english": "Indeed, Safa and Marwa are among the symbols of Allah",
+      "whenUr": "سعی شروع کرتے وقت صفا پر پہلی بار",
+      "source": "Quran 2:158; Sahih Muslim 1218",
+      "lines": [
+        {
+          "arabic": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ",
+          "translit": "Innas-Safaa wal-Marwata min sha'aa'irillaah",
+          "urdu": "بے شک صفا اور مروہ اللہ کی نشانیوں میں سے ہیں"
+        }
+      ]
+    },
+    {
+      "id": "arafah_dua",
+      "titleUr": "عرفہ کی دعا",
+      "titleEn": "Dua of Arafah",
+      "category": "hajj",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "translit": "Laa ilaaha illallaahu wahdahu laa shareeka lah, lahul-mulku wa lahul-hamdu wa huwa 'alaa kulli shai'in qadeer",
+      "urdu": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کی بادشاہی ہے اور اسی کے لیے تعریف ہے اور وہ ہر چیز پر قادر ہے",
+      "english": "There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.",
+      "whenUr": "9 ذوالحجہ، میدانِ عرفات میں — بہترین دعا",
+      "source": "Jami' at-Tirmidhi 3585",
+      "lines": [
+        {
+          "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ",
+          "translit": "Laa ilaaha illallaahu wahdahu laa shareeka lah",
+          "urdu": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں"
+        },
+        {
+          "arabic": "لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ",
+          "translit": "lahul-mulku wa lahul-hamdu",
+          "urdu": "اسی کی بادشاہی اور اسی کی تعریف ہے"
+        },
+        {
+          "arabic": "وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+          "translit": "wa huwa 'alaa kulli shai'in qadeer",
+          "urdu": "اور وہ ہر چیز پر قادر ہے"
         }
       ]
     }

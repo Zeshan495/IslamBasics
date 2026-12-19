@@ -8,6 +8,7 @@ import android.os.Handler
 import android.os.Looper
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import android.speech.tts.Voice
 import androidx.compose.runtime.staticCompositionLocalOf
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -15,6 +16,16 @@ import kotlinx.coroutines.flow.asStateFlow
 import java.util.Locale
 
 enum class Lang { ARABIC, URDU }
+
+enum class VoiceGender { MALE, FEMALE }
+
+/** A text-to-speech voice installed on the phone. [gender] is null when the phone doesn't say. */
+data class VoiceOption(
+    val name: String,
+    val lang: Lang,
+    val gender: VoiceGender?,
+    val needsInternet: Boolean,
+)
 
 /** What is currently being recited, so the UI can highlight it. */
 data class Playing(
@@ -55,6 +66,26 @@ class Reciter(private val context: Context) {
     private val _rate = MutableStateFlow(0.8f)
     val rate: StateFlow<Float> = _rate.asStateFlow()
 
+    // ---------------- voice choice (male by default) ----------------
+    private val prefs = context.applicationContext.getSharedPreferences("voice", Context.MODE_PRIVATE)
+
+    private val _gender = MutableStateFlow(
+        if (prefs.getString("gender", "male") == "female") VoiceGender.FEMALE else VoiceGender.MALE
+    )
+    val gender: StateFlow<VoiceGender> = _gender.asStateFlow()
+
+    private val _voices = MutableStateFlow<Map<Lang, List<VoiceOption>>>(emptyMap())
+    /** Installed voices per language, for the Settings screen. */
+    val voices: StateFlow<Map<Lang, List<VoiceOption>>> = _voices.asStateFlow()
+
+    private val _chosen = MutableStateFlow<Map<Lang, String?>>(
+        mapOf(Lang.ARABIC to prefs.getString("voice_ARABIC", null), Lang.URDU to prefs.getString("voice_URDU", null))
+    )
+    /** Voice picked by hand in Settings (null = automatic by gender). */
+    val chosenVoice: StateFlow<Map<Lang, String?>> = _chosen.asStateFlow()
+
+    private var voiceObjects: Map<String, Voice> = emptyMap()
+
     private val arabicLocale = Locale("ar")
     private val urduLocales = listOf(Locale("ur", "PK"), Locale("ur"))
     private var urduLocale: Locale = Locale("ur", "PK")
@@ -82,6 +113,7 @@ class Reciter(private val context: Context) {
         _urduAvailable.value = ur != null
         if (ur != null) urduLocale = ur
         engine.setSpeechRate(_rate.value)
+        loadVoices(engine)
         engine.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
             override fun onStart(utteranceId: String?) {
                 main.post { pending[utteranceId]?.let { _playing.value = it } }
@@ -101,6 +133,85 @@ class Reciter(private val context: Context) {
             }
         })
         _ready.value = true
+    }
+
+    private fun loadVoices(engine: TextToSpeech) {
+        val all: Set<Voice> = try {
+            engine.voices ?: emptySet()
+        } catch (e: Exception) {
+            emptySet()
+        }
+        voiceObjects = all.associateBy { it.name }
+        fun options(lang: Lang, code: String): List<VoiceOption> = all
+            .filter { v ->
+                v.locale.language == code &&
+                    !v.features.orEmpty().contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED)
+            }
+            .sortedWith(compareBy<Voice>({ it.isNetworkConnectionRequired }, { it.name }))
+            .map { VoiceOption(it.name, lang, guessGender(it), it.isNetworkConnectionRequired) }
+        _voices.value = mapOf(Lang.ARABIC to options(Lang.ARABIC, "ar"), Lang.URDU to options(Lang.URDU, "ur"))
+    }
+
+    /**
+     * Android has no standard "gender" field. Many engines put male/female in the
+     * voice name (e.g. Samsung); for Google voices we use known voice codes (best guess).
+     */
+    private fun guessGender(v: Voice): VoiceGender? {
+        val text = (v.name + " " + v.features.orEmpty().joinToString(" ")).lowercase(Locale.ROOT)
+        if ("female" in text) return VoiceGender.FEMALE
+        if ("male" in text) return VoiceGender.MALE
+        val code = Regex("-x-([a-z]{3})").find(text)?.groupValues?.getOrNull(1) ?: return null
+        return when {
+            code in GOOGLE_MALE -> VoiceGender.MALE
+            code in GOOGLE_FEMALE -> VoiceGender.FEMALE
+            else -> null
+        }
+    }
+
+    private fun pickVoice(lang: Lang, override: String?): VoiceOption? {
+        val list = _voices.value[lang].orEmpty()
+        val wanted = override ?: _chosen.value[lang]
+        if (wanted != null) list.firstOrNull { it.name == wanted }?.let { return it }
+        return list.firstOrNull { it.gender == _gender.value && !it.needsInternet }
+            ?: list.firstOrNull { it.gender == _gender.value }
+    }
+
+    /** Sets language, voice and pitch on the engine before speaking. */
+    private fun applyVoice(engine: TextToSpeech, lang: Lang, override: String?) {
+        engine.setLanguage(if (lang == Lang.ARABIC) arabicLocale else urduLocale)
+        val option = pickVoice(lang, override)
+        option?.let { voiceObjects[it.name] }?.let { engine.setVoice(it) }
+        val handPicked = override != null || _chosen.value[lang] != null
+        val pitch = when {
+            handPicked -> 1f
+            _gender.value == VoiceGender.MALE && option?.gender != VoiceGender.MALE -> MALE_FALLBACK_PITCH
+            _gender.value == VoiceGender.FEMALE && option?.gender == VoiceGender.MALE -> 1.2f
+            else -> 1f
+        }
+        engine.setPitch(pitch)
+    }
+
+    fun setGender(value: VoiceGender) {
+        _gender.value = value
+        prefs.edit().putString("gender", if (value == VoiceGender.FEMALE) "female" else "male").apply()
+        // a new gender means automatic choice again
+        setChosenVoice(Lang.ARABIC, null)
+        setChosenVoice(Lang.URDU, null)
+    }
+
+    fun setChosenVoice(lang: Lang, name: String?) {
+        _chosen.value = _chosen.value + (lang to name)
+        prefs.edit().putString("voice_${lang.name}", name).apply()
+    }
+
+    /** True when no male voice was found, so a deeper pitch is used instead. */
+    fun usesPitchFallback(lang: Lang): Boolean =
+        _chosen.value[lang] == null && _gender.value == VoiceGender.MALE && pickVoice(lang, null)?.gender != VoiceGender.MALE
+
+    /** Plays a short sample with a given voice (null = automatic). */
+    fun preview(lang: Lang, voiceName: String?) {
+        val sample = if (lang == Lang.ARABIC) "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ" else "السلام علیکم۔ یہ آواز کا نمونہ ہے۔"
+        speakLines("preview", listOf(sample), lang, repeatEach = 1, pauseMs = 0, wholeText = true, voiceName = voiceName)
     }
 
     fun setRate(value: Float) {
@@ -139,11 +250,12 @@ class Reciter(private val context: Context) {
         repeatEach: Int = 3,
         pauseMs: Long = 1200,
         wholeText: Boolean = false,
+        voiceName: String? = null,
     ) {
         stop()
         val engine = tts ?: return
         if (lines.isEmpty()) return
-        engine.setLanguage(if (lang == Lang.ARABIC) arabicLocale else urduLocale)
+        applyVoice(engine, lang, voiceName)
         engine.setSpeechRate(_rate.value)
         val run = ++runCounter
         var lastId: String? = null
@@ -209,6 +321,12 @@ class Reciter(private val context: Context) {
         tts = null
     }
 }
+
+private const val MALE_FALLBACK_PITCH = 0.78f
+
+// Google Speech Services voice codes (best guess from Google's published voice list).
+private val GOOGLE_MALE = setOf("ard", "are", "iol", "iom", "tpd")
+private val GOOGLE_FEMALE = setOf("arc", "arz", "sfg", "iob", "iog", "tpc", "tpf")
 
 /** Provided by MainActivity; use `LocalReciter.current` in composables. */
 val LocalReciter = staticCompositionLocalOf<Reciter> { error("Reciter not provided") }

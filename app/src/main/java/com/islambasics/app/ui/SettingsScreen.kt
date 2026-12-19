@@ -1,6 +1,7 @@
 package com.islambasics.app.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -20,6 +21,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.Download
+import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.RecordVoiceOver
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.SystemUpdate
@@ -31,7 +33,10 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilterChipDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.RadioButtonDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -46,7 +51,10 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.islambasics.app.core.Lang
 import com.islambasics.app.core.LocalReciter
+import com.islambasics.app.core.VoiceGender
+import com.islambasics.app.core.VoiceOption
 import com.islambasics.app.core.ReleaseInfo
 import com.islambasics.app.core.UpdateState
 import com.islambasics.app.core.Updater
@@ -105,6 +113,8 @@ fun SettingsScreen(onBack: () -> Unit) {
                     Text("عربی / اردو آواز انسٹال کریں", color = AppColors.Green)
                 }
             }
+
+            VoiceChoiceCard()
 
             // ---------------- text size
             SectionTitle("حروف کا سائز", "Text size")
@@ -231,5 +241,93 @@ private fun CheckButton(onCheck: () -> Unit, modifier: Modifier = Modifier.fillM
         Icon(Icons.Filled.SystemUpdate, contentDescription = null, tint = AppColors.Green)
         Spacer(Modifier.width(8.dp))
         Text("اپڈیٹ چیک کریں", color = AppColors.Green)
+    }
+}
+
+/** Male / female voice (male by default) and the exact installed voice, with preview. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun VoiceChoiceCard() {
+    val reciter = LocalReciter.current
+    val gender by reciter.gender.collectAsState()
+    val voices by reciter.voices.collectAsState()
+    val chosen by reciter.chosenVoice.collectAsState()
+
+    AppCard {
+        UrduText("آواز کی قسم", size = 16.sp, bold = true, color = AppColors.Green)
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            listOf(VoiceGender.MALE to "مرد کی آواز", VoiceGender.FEMALE to "عورت کی آواز").forEach { (g, label) ->
+                FilterChip(
+                    selected = gender == g,
+                    onClick = { reciter.setGender(g) },
+                    label = { Text(label) },
+                    colors = FilterChipDefaults.filterChipColors(
+                        selectedContainerColor = AppColors.Green,
+                        selectedLabelColor = Color.White,
+                        containerColor = AppColors.CardWhite,
+                    ),
+                )
+            }
+        }
+        if (reciter.usesPitchFallback(Lang.ARABIC) && gender == VoiceGender.MALE && chosen[Lang.ARABIC] == null) {
+            UrduText(
+                "اس فون میں مرد کی عربی آواز نہیں ملی، اس لیے آواز کو بھاری کر دیا گیا ہے۔ نیچے دی گئی آوازیں سن کر خود بھی چن سکتے ہیں، یا Google Text-to-speech میں مزید آوازیں انسٹال کریں۔",
+                size = 13.sp,
+                color = AppColors.Muted,
+            )
+        }
+        VoiceList("عربی آوازیں", Lang.ARABIC, voices[Lang.ARABIC].orEmpty(), chosen[Lang.ARABIC])
+        VoiceList("اردو آوازیں", Lang.URDU, voices[Lang.URDU].orEmpty(), chosen[Lang.URDU])
+    }
+}
+
+@Composable
+private fun VoiceList(titleUr: String, lang: Lang, list: List<VoiceOption>, chosen: String?) {
+    val reciter = LocalReciter.current
+    Spacer(Modifier.height(10.dp))
+    UrduText(titleUr, size = 15.sp, bold = true, color = AppColors.Green)
+    if (list.isEmpty()) {
+        UrduText("اس فون میں یہ آواز انسٹال نہیں۔", size = 13.sp, color = AppColors.Muted)
+        return
+    }
+    VoiceRow(
+        label = "خودکار (اوپر چنی گئی قسم کے مطابق)",
+        selected = chosen == null,
+        onSelect = { reciter.setChosenVoice(lang, null) },
+        onPreview = { reciter.preview(lang, null) },
+    )
+    list.forEachIndexed { i, v ->
+        val tags = listOfNotNull(
+            when (v.gender) {
+                VoiceGender.MALE -> "مرد"
+                VoiceGender.FEMALE -> "عورت"
+                null -> null
+            },
+            if (v.needsInternet) "انٹرنیٹ" else null,
+        )
+        VoiceRow(
+            label = "آواز ${i + 1}" + if (tags.isEmpty()) "" else " · " + tags.joinToString(" · "),
+            selected = chosen == v.name,
+            onSelect = { reciter.setChosenVoice(lang, v.name) },
+            onPreview = { reciter.preview(lang, v.name) },
+        )
+    }
+}
+
+@Composable
+private fun VoiceRow(label: String, selected: Boolean, onSelect: () -> Unit, onPreview: () -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).clickable(onClick = onSelect),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        RadioButton(
+            selected = selected,
+            onClick = onSelect,
+            colors = RadioButtonDefaults.colors(selectedColor = AppColors.Green),
+        )
+        UrduText(label, Modifier.weight(1f), size = 14.sp)
+        IconButton(onClick = onPreview) {
+            Icon(Icons.Filled.PlayArrow, contentDescription = "سنیں", tint = AppColors.Green)
+        }
     }
 }

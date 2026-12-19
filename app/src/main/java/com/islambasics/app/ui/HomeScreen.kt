@@ -24,6 +24,7 @@ import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.FormatSize
 import androidx.compose.material.icons.filled.TouchApp
+import androidx.compose.material.icons.filled.Explore
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.SystemUpdate
 import androidx.compose.runtime.collectAsState
@@ -48,7 +49,7 @@ import com.islambasics.app.core.ContentRepository
 import com.islambasics.app.core.Topic
 
 @Composable
-fun HomeScreen(onTopic: (String) -> Unit, onDuas: () -> Unit, onTasbeeh: () -> Unit, onSettings: () -> Unit) {
+fun HomeScreen(onTopic: (String) -> Unit, onDuas: () -> Unit, onTasbeeh: () -> Unit, onSettings: () -> Unit, onQibla: () -> Unit) {
     val topics = remember { ContentRepository.topics }
     val duaCount = remember { ContentRepository.duas.size }
     // First topic that is not finished = recommended next lesson.
@@ -57,6 +58,24 @@ fun HomeScreen(onTopic: (String) -> Unit, onDuas: () -> Unit, onTasbeeh: () -> U
     LazyColumn(Modifier.fillMaxSize()) {
         item { HomeHeader(onSettings) }
         item { UpdateBanner(onSettings) }
+        item {
+            AppCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp), onClick = onQibla, container = AppColors.GreenSoft) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Box(
+                        Modifier.size(56.dp).clip(RoundedCornerShape(16.dp)).background(AppColors.Green),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Icon(Icons.Filled.Explore, contentDescription = null, tint = AppColors.Gold, modifier = Modifier.size(32.dp))
+                    }
+                    Spacer(Modifier.width(12.dp))
+                    Column(Modifier.weight(1f)) {
+                        UrduText("قبلہ رخ معلوم کریں", size = 19.sp, bold = true, color = AppColors.Green)
+                        UrduText("GPS اور کمپاس سے خانہ کعبہ کی درست سمت", size = 14.sp, color = AppColors.Muted)
+                        LatinText("Qibla finder", size = 11.sp)
+                    }
+                }
+            }
+        }
         item { VoiceSetupBanner(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) }
         item {
             SectionTitle(
@@ -157,7 +176,7 @@ private fun HomeHeader(onSettings: () -> Unit) {
             ArabicText("بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ", size = 30.sp, color = AppColors.Gold)
             UrduText("اسلام کی بنیادی باتیں", size = 24.sp, color = Color.White, bold = true, textAlign = TextAlign.Center)
             UrduText(
-                "وضو، غسل، نماز، جنازہ اور عید — آسان طریقے سے، تصویر اور آواز کے ساتھ",
+                "وضو، غسل، نماز، جنازہ، عید، روزہ، عمرہ اور حج — آسان طریقے سے، تصویر اور آواز کے ساتھ",
                 size = 14.sp,
                 color = Color.White.copy(alpha = 0.85f),
                 textAlign = TextAlign.Center,
