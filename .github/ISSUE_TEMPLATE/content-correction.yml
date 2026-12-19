@@ -1,0 +1,22 @@
+name: "📖 Content correction / غلطی کی اطلاع"
+description: Report a mistake in Arabic text, translation, or a ruling
+labels: ["content"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where? / کہاں؟
+      description: Lesson and step, or dua name (e.g. "Namaz, step 12" or "Dua-e-Qunoot")
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong? / کیا غلط ہے؟
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: Correct text and reference / درست متن اور حوالہ
+      description: Please add a source (hadith number, book, fatwa link)

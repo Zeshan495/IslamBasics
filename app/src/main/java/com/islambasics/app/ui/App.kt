@@ -4,6 +4,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
+import com.islambasics.app.core.Updater
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
@@ -21,6 +23,7 @@ object Routes {
     const val DUA = "dua/{id}"
     const val MEMORISE = "memorise/{id}"
     const val TASBEEH = "tasbeeh"
+    const val SETTINGS = "settings"
 
     fun topic(id: String) = "topic/$id"
     fun dua(id: String) = "dua/$id"
@@ -34,6 +37,8 @@ private fun NavHostController.back() {
 /** Root of the UI: theme + RTL + in-app text size + navigation. */
 @Composable
 fun IslamBasicsApp() {
+    // Quietly look for a new GitHub release once per launch.
+    LaunchedEffect(Unit) { Updater.checkOnce() }
     IslamTheme {
         val base = LocalDensity.current
         CompositionLocalProvider(
@@ -48,6 +53,7 @@ fun IslamBasicsApp() {
                             onTopic = { nav.navigate(Routes.topic(it)) },
                             onDuas = { nav.navigate(Routes.DUAS) },
                             onTasbeeh = { nav.navigate(Routes.TASBEEH) },
+                            onSettings = { nav.navigate(Routes.SETTINGS) },
                         )
                     }
                     composable(Routes.TOPIC) { entry ->
@@ -61,6 +67,9 @@ fun IslamBasicsApp() {
                                 nav.navigate(Routes.topic(next))
                             },
                         )
+                    }
+                    composable(Routes.SETTINGS) {
+                        SettingsScreen(onBack = { nav.back() })
                     }
                     composable(Routes.TASBEEH) {
                         TasbeehScreen(

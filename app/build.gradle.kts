@@ -4,21 +4,29 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
+// Version comes from the git tag on GitHub Actions (tag v1.2.0 -> versionName 1.2.0).
+val ciTag: String? = System.getenv("GITHUB_REF_NAME")
+    ?.takeIf { System.getenv("GITHUB_REF_TYPE") == "tag" }
+    ?.removePrefix("v")
+val ciRunNumber: Int = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 0
+// "owner/repo" of the GitHub repository, used by the in-app updater.
+val githubRepo: String = System.getenv("GITHUB_REPOSITORY") ?: "Zeshan495/IslamBasics"
+
 android {
     namespace = "com.islambasics.app"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.islambasics.app"
+        applicationId = "com.zeshanhaider.islambasics"
         minSdk = 24
-        targetSdk = 35
-        versionCode = 2
-        versionName = "1.1.0"
+        targetSdk = 36
+        versionCode = 10 + ciRunNumber
+        versionName = ciTag ?: "1.2.0"
+        buildConfigField("String", "GITHUB_REPO", "\"$githubRepo\"")
     }
 
     signingConfigs {
-        // Fixed key kept in the repo so every GitHub build can update the
-        // installed app. For Play Store, use your own private key instead.
+        // One fixed key kept in the repo, so every GitHub build can update the installed app.
         create("shared") {
             storeFile = file("release.keystore")
             storePassword = "islambasics"
@@ -28,7 +36,9 @@ android {
     }
     buildTypes {
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.getByName("shared")
         }
         debug {
@@ -44,6 +54,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
     lint {
         abortOnError = false

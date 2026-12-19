@@ -1,67 +1,102 @@
+<div align="center">
+
+<img src="docs/images/banner.png" alt="Islam Basics — learn Namaz, Wudu, Ghusl, Janaza, Eid prayer, Duas and Tasbeeh in Arabic with Urdu translation" width="100%">
+
 # Islam Basics — اسلام کی بنیادی باتیں
 
-An Android app that teaches the basics of Islam step by step, in **Arabic with Urdu translation**:
+**Learn Namaz step by step with animations, Arabic duas with Urdu translation, voice memorisation and a digital Tasbeeh.**<br>
+**نماز، وضو، غسل، نمازِ جنازہ، عید کی نماز، دعائیں اور تسبیح — آسان طریقے سے، تصویر اور آواز کے ساتھ**
 
-| Topic | What you get |
-|---|---|
-| وضو Wudu | Every step with an animated figure, duas before and after |
-| غسل Ghusl | Sunnah method and the 3 fard (Hanafi) |
-| نماز Namaz | Full 2-rakat namaz, posture by posture, plus a rakat table for the 5 prayers |
-| نمازِ جنازہ Janaza | 4 takbeers, sana, durood, and the duas for adults, boys and girls |
-| نمازِ عید Eid | The 6 extra takbeers explained rakat by rakat |
-| دعائیں اور کلمے | Duas library, the six Kalimas, Dua-e-Qunoot, and more |
+[![Latest release](https://img.shields.io/github/v/release/Zeshan495/IslamBasics?style=for-the-badge&color=0F4C3A&label=Latest)](https://github.com/Zeshan495/IslamBasics/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Zeshan495/IslamBasics/total?style=for-the-badge&color=E9C46A&labelColor=0F4C3A)](https://github.com/Zeshan495/IslamBasics/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/Zeshan495/IslamBasics/build.yml?style=for-the-badge&label=Build)](https://github.com/Zeshan495/IslamBasics/actions)
+<br>
+![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Offline](https://img.shields.io/badge/Works-Offline-0F4C3A?style=flat-square)
+![No ads](https://img.shields.io/badge/Ads-None-0F4C3A?style=flat-square)
+[![License: MIT](https://img.shields.io/badge/License-MIT-E9C46A?style=flat-square)](LICENSE)
 
-### Memorising duas faster
-* **Listen** — every dua is read aloud in Arabic (speed slider: slow → normal).
-* **Listen & repeat** — the dua is split into short lines. Each line is read 1, 3 or 5 times, with a pause so you can repeat it aloud. The current line is highlighted.
-* **Self-test** — words are hidden step by step (all words → every 2nd word → first word only → nothing). Tap a line to check yourself, then mark it ✓ memorised.
+### [📲 Download the APK — مفت ڈاؤن لوڈ کریں](https://github.com/Zeshan495/IslamBasics/releases/latest)
 
-### Animations
-The figure is drawn in code (`core/PoseFigure.kt`). It moves smoothly between postures: qiyam, ruku, sajdah, jalsa, tashahhud, salam, and the wudu/ghusl actions with water effects.
+</div>
 
 ---
 
-## Get the APK (no Android Studio needed)
+## ✨ Features — خصوصیات
 
-1. Create a new repository on GitHub and push this folder:
-   ```bash
-   git init && git add . && git commit -m "Islam Basics app"
-   git branch -M main
-   git remote add origin https://github.com/<you>/IslamBasics.git
-   git push -u origin main
-   ```
-2. Open the **Actions** tab. The *Build APK* workflow starts by itself (about 5 minutes).
-3. Open the finished run and download **IslamBasics-apk**. Inside, `app-release.apk` installs on any phone running Android 7.0 or newer (allow "install unknown apps").
-4. Optional: push a tag such as `v1.0.0` (`git tag v1.0.0 && git push --tags`). The APK is then attached to a GitHub Release.
+| | Feature | تفصیل |
+|---|---|---|
+| 🧎 | **Namaz step by step** — every posture animated: takbeer, qiyam, ruku, sajdah, jalsa, tashahhud, salam | نماز کا ہر رکن متحرک تصویر کے ساتھ |
+| 💧 | **Wudu & Ghusl** — sunnah method, fard acts (Hanafi) and duas | وضو اور غسل کا مسنون طریقہ |
+| 🕊️ | **Namaz-e-Janaza** — 4 takbeers, duas for adult, boy and girl | نمازِ جنازہ اور اس کی دعائیں |
+| 🌙 | **Eid prayer** — the 6 extra takbeers explained rakat by rakat | عید کی نماز کا طریقہ |
+| 📿 | **Digital Tasbeeh** — اللہ، استغفار، کلمہ، درود، سبحان اللہ وبحمدہ… with counter, 33/100 targets, vibration and saved totals | ڈیجیٹل تسبیح، گنتی محفوظ |
+| 🎧 | **Memorise by voice** — each dua is split into short lines, read 1/3/5 times with a pause to repeat | سنیں اور دہرائیں — جلدی یاد کریں |
+| 🙈 | **Self-test** — hide words step by step and recite from memory | الفاظ چھپا کر خود کو آزمائیں |
+| 📖 | **47 duas & adhkar** — Sana, Fatiha, Attahiyyat, Durood, Dua-e-Qunoot, 6 Kalimas… with Urdu, English, transliteration and hadith references | عربی متن اعراب کے ساتھ، اردو ترجمہ |
+| 🔄 | **One-tap updates** — Settings → *Update* downloads the newest version straight from GitHub | ایپ کے اندر سے اپڈیٹ |
+| 🔒 | **Private & offline** — no ads, no account, no tracking | کوئی اشتہار نہیں، کوئی ڈیٹا جمع نہیں |
 
-## Build locally
-Open the folder in Android Studio (Ladybug or newer, JDK 17) and press Run, or run `./gradlew assembleDebug`.
+## 🧎 Namaz postures — نماز کے ارکان
 
-## Voice
-The app uses the phone's Text-to-Speech engine. If you hear nothing for Arabic, install the Arabic voice:
-**Settings → Accessibility/System → Text-to-speech → Google → Install voice data → العربية**. The app shows a button for this on the home screen.
+<div align="center">
+<img src="docs/images/postures.png" alt="Animated namaz postures: takbeer, qiyam, ruku, qauma, sajdah, jalsa, tashahhud, salam" width="760">
+</div>
 
-**Adding a real Qari's recitation:** put an MP3 named after the dua id into `app/src/main/assets/audio/` (for example `audio/surah_fatiha.mp3` or `audio/janaza_dua_adult.mp3`). The app plays the recording instead of the synthetic voice automatically. Use only recordings you have permission to share.
+The figure is drawn in code and moves smoothly from one posture to the next while the dua for that step is read aloud.
 
-## Content
-All text is in `app/src/main/assets/content/`:
-* `duas.json` — every dua: Arabic with harakat, transliteration, Urdu, English, source, and the memorisation lines
-* `topics.json` — the step-by-step guides (each step names a posture and the duas to read)
+## 📲 Install — انسٹال کرنے کا طریقہ
 
-You can edit these files without touching any code. The rulings follow **Hanafi fiqh**, which most people in Pakistan follow; where other schools differ, a note says so.
+1. Open **[Releases](https://github.com/Zeshan495/IslamBasics/releases/latest)** on your phone and download `IslamBasics-vX.Y.Z.apk`.
+2. Open the file. If asked, allow **Install unknown apps** for your browser.
+3. Done. Later updates: open the app → ⚙️ **ترتیبات / Settings** → **اپڈیٹ کریں**. The app also tells you on the home screen when a new version is out.
 
-> ⚠️ Please have a qualified scholar or qari review the Arabic and the rulings before you publish the app publicly.
+> **Arabic voice:** the app reads duas with your phone's text-to-speech. If you hear nothing, install the Arabic voice: *Settings → Text-to-speech → Google → Install voice data → العربية*. The app has a button for this.
 
-## Project structure
+## 📚 Content & accuracy — مواد
+
+- Rulings follow **Hanafi fiqh**, which most people in Pakistan and South Asia follow. Where other schools differ, the app says so.
+- Every dua has its **source** (Bukhari, Muslim, Abu Dawud, Tirmidhi…). Where a narration is known to be weak, the app says so.
+- All text lives in two editable files: [`duas.json`](app/src/main/assets/content/duas.json) and [`topics.json`](app/src/main/assets/content/topics.json).
+
+Found a mistake in the Arabic or a ruling? Please **[open an issue](https://github.com/Zeshan495/IslamBasics/issues/new/choose)** — corrections from scholars and qaris are very welcome. جزاک اللہ خیراً
+
+**Add a real Qari's recitation:** put an MP3 named after the dua id in `app/src/main/assets/audio/` (e.g. `surah_fatiha.mp3`). The app plays it instead of the synthetic voice. Use only recordings you have permission to share.
+
+## 🛠️ For developers
+
+| | |
+|---|---|
+| Language | Kotlin, Jetpack Compose, Material 3 |
+| Min Android | 7.0 (API 24) |
+| Voice | Android TextToSpeech (Arabic + Urdu), optional MP3 recordings |
+| Fonts | Amiri (Arabic), Noto Nastaliq Urdu — SIL Open Font License |
+| Build | GitHub Actions builds every push; tags `v*` publish a Release |
+
+```bash
+./gradlew assembleRelease          # build locally (JDK 17)
+git tag v1.3.0 && git push origin v1.3.0   # publish a new release; the version number comes from the tag
+```
+
 ```
 app/src/main/java/com/islambasics/app/
-  MainActivity.kt
-  core/   Models, ContentRepository (JSON loader), Reciter (voice), PoseFigure (animation), Fonts
-  ui/     Theme, navigation, Home, Topic step player, Dua list, Dua detail / memorise
-app/src/main/assets/
-  content/  duas.json, topics.json
-  fonts/    Amiri (Arabic), Noto Nastaliq Urdu  — SIL Open Font License
-docs/UX_DESIGN.md   screen flow and learning sequence
+  core/   ContentRepository · Reciter (voice) · PoseFigure (animation) · Updater (GitHub updates)
+  ui/     Home · Lesson player · Duas · Memorise · Tasbeeh · Settings
+app/src/main/assets/content/   duas.json · topics.json
+docs/                          landing page, privacy policy, images
 ```
 
-Tech: Kotlin, Jetpack Compose, Material 3, Android TextToSpeech. Works fully offline and needs no special permissions.
+## 🤲 Share — شیئر کریں
+
+If this app helps you, share it with family and friends — it is free, forever. ⭐ Star the repo so more people can find it.
+
+<div align="center">
+
+**[Download](https://github.com/Zeshan495/IslamBasics/releases/latest)** · **[Website](https://Zeshan495.github.io/IslamBasics/)** · **[Privacy](https://Zeshan495.github.io/IslamBasics/privacy-policy.html)** · **[Report a mistake](https://github.com/Zeshan495/IslamBasics/issues)**
+
+<sub>Code: MIT License · Fonts: SIL OFL 1.1 · Please have a qualified scholar review content before relying on it for rulings.</sub>
+
+</div>
+
+<!-- Keywords: namaz app urdu, learn salah step by step, how to pray namaz, namaz ka tarika, wudu ka tarika, ghusl ka tarika, namaz e janaza dua, eid ki namaz ka tarika, tasbeeh counter, digital tasbih, duas with urdu translation, six kalimas, dua e qunoot, islamic app android, muslim prayer app, open source islamic app -->

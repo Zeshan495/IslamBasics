@@ -24,6 +24,12 @@ import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.FormatSize
 import androidx.compose.material.icons.filled.TouchApp
+import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.SystemUpdate
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import com.islambasics.app.core.UpdateState
+import com.islambasics.app.core.Updater
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
@@ -42,14 +48,15 @@ import com.islambasics.app.core.ContentRepository
 import com.islambasics.app.core.Topic
 
 @Composable
-fun HomeScreen(onTopic: (String) -> Unit, onDuas: () -> Unit, onTasbeeh: () -> Unit) {
+fun HomeScreen(onTopic: (String) -> Unit, onDuas: () -> Unit, onTasbeeh: () -> Unit, onSettings: () -> Unit) {
     val topics = remember { ContentRepository.topics }
     val duaCount = remember { ContentRepository.duas.size }
     // First topic that is not finished = recommended next lesson.
     val nextIndex = topics.indexOfFirst { LearningProgress.viewedCount(it.id) < it.steps.size }
 
     LazyColumn(Modifier.fillMaxSize()) {
-        item { HomeHeader() }
+        item { HomeHeader(onSettings) }
+        item { UpdateBanner(onSettings) }
         item { VoiceSetupBanner(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) }
         item {
             SectionTitle(
@@ -124,7 +131,7 @@ fun HomeScreen(onTopic: (String) -> Unit, onDuas: () -> Unit, onTasbeeh: () -> U
 }
 
 @Composable
-private fun HomeHeader() {
+private fun HomeHeader(onSettings: () -> Unit) {
     Box(
         Modifier
             .fillMaxWidth()
@@ -142,6 +149,9 @@ private fun HomeHeader() {
                 Spacer(Modifier.weight(1f))
                 IconButton(onClick = { LearningProgress.cycleTextScale() }) {
                     Icon(Icons.Filled.FormatSize, contentDescription = "حروف کا سائز", tint = Color.White)
+                }
+                IconButton(onClick = onSettings) {
+                    Icon(Icons.Filled.Settings, contentDescription = "ترتیبات", tint = Color.White)
                 }
             }
             ArabicText("بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ", size = 30.sp, color = AppColors.Gold)
@@ -198,6 +208,28 @@ private fun PathItem(number: Int, topic: Topic, isLast: Boolean, isNext: Boolean
                     trackColor = AppColors.CreamDeep,
                 )
                 UrduText("$seen / $total مراحل", size = 12.sp, color = AppColors.Muted)
+            }
+        }
+    }
+}
+
+/** Shown on Home when a newer version exists on GitHub. */
+@Composable
+private fun UpdateBanner(onOpen: () -> Unit) {
+    val state by Updater.state.collectAsState()
+    val available = state as? UpdateState.Available ?: return
+    AppCard(
+        Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+        onClick = onOpen,
+        highlight = true,
+        container = AppColors.GoldSoft,
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Icon(Icons.Filled.SystemUpdate, contentDescription = null, tint = AppColors.Green, modifier = Modifier.size(30.dp))
+            Spacer(Modifier.width(10.dp))
+            Column(Modifier.weight(1f)) {
+                UrduText("نیا ورژن ${available.release.version} دستیاب ہے", size = 16.sp, bold = true, color = AppColors.Green)
+                UrduText("اپڈیٹ کرنے کے لیے یہاں ٹیپ کریں", size = 13.sp, color = AppColors.Muted)
             }
         }
     }
