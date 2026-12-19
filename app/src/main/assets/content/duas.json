@@ -1368,6 +1368,142 @@
           "urdu": "اور ہمیں مسلمان بنایا"
         }
       ]
+    },
+    {
+      "id": "tasbeeh_allah",
+      "titleUr": "اللہ",
+      "titleEn": "Allah",
+      "category": "tasbeeh",
+      "arabic": "اللَّهُ",
+      "translit": "Allaah",
+      "urdu": "اللہ",
+      "english": "Allah — remembering His Name",
+      "whenUr": "ہر وقت، دل کی توجہ کے ساتھ",
+      "virtueUr": "نبی ﷺ نے فرمایا: قیامت اس وقت تک نہیں آئے گی جب تک زمین پر \"اللہ، اللہ\" کہا جاتا رہے گا۔",
+      "count": 100,
+      "source": "Sahih Muslim 148",
+      "lines": [
+        {
+          "arabic": "اللَّهُ",
+          "translit": "Allaah",
+          "urdu": "اللہ"
+        }
+      ]
+    },
+    {
+      "id": "tasbeeh_istighfar",
+      "titleUr": "استغفار",
+      "titleEn": "Istighfar",
+      "category": "tasbeeh",
+      "arabic": "أَسْتَغْفِرُ اللَّهَ",
+      "translit": "Astaghfirullaah",
+      "urdu": "میں اللہ سے معافی مانگتا ہوں",
+      "english": "I seek forgiveness from Allah",
+      "whenUr": "ہر وقت؛ نبی ﷺ روزانہ سو مرتبہ استغفار فرماتے تھے",
+      "virtueUr": "نبی ﷺ نے فرمایا: میں دن میں سو مرتبہ اللہ سے استغفار کرتا ہوں۔",
+      "count": 100,
+      "source": "Sahih Muslim 2702; Sahih al-Bukhari 6307",
+      "lines": [
+        {
+          "arabic": "أَسْتَغْفِرُ اللَّهَ",
+          "translit": "Astaghfirullaah",
+          "urdu": "میں اللہ سے معافی مانگتا ہوں"
+        }
+      ]
+    },
+    {
+      "id": "tasbeeh_tahleel",
+      "titleUr": "کلمۂ توحید",
+      "titleEn": "La ilaha illallah",
+      "category": "tasbeeh",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ",
+      "translit": "Laa ilaaha illallaah",
+      "urdu": "اللہ کے سوا کوئی معبود نہیں",
+      "english": "There is no god but Allah",
+      "whenUr": "ہر وقت",
+      "virtueUr": "نبی ﷺ نے فرمایا: سب سے افضل ذکر \"لا إله إلا اللہ\" ہے۔",
+      "count": 100,
+      "source": "Jami' at-Tirmidhi 3383 (hasan)",
+      "lines": [
+        {
+          "arabic": "لَا إِلَهَ إِلَّا اللَّهُ",
+          "translit": "Laa ilaaha illallaah",
+          "urdu": "اللہ کے سوا کوئی معبود نہیں"
+        }
+      ]
+    },
+    {
+      "id": "tasbeeh_durood",
+      "titleUr": "درود شریف",
+      "titleEn": "Sallallahu alaihi wa sallam",
+      "category": "tasbeeh",
+      "arabic": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+      "translit": "Sallallaahu 'alayhi wa sallam",
+      "urdu": "اللہ آپ ﷺ پر رحمت اور سلامتی نازل فرمائے",
+      "english": "May Allah send blessings and peace upon him (the Prophet)",
+      "whenUr": "ہر وقت، خاص طور پر جمعہ کے دن",
+      "virtueUr": "نبی ﷺ نے فرمایا: جو مجھ پر ایک بار درود بھیجتا ہے، اللہ اس پر دس رحمتیں نازل فرماتا ہے۔",
+      "count": 100,
+      "source": "Sahih Muslim 408",
+      "lines": [
+        {
+          "arabic": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+          "translit": "Sallallaahu 'alayhi wa sallam",
+          "urdu": "اللہ آپ ﷺ پر رحمت اور سلامتی نازل فرمائے"
+        }
+      ]
+    },
+    {
+      "id": "tasbeeh_subhanallah_azeem",
+      "titleUr": "سبحان اللہ وبحمدہ",
+      "titleEn": "SubhanAllahi wa bihamdihi",
+      "category": "tasbeeh",
+      "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ سُبْحَانَ اللَّهِ الْعَظِيمِ",
+      "translit": "Subhaanallaahi wa bihamdihi, Subhaanallaahil-'Azeem",
+      "urdu": "اللہ پاک ہے اپنی تعریف کے ساتھ، اللہ پاک ہے بڑی عظمت والا",
+      "english": "Glory be to Allah and praise be to Him; glory be to Allah the Magnificent",
+      "whenUr": "صبح و شام اور ہر وقت",
+      "virtueUr": "نبی ﷺ نے فرمایا: دو کلمے زبان پر ہلکے، ترازو میں بھاری اور رحمٰن کو بہت پیارے ہیں: سبحان اللہ وبحمدہ، سبحان اللہ العظیم۔",
+      "count": 100,
+      "source": "Sahih al-Bukhari 6406, 7563; Sahih Muslim 2694",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+          "translit": "Subhaanallaahi wa bihamdihi",
+          "urdu": "اللہ پاک ہے اپنی تعریف کے ساتھ"
+        },
+        {
+          "arabic": "سُبْحَانَ اللَّهِ الْعَظِيمِ",
+          "translit": "Subhaanallaahil-'Azeem",
+          "urdu": "اللہ پاک ہے بڑی عظمت والا"
+        }
+      ]
+    },
+    {
+      "id": "tasbeeh_jazallah",
+      "titleUr": "جزی اللہ عنا",
+      "titleEn": "Jazallahu anna",
+      "category": "tasbeeh",
+      "arabic": "جَزَى اللَّهُ عَنَّا سَيِّدَنَا مُحَمَّدًا مَا هُوَ أَهْلُهُ",
+      "translit": "Jazallaahu 'annaa Sayyidanaa Muhammadan maa huwa ahluh",
+      "urdu": "اللہ ہماری طرف سے ہمارے سردار محمد ﷺ کو وہ بدلہ عطا فرمائے جس کے وہ اہل ہیں",
+      "english": "May Allah reward our master Muhammad on our behalf as he deserves",
+      "whenUr": "ہر وقت؛ درود شریف کے ساتھ",
+      "virtueUr": "روایت میں ہے کہ جو یہ پڑھے، ستر فرشتے ایک ہزار دن تک اس کا ثواب لکھتے رہتے ہیں۔ (یہ روایت سند کے لحاظ سے ضعیف ہے؛ فضائلِ اعمال میں علماء اسے بیان کرتے ہیں۔)",
+      "count": 100,
+      "source": "al-Tabarani, al-Mu'jam al-Awsat 235; Abu Nu'aym, Hilyat al-Awliya — weak (da'if) chain; the narration's wording is without \"سیدنا\"",
+      "lines": [
+        {
+          "arabic": "جَزَى اللَّهُ عَنَّا سَيِّدَنَا مُحَمَّدًا",
+          "translit": "Jazallaahu 'annaa Sayyidanaa Muhammadan",
+          "urdu": "اللہ ہماری طرف سے ہمارے سردار محمد ﷺ کو بدلہ دے"
+        },
+        {
+          "arabic": "مَا هُوَ أَهْلُهُ",
+          "translit": "maa huwa ahluh",
+          "urdu": "جس کے وہ اہل ہیں"
+        }
+      ]
     }
   ]
 }

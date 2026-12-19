@@ -12,16 +12,27 @@ android {
         applicationId = "com.islambasics.app"
         minSdk = 24
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.1.0"
     }
 
+    signingConfigs {
+        // Fixed key kept in the repo so every GitHub build can update the
+        // installed app. For Play Store, use your own private key instead.
+        create("shared") {
+            storeFile = file("release.keystore")
+            storePassword = "islambasics"
+            keyAlias = "islambasics"
+            keyPassword = "islambasics"
+        }
+    }
     buildTypes {
         release {
             isMinifyEnabled = false
-            // Signed with the debug key so the APK installs directly.
-            // For Play Store, replace with your own signing config.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("shared")
+        }
+        debug {
+            signingConfig = signingConfigs.getByName("shared")
         }
     }
     compileOptions {

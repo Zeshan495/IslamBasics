@@ -23,6 +23,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.FormatSize
+import androidx.compose.material.icons.filled.TouchApp
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
@@ -41,7 +42,7 @@ import com.islambasics.app.core.ContentRepository
 import com.islambasics.app.core.Topic
 
 @Composable
-fun HomeScreen(onTopic: (String) -> Unit, onDuas: () -> Unit) {
+fun HomeScreen(onTopic: (String) -> Unit, onDuas: () -> Unit, onTasbeeh: () -> Unit) {
     val topics = remember { ContentRepository.topics }
     val duaCount = remember { ContentRepository.duas.size }
     // First topic that is not finished = recommended next lesson.
@@ -87,6 +88,25 @@ fun HomeScreen(onTopic: (String) -> Unit, onDuas: () -> Unit) {
                         UrduText("دعائیں یاد کریں", size = 19.sp, bold = true, color = AppColors.Green)
                         UrduText("سنیں، دہرائیں، اور خود کو آزمائیں", size = 14.sp, color = AppColors.Muted)
                         LatinText("$duaCount duas · $done memorised", size = 11.sp)
+                    }
+                }
+            }
+        }
+        item {
+            Spacer(Modifier.height(12.dp))
+            AppCard(Modifier.padding(horizontal = 16.dp), onClick = onTasbeeh, container = AppColors.GoldSoft) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Box(
+                        Modifier.size(56.dp).clip(RoundedCornerShape(16.dp)).background(AppColors.Gold),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Icon(Icons.Filled.TouchApp, contentDescription = null, tint = AppColors.GreenDark, modifier = Modifier.size(30.dp))
+                    }
+                    Spacer(Modifier.width(12.dp))
+                    Column(Modifier.weight(1f)) {
+                        UrduText("تسبیح", size = 19.sp, bold = true, color = AppColors.Green)
+                        UrduText("اللہ، استغفار، کلمہ، درود اور مزید — گنتی کے ساتھ", size = 14.sp, color = AppColors.Muted)
+                        LatinText("Digital tasbeeh counter", size = 11.sp)
                     }
                 }
             }

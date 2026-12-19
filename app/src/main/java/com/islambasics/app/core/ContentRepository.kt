@@ -57,6 +57,8 @@ object ContentRepository {
             whenUr = o.optString("whenUr"),
             source = o.optString("source"),
             lines = lines,
+            virtueUr = o.optString("virtueUr"),
+            count = o.optInt("count", 0),
         )
     }
 

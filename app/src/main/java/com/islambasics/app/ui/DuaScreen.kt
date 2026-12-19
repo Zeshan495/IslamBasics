@@ -173,6 +173,14 @@ private fun FullTab(dua: Dua, onMemorise: () -> Unit) {
                 }
             }
         }
+        if (dua.virtueUr.isNotBlank()) {
+            item {
+                AppCard(container = AppColors.GoldSoft) {
+                    UrduText("فضیلت", size = 15.sp, bold = true, color = AppColors.GoldDark)
+                    UrduText(dua.virtueUr, size = 17.sp)
+                }
+            }
+        }
         if (dua.english.isNotBlank()) {
             item {
                 AppCard {

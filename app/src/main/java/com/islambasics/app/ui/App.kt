@@ -20,6 +20,7 @@ object Routes {
     const val TOPIC = "topic/{id}"
     const val DUA = "dua/{id}"
     const val MEMORISE = "memorise/{id}"
+    const val TASBEEH = "tasbeeh"
 
     fun topic(id: String) = "topic/$id"
     fun dua(id: String) = "dua/$id"
@@ -46,6 +47,7 @@ fun IslamBasicsApp() {
                         HomeScreen(
                             onTopic = { nav.navigate(Routes.topic(it)) },
                             onDuas = { nav.navigate(Routes.DUAS) },
+                            onTasbeeh = { nav.navigate(Routes.TASBEEH) },
                         )
                     }
                     composable(Routes.TOPIC) { entry ->
@@ -58,6 +60,12 @@ fun IslamBasicsApp() {
                                 nav.back()
                                 nav.navigate(Routes.topic(next))
                             },
+                        )
+                    }
+                    composable(Routes.TASBEEH) {
+                        TasbeehScreen(
+                            onBack = { nav.back() },
+                            onOpenDua = { nav.navigate(Routes.dua(it)) },
                         )
                     }
                     composable(Routes.DUAS) {

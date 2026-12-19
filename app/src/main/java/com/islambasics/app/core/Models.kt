@@ -20,6 +20,10 @@ data class Dua(
     val whenUr: String,
     val source: String,
     val lines: List<DuaLine>,
+    /** Virtue / fazilat in Urdu (mainly for tasbeeh). */
+    val virtueUr: String = "",
+    /** Suggested tasbeeh count (0 = not a tasbeeh). */
+    val count: Int = 0,
 ) {
     /** Some entries (e.g. niyyah) are only Urdu wording with no Arabic text. */
     val hasArabic: Boolean get() = arabic.isNotBlank()
@@ -55,7 +59,7 @@ data class Topic(
 )
 
 object Categories {
-    val ORDER = listOf("namaz", "janaza", "eid", "wudu", "ghusl", "kalima", "daily")
+    val ORDER = listOf("tasbeeh", "namaz", "janaza", "eid", "wudu", "ghusl", "kalima", "daily")
     fun titleUr(category: String): String = when (category) {
         "namaz" -> "نماز"
         "janaza" -> "نمازِ جنازہ"
@@ -64,6 +68,7 @@ object Categories {
         "ghusl" -> "غسل"
         "kalima" -> "کلمے"
         "daily" -> "روزمرہ دعائیں"
+        "tasbeeh" -> "تسبیحات"
         else -> category
     }
 }
