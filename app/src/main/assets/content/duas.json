@@ -1,0 +1,1373 @@
+{
+  "duas": [
+    {
+      "id": "niyyah",
+      "titleUr": "نماز کی نیت",
+      "titleEn": "Intention (Niyyah)",
+      "category": "namaz",
+      "arabic": "",
+      "translit": "",
+      "urdu": "میں نیت کرتا/کرتی ہوں دو رکعت نماز فرض فجر کی، واسطے اللہ تعالیٰ کے، منہ میرا کعبہ شریف کی طرف۔ (نیت اصل میں دل کے ارادے کا نام ہے، زبان سے کہنا ضروری نہیں)",
+      "english": "Intention in the heart to pray a specific prayer for Allah; saying it aloud is not required.",
+      "whenUr": "نماز شروع کرنے سے پہلے دل میں نیت کریں",
+      "source": "Sahih al-Bukhari 1 (Actions are by intentions); Nur al-Idah, Bahishti Zewar",
+      "lines": [
+        {
+          "arabic": "",
+          "translit": "",
+          "urdu": "میں نیت کرتا/کرتی ہوں دو رکعت نماز فرض فجر کی، واسطے اللہ تعالیٰ کے، منہ میرا کعبہ شریف کی طرف۔ (نیت اصل میں دل کے ارادے کا نام ہے، زبان سے کہنا ضروری نہیں)"
+        }
+      ]
+    },
+    {
+      "id": "takbeer_tahrima",
+      "titleUr": "تکبیرِ تحریمہ",
+      "titleEn": "Takbeer Tahrima",
+      "category": "namaz",
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "translit": "Allaahu Akbar",
+      "urdu": "اللہ سب سے بڑا ہے",
+      "english": "Allah is the Greatest.",
+      "whenUr": "نیت کے بعد کانوں تک ہاتھ اٹھا کر نماز شروع کرتے وقت",
+      "source": "Sunan Abi Dawud 61, Jami at-Tirmidhi 3 (its tahrim is takbeer); Sahih Muslim 390",
+      "lines": [
+        {
+          "arabic": "اللَّهُ أَكْبَرُ",
+          "translit": "Allaahu Akbar",
+          "urdu": "اللہ سب سے بڑا ہے"
+        }
+      ]
+    },
+    {
+      "id": "takbeer",
+      "titleUr": "تکبیر (ایک رکن سے دوسرے رکن میں جاتے ہوئے)",
+      "titleEn": "Takbeer (moving between postures)",
+      "category": "namaz",
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "translit": "Allaahu Akbar",
+      "urdu": "اللہ سب سے بڑا ہے",
+      "english": "Allah is the Greatest.",
+      "whenUr": "رکوع، سجدے اور قیام میں جاتے ہوئے",
+      "source": "Sahih al-Bukhari 789, Sahih Muslim 392",
+      "lines": [
+        {
+          "arabic": "اللَّهُ أَكْبَرُ",
+          "translit": "Allaahu Akbar",
+          "urdu": "اللہ سب سے بڑا ہے"
+        }
+      ]
+    },
+    {
+      "id": "sana",
+      "titleUr": "ثناء",
+      "titleEn": "Sana (Opening praise)",
+      "category": "namaz",
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلَا إِلَهَ غَيْرُكَ",
+      "translit": "Subhaanaka Allaahumma wa bihamdika wa tabaarakasmuka wa ta'aalaa jadduka wa laa ilaaha ghayruk",
+      "urdu": "اے اللہ! تو پاک ہے اور تیری ہی تعریف ہے اور تیرا نام بڑی برکت والا ہے اور تیری شان بہت بلند ہے اور تیرے سوا کوئی معبود نہیں",
+      "english": "Glory be to You, O Allah, and praise; blessed is Your Name, exalted is Your majesty, and there is no god besides You.",
+      "whenUr": "تکبیرِ تحریمہ کے بعد ہاتھ باندھ کر پہلی رکعت میں",
+      "source": "Sunan Abi Dawud 775, 776; Jami at-Tirmidhi 243; Sahih Muslim 399 (from Umar رضی اللہ عنہ)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ",
+          "translit": "Subhaanaka Allaahumma wa bihamdika",
+          "urdu": "اے اللہ! تو پاک ہے اور تیری ہی تعریف ہے"
+        },
+        {
+          "arabic": "وَتَبَارَكَ اسْمُكَ",
+          "translit": "wa tabaarakasmuka",
+          "urdu": "اور تیرا نام بڑی برکت والا ہے"
+        },
+        {
+          "arabic": "وَتَعَالَى جَدُّكَ",
+          "translit": "wa ta'aalaa jadduka",
+          "urdu": "اور تیری شان بہت بلند ہے"
+        },
+        {
+          "arabic": "وَلَا إِلَهَ غَيْرُكَ",
+          "translit": "wa laa ilaaha ghayruk",
+          "urdu": "اور تیرے سوا کوئی معبود نہیں"
+        }
+      ]
+    },
+    {
+      "id": "taawwuz",
+      "titleUr": "تعوّذ",
+      "titleEn": "Ta'awwuz",
+      "category": "namaz",
+      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "translit": "A'oozu billaahi minash-Shaytaanir-Rajeem",
+      "urdu": "میں اللہ کی پناہ مانگتا ہوں شیطان مردود سے",
+      "english": "I seek refuge in Allah from Shaytan, the accursed.",
+      "whenUr": "ثناء کے بعد، پہلی رکعت میں قراءت سے پہلے (امام اور اکیلا نمازی)",
+      "source": "Quran 16:98; Sunan Abi Dawud 775",
+      "lines": [
+        {
+          "arabic": "أَعُوذُ بِاللَّهِ",
+          "translit": "A'oozu billaahi",
+          "urdu": "میں اللہ کی پناہ مانگتا ہوں"
+        },
+        {
+          "arabic": "مِنَ الشَّيْطَانِ الرَّجِيمِ",
+          "translit": "minash-Shaytaanir-Rajeem",
+          "urdu": "شیطان مردود سے"
+        }
+      ]
+    },
+    {
+      "id": "tasmiya",
+      "titleUr": "تسمیہ (بسم اللہ)",
+      "titleEn": "Tasmiya",
+      "category": "namaz",
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+      "translit": "Bismillaahir-Rahmaanir-Raheem",
+      "urdu": "اللہ کے نام سے شروع جو بڑا مہربان نہایت رحم والا ہے",
+      "english": "In the name of Allah, the Most Gracious, the Most Merciful.",
+      "whenUr": "ہر رکعت میں سورۂ فاتحہ سے پہلے آہستہ",
+      "source": "Quran 1:1 / 27:30; Sunan an-Nasa'i 905",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+          "translit": "Bismillaahir-Rahmaanir-Raheem",
+          "urdu": "اللہ کے نام سے شروع جو بڑا مہربان نہایت رحم والا ہے"
+        }
+      ]
+    },
+    {
+      "id": "surah_fatiha",
+      "titleUr": "سورۃ الفاتحہ",
+      "titleEn": "Surah al-Fatiha",
+      "category": "namaz",
+      "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ الرَّحْمَنِ الرَّحِيمِ مَالِكِ يَوْمِ الدِّينِ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+      "translit": "Alhamdu lillaahi Rabbil-'aalameen Ar-Rahmaanir-Raheem Maaliki Yawmid-Deen Iyyaaka na'budu wa iyyaaka nasta'een Ihdinas-Siraatal-Mustaqeem Siraatal-lazeena an'amta 'alayhim Ghayril-maghdoobi 'alayhim wa lad-daalleen",
+      "urdu": "سب تعریفیں اللہ کے لیے ہیں جو تمام جہانوں کا پالنے والا ہے بڑا مہربان نہایت رحم والا بدلے کے دن کا مالک ہم تیری ہی عبادت کرتے ہیں اور تجھ ہی سے مدد مانگتے ہیں ہمیں سیدھا راستہ دکھا ان لوگوں کا راستہ جن پر تو نے انعام کیا نہ ان کا جن پر غضب ہوا اور نہ گمراہوں کا",
+      "english": "All praise is for Allah, Lord of the worlds, the Most Gracious, the Most Merciful, Master of the Day of Judgement. You alone we worship and You alone we ask for help. Guide us to the straight path, the path of those You have blessed, not of those who earned anger nor of those who went astray.",
+      "whenUr": "ہر رکعت میں (امام اور اکیلا نمازی)؛ حنفی مسلک میں مقتدی خاموش رہتا ہے",
+      "source": "Quran 1:2-7 (Quran.com); Sahih al-Bukhari 756",
+      "lines": [
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+          "translit": "Alhamdu lillaahi Rabbil-'aalameen",
+          "urdu": "سب تعریفیں اللہ کے لیے ہیں جو تمام جہانوں کا پالنے والا ہے"
+        },
+        {
+          "arabic": "الرَّحْمَنِ الرَّحِيمِ",
+          "translit": "Ar-Rahmaanir-Raheem",
+          "urdu": "بڑا مہربان نہایت رحم والا"
+        },
+        {
+          "arabic": "مَالِكِ يَوْمِ الدِّينِ",
+          "translit": "Maaliki Yawmid-Deen",
+          "urdu": "بدلے کے دن کا مالک"
+        },
+        {
+          "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "translit": "Iyyaaka na'budu wa iyyaaka nasta'een",
+          "urdu": "ہم تیری ہی عبادت کرتے ہیں اور تجھ ہی سے مدد مانگتے ہیں"
+        },
+        {
+          "arabic": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+          "translit": "Ihdinas-Siraatal-Mustaqeem",
+          "urdu": "ہمیں سیدھا راستہ دکھا"
+        },
+        {
+          "arabic": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+          "translit": "Siraatal-lazeena an'amta 'alayhim",
+          "urdu": "ان لوگوں کا راستہ جن پر تو نے انعام کیا"
+        },
+        {
+          "arabic": "غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+          "translit": "Ghayril-maghdoobi 'alayhim wa lad-daalleen",
+          "urdu": "نہ ان کا جن پر غضب ہوا اور نہ گمراہوں کا"
+        }
+      ]
+    },
+    {
+      "id": "ameen",
+      "titleUr": "آمین",
+      "titleEn": "Ameen",
+      "category": "namaz",
+      "arabic": "آمِينَ",
+      "translit": "Aameen",
+      "urdu": "اے اللہ! قبول فرما",
+      "english": "O Allah, accept (our prayer).",
+      "whenUr": "سورۂ فاتحہ ختم ہونے پر آہستہ (حنفی)",
+      "source": "Sahih al-Bukhari 780, Sahih Muslim 410",
+      "lines": [
+        {
+          "arabic": "آمِينَ",
+          "translit": "Aameen",
+          "urdu": "اے اللہ! قبول فرما"
+        }
+      ]
+    },
+    {
+      "id": "surah_ikhlas",
+      "titleUr": "سورۃ الاخلاص",
+      "titleEn": "Surah al-Ikhlas",
+      "category": "namaz",
+      "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+      "translit": "Qul huwallaahu ahad Allaahus-Samad Lam yalid wa lam yoolad Wa lam yakul-lahoo kufuwan ahad",
+      "urdu": "کہہ دیجیے: وہ اللہ ایک ہے اللہ بے نیاز ہے نہ اس کی کوئی اولاد ہے اور نہ وہ کسی کی اولاد ہے اور کوئی اس کے برابر نہیں",
+      "english": "Say: He is Allah, the One. Allah, the Self-Sufficient. He neither begets nor was born, and there is none equal to Him.",
+      "whenUr": "سورۂ فاتحہ کے بعد پہلی دو رکعتوں میں",
+      "source": "Quran 112 (Quran.com)",
+      "lines": [
+        {
+          "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+          "translit": "Qul huwallaahu ahad",
+          "urdu": "کہہ دیجیے: وہ اللہ ایک ہے"
+        },
+        {
+          "arabic": "اللَّهُ الصَّمَدُ",
+          "translit": "Allaahus-Samad",
+          "urdu": "اللہ بے نیاز ہے"
+        },
+        {
+          "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "translit": "Lam yalid wa lam yoolad",
+          "urdu": "نہ اس کی کوئی اولاد ہے اور نہ وہ کسی کی اولاد ہے"
+        },
+        {
+          "arabic": "وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+          "translit": "Wa lam yakul-lahoo kufuwan ahad",
+          "urdu": "اور کوئی اس کے برابر نہیں"
+        }
+      ]
+    },
+    {
+      "id": "surah_kausar",
+      "titleUr": "سورۃ الکوثر",
+      "titleEn": "Surah al-Kawthar",
+      "category": "namaz",
+      "arabic": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ فَصَلِّ لِرَبِّكَ وَانْحَرْ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ",
+      "translit": "Innaa a'tainaakal-Kawthar Fasalli li Rabbika wanhar Inna shaani'aka huwal-abtar",
+      "urdu": "بے شک ہم نے آپ کو کوثر عطا کی پس اپنے رب کے لیے نماز پڑھیں اور قربانی کریں بے شک آپ کا دشمن ہی بے نام و نشان ہے",
+      "english": "Indeed We have given you al-Kawthar. So pray to your Lord and sacrifice. Indeed your enemy is the one cut off.",
+      "whenUr": "سورۂ فاتحہ کے بعد پہلی دو رکعتوں میں",
+      "source": "Quran 108 (Quran.com)",
+      "lines": [
+        {
+          "arabic": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ",
+          "translit": "Innaa a'tainaakal-Kawthar",
+          "urdu": "بے شک ہم نے آپ کو کوثر عطا کی"
+        },
+        {
+          "arabic": "فَصَلِّ لِرَبِّكَ وَانْحَرْ",
+          "translit": "Fasalli li Rabbika wanhar",
+          "urdu": "پس اپنے رب کے لیے نماز پڑھیں اور قربانی کریں"
+        },
+        {
+          "arabic": "إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ",
+          "translit": "Inna shaani'aka huwal-abtar",
+          "urdu": "بے شک آپ کا دشمن ہی بے نام و نشان ہے"
+        }
+      ]
+    },
+    {
+      "id": "surah_asr",
+      "titleUr": "سورۃ العصر",
+      "titleEn": "Surah al-Asr",
+      "category": "namaz",
+      "arabic": "وَالْعَصْرِ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+      "translit": "Wal-'Asr Innal-insaana lafee khusr Illal-lazeena aamanoo wa 'amilus-saalihaati wa tawaasaw bil-haqqi wa tawaasaw bis-sabr",
+      "urdu": "زمانے کی قسم بے شک انسان گھاٹے میں ہے سوائے ان کے جو ایمان لائے اور نیک عمل کیے اور ایک دوسرے کو حق کی تلقین کی اور ایک دوسرے کو صبر کی تلقین کی",
+      "english": "By time, mankind is surely in loss, except those who believe, do good deeds, and urge one another to truth and to patience.",
+      "whenUr": "سورۂ فاتحہ کے بعد پہلی دو رکعتوں میں",
+      "source": "Quran 103 (Quran.com)",
+      "lines": [
+        {
+          "arabic": "وَالْعَصْرِ",
+          "translit": "Wal-'Asr",
+          "urdu": "زمانے کی قسم"
+        },
+        {
+          "arabic": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+          "translit": "Innal-insaana lafee khusr",
+          "urdu": "بے شک انسان گھاٹے میں ہے"
+        },
+        {
+          "arabic": "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ",
+          "translit": "Illal-lazeena aamanoo wa 'amilus-saalihaati",
+          "urdu": "سوائے ان کے جو ایمان لائے اور نیک عمل کیے"
+        },
+        {
+          "arabic": "وَتَوَاصَوْا بِالْحَقِّ",
+          "translit": "wa tawaasaw bil-haqqi",
+          "urdu": "اور ایک دوسرے کو حق کی تلقین کی"
+        },
+        {
+          "arabic": "وَتَوَاصَوْا بِالصَّبْرِ",
+          "translit": "wa tawaasaw bis-sabr",
+          "urdu": "اور ایک دوسرے کو صبر کی تلقین کی"
+        }
+      ]
+    },
+    {
+      "id": "ruku_tasbeeh",
+      "titleUr": "رکوع کی تسبیح",
+      "titleEn": "Ruku Tasbeeh",
+      "category": "namaz",
+      "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+      "translit": "Subhaana Rabbiyal-'Azeem",
+      "urdu": "پاک ہے میرا رب جو بڑی عظمت والا ہے",
+      "english": "Glory be to my Lord, the Magnificent.",
+      "whenUr": "رکوع میں کم از کم ۳ بار",
+      "source": "Sahih Muslim 772; Sunan Abi Dawud 869, 871; Jami at-Tirmidhi 261",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+          "translit": "Subhaana Rabbiyal-'Azeem",
+          "urdu": "پاک ہے میرا رب جو بڑی عظمت والا ہے"
+        }
+      ]
+    },
+    {
+      "id": "tasmee",
+      "titleUr": "تسمیع",
+      "titleEn": "Tasmee'",
+      "category": "namaz",
+      "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+      "translit": "Sami'allaahu liman hamidah",
+      "urdu": "اللہ نے اس کی سن لی جس نے اس کی تعریف کی",
+      "english": "Allah hears the one who praises Him.",
+      "whenUr": "رکوع سے اٹھتے ہوئے (امام اور اکیلا نمازی)",
+      "source": "Sahih al-Bukhari 789, 732; Sahih Muslim 392",
+      "lines": [
+        {
+          "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+          "translit": "Sami'allaahu liman hamidah",
+          "urdu": "اللہ نے اس کی سن لی جس نے اس کی تعریف کی"
+        }
+      ]
+    },
+    {
+      "id": "tahmeed",
+      "titleUr": "تحمید",
+      "titleEn": "Tahmeed",
+      "category": "namaz",
+      "arabic": "رَبَّنَا لَكَ الْحَمْدُ",
+      "translit": "Rabbanaa lakal-hamd",
+      "urdu": "اے ہمارے رب! سب تعریف تیرے ہی لیے ہے",
+      "english": "Our Lord, to You belongs all praise.",
+      "whenUr": "رکوع کے بعد سیدھے کھڑے ہو کر (قومہ میں)",
+      "source": "Sahih al-Bukhari 732, 789; Sahih Muslim 411",
+      "lines": [
+        {
+          "arabic": "رَبَّنَا لَكَ الْحَمْدُ",
+          "translit": "Rabbanaa lakal-hamd",
+          "urdu": "اے ہمارے رب! سب تعریف تیرے ہی لیے ہے"
+        }
+      ]
+    },
+    {
+      "id": "sajdah_tasbeeh",
+      "titleUr": "سجدے کی تسبیح",
+      "titleEn": "Sajdah Tasbeeh",
+      "category": "namaz",
+      "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+      "translit": "Subhaana Rabbiyal-A'laa",
+      "urdu": "پاک ہے میرا رب جو سب سے بلند ہے",
+      "english": "Glory be to my Lord, the Most High.",
+      "whenUr": "ہر سجدے میں کم از کم ۳ بار",
+      "source": "Sahih Muslim 772; Sunan Abi Dawud 869, 871; Jami at-Tirmidhi 261",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+          "translit": "Subhaana Rabbiyal-A'laa",
+          "urdu": "پاک ہے میرا رب جو سب سے بلند ہے"
+        }
+      ]
+    },
+    {
+      "id": "jalsa_dua",
+      "titleUr": "جلسہ کی دعا (مستحب)",
+      "titleEn": "Dua between the two sajdahs",
+      "category": "namaz",
+      "arabic": "رَبِّ اغْفِرْ لِي رَبِّ اغْفِرْ لِي",
+      "translit": "Rabbighfir lee Rabbighfir lee",
+      "urdu": "اے میرے رب! مجھے بخش دے اے میرے رب! مجھے بخش دے",
+      "english": "My Lord, forgive me. My Lord, forgive me.",
+      "whenUr": "دونوں سجدوں کے درمیان بیٹھ کر (مستحب، خاص طور پر نفل میں)",
+      "source": "Sunan Ibn Majah 897; Sunan an-Nasa'i 1069; Sunan Abi Dawud 874",
+      "lines": [
+        {
+          "arabic": "رَبِّ اغْفِرْ لِي",
+          "translit": "Rabbighfir lee",
+          "urdu": "اے میرے رب! مجھے بخش دے"
+        },
+        {
+          "arabic": "رَبِّ اغْفِرْ لِي",
+          "translit": "Rabbighfir lee",
+          "urdu": "اے میرے رب! مجھے بخش دے"
+        }
+      ]
+    },
+    {
+      "id": "tashahhud",
+      "titleUr": "تشہد (التحیات)",
+      "titleEn": "Tashahhud (At-Tahiyyat)",
+      "category": "namaz",
+      "arabic": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+      "translit": "At-tahiyyaatu lillaahi was-salawaatu wat-tayyibaat As-salaamu 'alayka ayyuhan-Nabiyyu wa rahmatullaahi wa barakaatuh As-salaamu 'alaynaa wa 'alaa 'ibaadillaahis-saaliheen Ash-hadu al-laa ilaaha illallaahu wa ash-hadu anna Muhammadan 'abduhoo wa rasooluh",
+      "urdu": "تمام قولی عبادتیں اللہ کے لیے ہیں اور تمام بدنی اور مالی عبادتیں بھی اے نبی ﷺ! آپ پر سلام ہو اور اللہ کی رحمت اور اس کی برکتیں سلام ہو ہم پر اور اللہ کے نیک بندوں پر میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں اور میں گواہی دیتا ہوں کہ محمد ﷺ اللہ کے بندے اور رسول ہیں",
+      "english": "All greetings, prayers and pure words are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and Messenger.",
+      "whenUr": "ہر قعدہ میں (دو رکعت کے بعد اور آخری رکعت میں)",
+      "source": "Sahih al-Bukhari 831, 6265; Sahih Muslim 402 (Ibn Mas'ud رضی اللہ عنہ)",
+      "lines": [
+        {
+          "arabic": "التَّحِيَّاتُ لِلَّهِ",
+          "translit": "At-tahiyyaatu lillaahi",
+          "urdu": "تمام قولی عبادتیں اللہ کے لیے ہیں"
+        },
+        {
+          "arabic": "وَالصَّلَوَاتُ وَالطَّيِّبَاتُ",
+          "translit": "was-salawaatu wat-tayyibaat",
+          "urdu": "اور تمام بدنی اور مالی عبادتیں بھی"
+        },
+        {
+          "arabic": "السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ",
+          "translit": "As-salaamu 'alayka ayyuhan-Nabiyyu",
+          "urdu": "اے نبی ﷺ! آپ پر سلام ہو"
+        },
+        {
+          "arabic": "وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+          "translit": "wa rahmatullaahi wa barakaatuh",
+          "urdu": "اور اللہ کی رحمت اور اس کی برکتیں"
+        },
+        {
+          "arabic": "السَّلَامُ عَلَيْنَا",
+          "translit": "As-salaamu 'alaynaa",
+          "urdu": "سلام ہو ہم پر"
+        },
+        {
+          "arabic": "وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ",
+          "translit": "wa 'alaa 'ibaadillaahis-saaliheen",
+          "urdu": "اور اللہ کے نیک بندوں پر"
+        },
+        {
+          "arabic": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ",
+          "translit": "Ash-hadu al-laa ilaaha illallaahu",
+          "urdu": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں"
+        },
+        {
+          "arabic": "وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+          "translit": "wa ash-hadu anna Muhammadan 'abduhoo wa rasooluh",
+          "urdu": "اور میں گواہی دیتا ہوں کہ محمد ﷺ اللہ کے بندے اور رسول ہیں"
+        }
+      ]
+    },
+    {
+      "id": "durood_ibrahimi",
+      "titleUr": "درودِ ابراہیمی",
+      "titleEn": "Durood Ibrahimi",
+      "category": "namaz",
+      "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+      "translit": "Allaahumma salli 'alaa Muhammadin wa 'alaa aali Muhammadin kamaa sallayta 'alaa Ibraaheema wa 'alaa aali Ibraaheema innaka Hameedum-Majeed Allaahumma baarik 'alaa Muhammadin wa 'alaa aali Muhammadin kamaa baarakta 'alaa Ibraaheema wa 'alaa aali Ibraaheema innaka Hameedum-Majeed",
+      "urdu": "اے اللہ! رحمت نازل فرما محمد ﷺ پر اور محمد ﷺ کی آل پر جیسے تو نے رحمت نازل فرمائی ابراہیم علیہ السلام پر اور ابراہیم علیہ السلام کی آل پر بے شک تو تعریف والا، بزرگی والا ہے اے اللہ! برکت نازل فرما محمد ﷺ پر اور محمد ﷺ کی آل پر جیسے تو نے برکت نازل فرمائی ابراہیم علیہ السلام پر اور ابراہیم علیہ السلام کی آل پر بے شک تو تعریف والا، بزرگی والا ہے",
+      "english": "O Allah, send prayers upon Muhammad and the family of Muhammad as You sent prayers upon Ibrahim and the family of Ibrahim; You are Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad as You blessed Ibrahim and the family of Ibrahim; You are Praiseworthy, Glorious.",
+      "whenUr": "آخری قعدہ میں تشہد کے بعد؛ نمازِ جنازہ میں دوسری تکبیر کے بعد",
+      "source": "Sahih al-Bukhari 3370, 6357; Sahih Muslim 406 (Ka'b ibn Ujrah رضی اللہ عنہ)",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ",
+          "translit": "Allaahumma salli 'alaa Muhammadin",
+          "urdu": "اے اللہ! رحمت نازل فرما محمد ﷺ پر"
+        },
+        {
+          "arabic": "وَعَلَى آلِ مُحَمَّدٍ",
+          "translit": "wa 'alaa aali Muhammadin",
+          "urdu": "اور محمد ﷺ کی آل پر"
+        },
+        {
+          "arabic": "كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ",
+          "translit": "kamaa sallayta 'alaa Ibraaheema",
+          "urdu": "جیسے تو نے رحمت نازل فرمائی ابراہیم علیہ السلام پر"
+        },
+        {
+          "arabic": "وَعَلَى آلِ إِبْرَاهِيمَ",
+          "translit": "wa 'alaa aali Ibraaheema",
+          "urdu": "اور ابراہیم علیہ السلام کی آل پر"
+        },
+        {
+          "arabic": "إِنَّكَ حَمِيدٌ مَجِيدٌ",
+          "translit": "innaka Hameedum-Majeed",
+          "urdu": "بے شک تو تعریف والا، بزرگی والا ہے"
+        },
+        {
+          "arabic": "اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ",
+          "translit": "Allaahumma baarik 'alaa Muhammadin",
+          "urdu": "اے اللہ! برکت نازل فرما محمد ﷺ پر"
+        },
+        {
+          "arabic": "وَعَلَى آلِ مُحَمَّدٍ",
+          "translit": "wa 'alaa aali Muhammadin",
+          "urdu": "اور محمد ﷺ کی آل پر"
+        },
+        {
+          "arabic": "كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ",
+          "translit": "kamaa baarakta 'alaa Ibraaheema",
+          "urdu": "جیسے تو نے برکت نازل فرمائی ابراہیم علیہ السلام پر"
+        },
+        {
+          "arabic": "وَعَلَى آلِ إِبْرَاهِيمَ",
+          "translit": "wa 'alaa aali Ibraaheema",
+          "urdu": "اور ابراہیم علیہ السلام کی آل پر"
+        },
+        {
+          "arabic": "إِنَّكَ حَمِيدٌ مَجِيدٌ",
+          "translit": "innaka Hameedum-Majeed",
+          "urdu": "بے شک تو تعریف والا، بزرگی والا ہے"
+        }
+      ]
+    },
+    {
+      "id": "dua_masura",
+      "titleUr": "دعائے ماثورہ",
+      "titleEn": "Dua Ma'thura",
+      "category": "namaz",
+      "arabic": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+      "translit": "Allaahumma innee zalamtu nafsee zulman kaseeran wa laa yaghfirudh-dhunooba illaa anta faghfir lee maghfiratam-min 'indika warhamnee innaka antal-Ghafoorur-Raheem",
+      "urdu": "اے اللہ! میں نے اپنی جان پر ظلم کیا بہت زیادہ ظلم اور تیرے سوا کوئی گناہوں کو نہیں بخشتا پس تو اپنی طرف سے مجھے بخش دے اور مجھ پر رحم فرما بے شک تو ہی بخشنے والا، رحم کرنے والا ہے",
+      "english": "O Allah, I have wronged myself greatly, and none forgives sins except You; so forgive me with forgiveness from You and have mercy on me. Indeed You are the Most Forgiving, the Most Merciful.",
+      "whenUr": "آخری قعدہ میں درود شریف کے بعد، سلام سے پہلے",
+      "source": "Sahih al-Bukhari 834, 6326; Sahih Muslim 2705 (taught to Abu Bakr رضی اللہ عنہ)",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي",
+          "translit": "Allaahumma innee zalamtu nafsee",
+          "urdu": "اے اللہ! میں نے اپنی جان پر ظلم کیا"
+        },
+        {
+          "arabic": "ظُلْمًا كَثِيرًا",
+          "translit": "zulman kaseeran",
+          "urdu": "بہت زیادہ ظلم"
+        },
+        {
+          "arabic": "وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+          "translit": "wa laa yaghfirudh-dhunooba illaa anta",
+          "urdu": "اور تیرے سوا کوئی گناہوں کو نہیں بخشتا"
+        },
+        {
+          "arabic": "فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ",
+          "translit": "faghfir lee maghfiratam-min 'indika",
+          "urdu": "پس تو اپنی طرف سے مجھے بخش دے"
+        },
+        {
+          "arabic": "وَارْحَمْنِي",
+          "translit": "warhamnee",
+          "urdu": "اور مجھ پر رحم فرما"
+        },
+        {
+          "arabic": "إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+          "translit": "innaka antal-Ghafoorur-Raheem",
+          "urdu": "بے شک تو ہی بخشنے والا، رحم کرنے والا ہے"
+        }
+      ]
+    },
+    {
+      "id": "salam",
+      "titleUr": "سلام",
+      "titleEn": "Salam (ending the prayer)",
+      "category": "namaz",
+      "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+      "translit": "As-salaamu 'alaykum wa rahmatullaah",
+      "urdu": "تم پر سلامتی ہو اور اللہ کی رحمت",
+      "english": "Peace be upon you and the mercy of Allah.",
+      "whenUr": "نماز کے آخر میں پہلے دائیں، پھر بائیں طرف منہ پھیر کر",
+      "source": "Sunan Abi Dawud 996; Jami at-Tirmidhi 295; Sahih Muslim 582",
+      "lines": [
+        {
+          "arabic": "السَّلَامُ عَلَيْكُمْ",
+          "translit": "As-salaamu 'alaykum",
+          "urdu": "تم پر سلامتی ہو"
+        },
+        {
+          "arabic": "وَرَحْمَةُ اللَّهِ",
+          "translit": "wa rahmatullaah",
+          "urdu": "اور اللہ کی رحمت"
+        }
+      ]
+    },
+    {
+      "id": "dua_qunoot",
+      "titleUr": "دعائے قنوت",
+      "titleEn": "Dua Qunoot (Witr)",
+      "category": "namaz",
+      "arabic": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ وَنُثْنِي عَلَيْكَ الْخَيْرَ وَنَشْكُرُكَ وَلَا نَكْفُرُكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ وَإِلَيْكَ نَسْعَى وَنَحْفِدُ وَنَرْجُو رَحْمَتَكَ وَنَخْشَى عَذَابَكَ إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ",
+      "translit": "Allaahumma innaa nasta'eenuka wa nastaghfiruka wa nu'minu bika wa natawakkalu 'alayka wa nusnee 'alaykal-khayra wa nashkuruka wa laa nakfuruka wa nakhla'u wa natruku may-yafjuruk Allaahumma iyyaaka na'budu wa laka nusallee wa nasjudu wa ilayka nas'aa wa nahfidu wa narjoo rahmataka wa nakhshaa 'adhaabaka inna 'adhaabaka bil-kuffaari mulhiq",
+      "urdu": "اے اللہ! ہم تجھ سے مدد مانگتے ہیں اور تجھ سے بخشش مانگتے ہیں اور تجھ پر ایمان لاتے ہیں اور تجھ پر بھروسہ کرتے ہیں اور تیری بہت اچھی تعریف کرتے ہیں اور تیرا شکر کرتے ہیں اور تیری ناشکری نہیں کرتے اور جو تیری نافرمانی کرے ہم اس سے الگ ہوتے اور اسے چھوڑتے ہیں اے اللہ! ہم تیری ہی عبادت کرتے ہیں اور تیرے ہی لیے نماز پڑھتے اور سجدہ کرتے ہیں اور تیری ہی طرف دوڑتے اور جلدی کرتے ہیں اور تیری رحمت کی امید رکھتے ہیں اور تیرے عذاب سے ڈرتے ہیں بے شک تیرا عذاب کافروں کو پہنچنے والا ہے",
+      "english": "O Allah, we seek Your help and Your forgiveness, believe in You, rely on You, praise You with all good, thank You and are not ungrateful to You; we cast off and leave whoever disobeys You. O Allah, You alone we worship, to You we pray and prostrate, towards You we strive and hasten; we hope for Your mercy and fear Your punishment. Surely Your punishment will overtake the disbelievers.",
+      "whenUr": "وتر کی تیسری رکعت میں سورت کے بعد، تکبیر کہہ کر ہاتھ باندھ کر، رکوع سے پہلے",
+      "source": "Musannaf Ibn Abi Shaybah (Kitab al-Salah, qunut of Umar رضی اللہ عنہ); al-Bayhaqi, al-Sunan al-Kubra 2/210; Marasil Abi Dawud; Nur al-Idah; Bahishti Zewar",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ",
+          "translit": "Allaahumma innaa nasta'eenuka",
+          "urdu": "اے اللہ! ہم تجھ سے مدد مانگتے ہیں"
+        },
+        {
+          "arabic": "وَنَسْتَغْفِرُكَ",
+          "translit": "wa nastaghfiruka",
+          "urdu": "اور تجھ سے بخشش مانگتے ہیں"
+        },
+        {
+          "arabic": "وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ",
+          "translit": "wa nu'minu bika wa natawakkalu 'alayka",
+          "urdu": "اور تجھ پر ایمان لاتے ہیں اور تجھ پر بھروسہ کرتے ہیں"
+        },
+        {
+          "arabic": "وَنُثْنِي عَلَيْكَ الْخَيْرَ",
+          "translit": "wa nusnee 'alaykal-khayra",
+          "urdu": "اور تیری بہت اچھی تعریف کرتے ہیں"
+        },
+        {
+          "arabic": "وَنَشْكُرُكَ وَلَا نَكْفُرُكَ",
+          "translit": "wa nashkuruka wa laa nakfuruka",
+          "urdu": "اور تیرا شکر کرتے ہیں اور تیری ناشکری نہیں کرتے"
+        },
+        {
+          "arabic": "وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ",
+          "translit": "wa nakhla'u wa natruku may-yafjuruk",
+          "urdu": "اور جو تیری نافرمانی کرے ہم اس سے الگ ہوتے اور اسے چھوڑتے ہیں"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِيَّاكَ نَعْبُدُ",
+          "translit": "Allaahumma iyyaaka na'budu",
+          "urdu": "اے اللہ! ہم تیری ہی عبادت کرتے ہیں"
+        },
+        {
+          "arabic": "وَلَكَ نُصَلِّي وَنَسْجُدُ",
+          "translit": "wa laka nusallee wa nasjudu",
+          "urdu": "اور تیرے ہی لیے نماز پڑھتے اور سجدہ کرتے ہیں"
+        },
+        {
+          "arabic": "وَإِلَيْكَ نَسْعَى وَنَحْفِدُ",
+          "translit": "wa ilayka nas'aa wa nahfidu",
+          "urdu": "اور تیری ہی طرف دوڑتے اور جلدی کرتے ہیں"
+        },
+        {
+          "arabic": "وَنَرْجُو رَحْمَتَكَ",
+          "translit": "wa narjoo rahmataka",
+          "urdu": "اور تیری رحمت کی امید رکھتے ہیں"
+        },
+        {
+          "arabic": "وَنَخْشَى عَذَابَكَ",
+          "translit": "wa nakhshaa 'adhaabaka",
+          "urdu": "اور تیرے عذاب سے ڈرتے ہیں"
+        },
+        {
+          "arabic": "إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ",
+          "translit": "inna 'adhaabaka bil-kuffaari mulhiq",
+          "urdu": "بے شک تیرا عذاب کافروں کو پہنچنے والا ہے"
+        }
+      ]
+    },
+    {
+      "id": "after_salah_istighfar",
+      "titleUr": "سلام کے بعد کا ذکر",
+      "titleEn": "Dhikr after Salah",
+      "category": "namaz",
+      "arabic": "أَسْتَغْفِرُ اللَّهَ أَسْتَغْفِرُ اللَّهَ أَسْتَغْفِرُ اللَّهَ اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+      "translit": "Astaghfirullaah Astaghfirullaah Astaghfirullaah Allaahumma antas-Salaamu wa minkas-salaamu tabaarakta yaa Dhal-Jalaali wal-Ikraam",
+      "urdu": "میں اللہ سے بخشش مانگتا ہوں میں اللہ سے بخشش مانگتا ہوں میں اللہ سے بخشش مانگتا ہوں اے اللہ! تو سلامتی والا ہے اور تیری ہی طرف سے سلامتی ہے تو بڑی برکت والا ہے، اے عظمت اور عزت والے",
+      "english": "I seek Allah's forgiveness (3 times). O Allah, You are Peace and from You is peace; blessed are You, O Possessor of majesty and honour.",
+      "whenUr": "فرض نماز کا سلام پھیرنے کے فوراً بعد",
+      "source": "Sahih Muslim 591 (Thawban رضی اللہ عنہ)",
+      "lines": [
+        {
+          "arabic": "أَسْتَغْفِرُ اللَّهَ",
+          "translit": "Astaghfirullaah",
+          "urdu": "میں اللہ سے بخشش مانگتا ہوں"
+        },
+        {
+          "arabic": "أَسْتَغْفِرُ اللَّهَ",
+          "translit": "Astaghfirullaah",
+          "urdu": "میں اللہ سے بخشش مانگتا ہوں"
+        },
+        {
+          "arabic": "أَسْتَغْفِرُ اللَّهَ",
+          "translit": "Astaghfirullaah",
+          "urdu": "میں اللہ سے بخشش مانگتا ہوں"
+        },
+        {
+          "arabic": "اللَّهُمَّ أَنْتَ السَّلَامُ",
+          "translit": "Allaahumma antas-Salaamu",
+          "urdu": "اے اللہ! تو سلامتی والا ہے"
+        },
+        {
+          "arabic": "وَمِنْكَ السَّلَامُ",
+          "translit": "wa minkas-salaamu",
+          "urdu": "اور تیری ہی طرف سے سلامتی ہے"
+        },
+        {
+          "arabic": "تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+          "translit": "tabaarakta yaa Dhal-Jalaali wal-Ikraam",
+          "urdu": "تو بڑی برکت والا ہے، اے عظمت اور عزت والے"
+        }
+      ]
+    },
+    {
+      "id": "janaza_niyyah",
+      "titleUr": "نمازِ جنازہ کی نیت",
+      "titleEn": "Intention for Janaza",
+      "category": "janaza",
+      "arabic": "",
+      "translit": "",
+      "urdu": "میں نیت کرتا/کرتی ہوں نمازِ جنازہ کی، چار تکبیروں کے ساتھ، ثناء اللہ تعالیٰ کے لیے، درود نبی کریم ﷺ کے لیے، دعا اس میت کے لیے، پیچھے اس امام کے، منہ میرا کعبہ شریف کی طرف۔ (نیت دل کا ارادہ ہے)",
+      "english": "Intention to pray the funeral prayer with four takbeers for Allah, as dua for the deceased.",
+      "whenUr": "نمازِ جنازہ شروع کرنے سے پہلے دل میں",
+      "source": "Bahishti Zewar; Nur al-Idah (Bab al-Jana'iz)",
+      "lines": [
+        {
+          "arabic": "",
+          "translit": "",
+          "urdu": "میں نیت کرتا/کرتی ہوں نمازِ جنازہ کی، چار تکبیروں کے ساتھ، ثناء اللہ تعالیٰ کے لیے، درود نبی کریم ﷺ کے لیے، دعا اس میت کے لیے، پیچھے اس امام کے، منہ میرا کعبہ شریف کی طرف۔ (نیت دل کا ارادہ ہے)"
+        }
+      ]
+    },
+    {
+      "id": "janaza_sana",
+      "titleUr": "نمازِ جنازہ کی ثناء",
+      "titleEn": "Sana of Janaza",
+      "category": "janaza",
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَجَلَّ ثَنَاؤُكَ وَلَا إِلَهَ غَيْرُكَ",
+      "translit": "Subhaanaka Allaahumma wa bihamdika wa tabaarakasmuka wa ta'aalaa jadduka wa jalla sanaa'uka wa laa ilaaha ghayruk",
+      "urdu": "اے اللہ! تو پاک ہے اور تیری ہی تعریف ہے اور تیرا نام بڑی برکت والا ہے اور تیری شان بہت بلند ہے اور تیری تعریف بڑی عظمت والی ہے اور تیرے سوا کوئی معبود نہیں",
+      "english": "Glory be to You, O Allah, and praise; blessed is Your Name, exalted is Your majesty, great is Your praise, and there is no god besides You.",
+      "whenUr": "نمازِ جنازہ میں پہلی تکبیر کے بعد",
+      "source": "Base text: Sunan Abi Dawud 775, Jami at-Tirmidhi 243; addition «وَجَلَّ ثَنَاؤُكَ» in janaza per al-Durr al-Mukhtar (1/488) and Hanafi manuals (Bahishti Zewar)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ",
+          "translit": "Subhaanaka Allaahumma wa bihamdika",
+          "urdu": "اے اللہ! تو پاک ہے اور تیری ہی تعریف ہے"
+        },
+        {
+          "arabic": "وَتَبَارَكَ اسْمُكَ",
+          "translit": "wa tabaarakasmuka",
+          "urdu": "اور تیرا نام بڑی برکت والا ہے"
+        },
+        {
+          "arabic": "وَتَعَالَى جَدُّكَ",
+          "translit": "wa ta'aalaa jadduka",
+          "urdu": "اور تیری شان بہت بلند ہے"
+        },
+        {
+          "arabic": "وَجَلَّ ثَنَاؤُكَ",
+          "translit": "wa jalla sanaa'uka",
+          "urdu": "اور تیری تعریف بڑی عظمت والی ہے"
+        },
+        {
+          "arabic": "وَلَا إِلَهَ غَيْرُكَ",
+          "translit": "wa laa ilaaha ghayruk",
+          "urdu": "اور تیرے سوا کوئی معبود نہیں"
+        }
+      ]
+    },
+    {
+      "id": "janaza_dua_adult",
+      "titleUr": "بالغ مرد و عورت کی دعا",
+      "titleEn": "Janaza dua for an adult",
+      "category": "janaza",
+      "arabic": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ",
+      "translit": "Allaahummagh-fir li hayyinaa wa mayyitinaa wa shaahidinaa wa ghaa'ibinaa wa sagheerinaa wa kabeerinaa wa zakarinaa wa unsaanaa Allaahumma man ahyaytahoo minnaa fa ahyihee 'alal-Islaam wa man tawaffaytahoo minnaa fa tawaffahoo 'alal-eemaan",
+      "urdu": "اے اللہ! ہمارے زندوں اور مُردوں کو بخش دے اور ہمارے حاضر اور غائب کو اور ہمارے چھوٹوں اور بڑوں کو اور ہمارے مردوں اور عورتوں کو اے اللہ! ہم میں سے جسے تو زندہ رکھے اسے اسلام پر زندہ رکھ اور ہم میں سے جسے تو موت دے اسے ایمان پر موت دے",
+      "english": "O Allah, forgive our living and our dead, those present and those absent, our young and our old, our males and our females. O Allah, whomever of us You keep alive, keep him alive upon Islam, and whomever of us You cause to die, cause him to die upon faith.",
+      "whenUr": "نمازِ جنازہ میں تیسری تکبیر کے بعد (میت بالغ ہو، مرد یا عورت)",
+      "source": "Jami at-Tirmidhi 1024; Sunan Abi Dawud 3201; Sunan Ibn Majah 1498",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا",
+          "translit": "Allaahummagh-fir li hayyinaa wa mayyitinaa",
+          "urdu": "اے اللہ! ہمارے زندوں اور مُردوں کو بخش دے"
+        },
+        {
+          "arabic": "وَشَاهِدِنَا وَغَائِبِنَا",
+          "translit": "wa shaahidinaa wa ghaa'ibinaa",
+          "urdu": "اور ہمارے حاضر اور غائب کو"
+        },
+        {
+          "arabic": "وَصَغِيرِنَا وَكَبِيرِنَا",
+          "translit": "wa sagheerinaa wa kabeerinaa",
+          "urdu": "اور ہمارے چھوٹوں اور بڑوں کو"
+        },
+        {
+          "arabic": "وَذَكَرِنَا وَأُنْثَانَا",
+          "translit": "wa zakarinaa wa unsaanaa",
+          "urdu": "اور ہمارے مردوں اور عورتوں کو"
+        },
+        {
+          "arabic": "اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا",
+          "translit": "Allaahumma man ahyaytahoo minnaa",
+          "urdu": "اے اللہ! ہم میں سے جسے تو زندہ رکھے"
+        },
+        {
+          "arabic": "فَأَحْيِهِ عَلَى الْإِسْلَامِ",
+          "translit": "fa ahyihee 'alal-Islaam",
+          "urdu": "اسے اسلام پر زندہ رکھ"
+        },
+        {
+          "arabic": "وَمَنْ تَوَفَّيْتَهُ مِنَّا",
+          "translit": "wa man tawaffaytahoo minnaa",
+          "urdu": "اور ہم میں سے جسے تو موت دے"
+        },
+        {
+          "arabic": "فَتَوَفَّهُ عَلَى الْإِيمَانِ",
+          "translit": "fa tawaffahoo 'alal-eemaan",
+          "urdu": "اسے ایمان پر موت دے"
+        }
+      ]
+    },
+    {
+      "id": "janaza_dua_boy",
+      "titleUr": "نابالغ لڑکے کی دعا",
+      "titleEn": "Janaza dua for a boy (child)",
+      "category": "janaza",
+      "arabic": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَاجْعَلْهُ لَنَا أَجْرًا وَذُخْرًا وَاجْعَلْهُ لَنَا شَافِعًا وَمُشَفَّعًا",
+      "translit": "Allaahummaj-'alhu lanaa faratan waj-'alhu lanaa ajran wa zukhran waj-'alhu lanaa shaafi'an wa mushaffa'aa",
+      "urdu": "اے اللہ! اس بچے کو ہمارے لیے آگے پہنچ کر سامان کرنے والا بنا اور اسے ہمارے لیے اجر اور ذخیرہ بنا اور اسے ہماری سفارش کرنے والا اور جس کی سفارش قبول ہو، بنا",
+      "english": "O Allah, make him for us a forerunner, make him for us a reward and a treasure, and make him for us an intercessor whose intercession is accepted.",
+      "whenUr": "نمازِ جنازہ میں تیسری تکبیر کے بعد (میت نابالغ لڑکا ہو)",
+      "source": "Sahih al-Bukhari, Kitab al-Jana'iz, bab 65 (mu'allaq from al-Hasan al-Basri, #1335); Musannaf Abd al-Razzaq 6588; al-Hidayah; Nur al-Idah",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا",
+          "translit": "Allaahummaj-'alhu lanaa faratan",
+          "urdu": "اے اللہ! اس بچے کو ہمارے لیے آگے پہنچ کر سامان کرنے والا بنا"
+        },
+        {
+          "arabic": "وَاجْعَلْهُ لَنَا أَجْرًا وَذُخْرًا",
+          "translit": "waj-'alhu lanaa ajran wa zukhran",
+          "urdu": "اور اسے ہمارے لیے اجر اور ذخیرہ بنا"
+        },
+        {
+          "arabic": "وَاجْعَلْهُ لَنَا شَافِعًا وَمُشَفَّعًا",
+          "translit": "waj-'alhu lanaa shaafi'an wa mushaffa'aa",
+          "urdu": "اور اسے ہماری سفارش کرنے والا اور جس کی سفارش قبول ہو، بنا"
+        }
+      ]
+    },
+    {
+      "id": "janaza_dua_girl",
+      "titleUr": "نابالغ لڑکی کی دعا",
+      "titleEn": "Janaza dua for a girl (child)",
+      "category": "janaza",
+      "arabic": "اللَّهُمَّ اجْعَلْهَا لَنَا فَرَطًا وَاجْعَلْهَا لَنَا أَجْرًا وَذُخْرًا وَاجْعَلْهَا لَنَا شَافِعَةً وَمُشَفَّعَةً",
+      "translit": "Allaahummaj-'alhaa lanaa faratan waj-'alhaa lanaa ajran wa zukhran waj-'alhaa lanaa shaafi'atan wa mushaffa'ah",
+      "urdu": "اے اللہ! اس بچی کو ہمارے لیے آگے پہنچ کر سامان کرنے والی بنا اور اسے ہمارے لیے اجر اور ذخیرہ بنا اور اسے ہماری سفارش کرنے والی اور جس کی سفارش قبول ہو، بنا",
+      "english": "O Allah, make her for us a forerunner, make her for us a reward and a treasure, and make her for us an intercessor whose intercession is accepted.",
+      "whenUr": "نمازِ جنازہ میں تیسری تکبیر کے بعد (میت نابالغ لڑکی ہو)",
+      "source": "Same as boy's dua with feminine pronouns (al-Hidayah; Nur al-Idah; Bahishti Zewar)",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ اجْعَلْهَا لَنَا فَرَطًا",
+          "translit": "Allaahummaj-'alhaa lanaa faratan",
+          "urdu": "اے اللہ! اس بچی کو ہمارے لیے آگے پہنچ کر سامان کرنے والی بنا"
+        },
+        {
+          "arabic": "وَاجْعَلْهَا لَنَا أَجْرًا وَذُخْرًا",
+          "translit": "waj-'alhaa lanaa ajran wa zukhran",
+          "urdu": "اور اسے ہمارے لیے اجر اور ذخیرہ بنا"
+        },
+        {
+          "arabic": "وَاجْعَلْهَا لَنَا شَافِعَةً وَمُشَفَّعَةً",
+          "translit": "waj-'alhaa lanaa shaafi'atan wa mushaffa'ah",
+          "urdu": "اور اسے ہماری سفارش کرنے والی اور جس کی سفارش قبول ہو، بنا"
+        }
+      ]
+    },
+    {
+      "id": "eid_takbeer",
+      "titleUr": "تکبیراتِ عید / تکبیرِ تشریق",
+      "titleEn": "Eid Takbeer / Takbeer al-Tashreeq",
+      "category": "eid",
+      "arabic": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ",
+      "translit": "Allaahu Akbar Allaahu Akbar Laa ilaaha illallaahu Wallaahu Akbar Allaahu Akbar wa lillaahil-hamd",
+      "urdu": "اللہ سب سے بڑا ہے، اللہ سب سے بڑا ہے اللہ کے سوا کوئی معبود نہیں اور اللہ سب سے بڑا ہے، اللہ سب سے بڑا ہے اور سب تعریف اللہ ہی کے لیے ہے",
+      "english": "Allah is the Greatest, Allah is the Greatest, there is no god but Allah; and Allah is the Greatest, Allah is the Greatest, and to Allah belongs all praise.",
+      "whenUr": "عید کے دن عیدگاہ جاتے ہوئے؛ ۹ ذوالحجہ کی فجر سے ۱۳ ذوالحجہ کی عصر تک ہر فرض نماز کے بعد ایک بار",
+      "source": "Musannaf Ibn Abi Shaybah 5650-5653 (from Ibn Mas'ud رضی اللہ عنہ); al-Hidayah (Bab al-Idayn)",
+      "lines": [
+        {
+          "arabic": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
+          "translit": "Allaahu Akbar Allaahu Akbar",
+          "urdu": "اللہ سب سے بڑا ہے، اللہ سب سے بڑا ہے"
+        },
+        {
+          "arabic": "لَا إِلَهَ إِلَّا اللَّهُ",
+          "translit": "Laa ilaaha illallaahu",
+          "urdu": "اللہ کے سوا کوئی معبود نہیں"
+        },
+        {
+          "arabic": "وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
+          "translit": "Wallaahu Akbar Allaahu Akbar",
+          "urdu": "اور اللہ سب سے بڑا ہے، اللہ سب سے بڑا ہے"
+        },
+        {
+          "arabic": "وَلِلَّهِ الْحَمْدُ",
+          "translit": "wa lillaahil-hamd",
+          "urdu": "اور سب تعریف اللہ ہی کے لیے ہے"
+        }
+      ]
+    },
+    {
+      "id": "eid_niyyah",
+      "titleUr": "نمازِ عید کی نیت",
+      "titleEn": "Intention for Eid Prayer",
+      "category": "eid",
+      "arabic": "",
+      "translit": "",
+      "urdu": "میں نیت کرتا/کرتی ہوں دو رکعت نماز عید الفطر (یا عید الاضحیٰ) واجب کی، چھ زائد تکبیروں کے ساتھ، واسطے اللہ تعالیٰ کے، پیچھے اس امام کے، منہ میرا کعبہ شریف کی طرف۔ (نیت دل کا ارادہ ہے)",
+      "english": "Intention to pray two wajib rakats of Eid with six extra takbeers, behind the imam, for Allah.",
+      "whenUr": "نمازِ عید شروع کرنے سے پہلے دل میں",
+      "source": "Bahishti Zewar; Nur al-Idah (Bab al-Idayn)",
+      "lines": [
+        {
+          "arabic": "",
+          "translit": "",
+          "urdu": "میں نیت کرتا/کرتی ہوں دو رکعت نماز عید الفطر (یا عید الاضحیٰ) واجب کی، چھ زائد تکبیروں کے ساتھ، واسطے اللہ تعالیٰ کے، پیچھے اس امام کے، منہ میرا کعبہ شریف کی طرف۔ (نیت دل کا ارادہ ہے)"
+        }
+      ]
+    },
+    {
+      "id": "wudu_niyyah",
+      "titleUr": "وضو کی نیت",
+      "titleEn": "Intention for Wudu",
+      "category": "wudu",
+      "arabic": "",
+      "translit": "",
+      "urdu": "میں پاکی حاصل کرنے اور نماز پڑھنے کے لیے وضو کرتا/کرتی ہوں۔ (دل میں ارادہ کافی ہے)",
+      "english": "Intention to make wudu for purification and prayer; it is in the heart.",
+      "whenUr": "وضو شروع کرنے سے پہلے",
+      "source": "Sahih al-Bukhari 1; Nur al-Idah (sunan of wudu)",
+      "lines": [
+        {
+          "arabic": "",
+          "translit": "",
+          "urdu": "میں پاکی حاصل کرنے اور نماز پڑھنے کے لیے وضو کرتا/کرتی ہوں۔ (دل میں ارادہ کافی ہے)"
+        }
+      ]
+    },
+    {
+      "id": "wudu_bismillah",
+      "titleUr": "وضو سے پہلے بسم اللہ",
+      "titleEn": "Bismillah before Wudu",
+      "category": "wudu",
+      "arabic": "بِسْمِ اللَّهِ",
+      "translit": "Bismillaah",
+      "urdu": "اللہ کے نام سے",
+      "english": "In the name of Allah.",
+      "whenUr": "وضو شروع کرتے وقت",
+      "source": "Sunan Abi Dawud 101; Jami at-Tirmidhi 25; Sunan Ibn Majah 397",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللَّهِ",
+          "translit": "Bismillaah",
+          "urdu": "اللہ کے نام سے"
+        }
+      ]
+    },
+    {
+      "id": "wudu_after_dua",
+      "titleUr": "وضو کے بعد کی دعا",
+      "titleEn": "Dua after Wudu",
+      "category": "wudu",
+      "arabic": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
+      "translit": "Ash-hadu al-laa ilaaha illallaahu wahdahoo laa shareeka lah wa ash-hadu anna Muhammadan 'abduhoo wa rasooluh Allaahummaj-'alnee minat-tawwaabeena waj-'alnee minal-mutatahhireen",
+      "urdu": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں وہ اکیلا ہے، اس کا کوئی شریک نہیں اور میں گواہی دیتا ہوں کہ محمد ﷺ اس کے بندے اور رسول ہیں اے اللہ! مجھے بہت توبہ کرنے والوں میں سے بنا اور مجھے خوب پاک رہنے والوں میں سے بنا",
+      "english": "I bear witness that there is no god but Allah alone, without partner, and that Muhammad is His servant and Messenger. O Allah, make me among those who repent and make me among those who purify themselves.",
+      "whenUr": "وضو مکمل کرنے کے بعد آسمان کی طرف دیکھتے ہوئے",
+      "source": "Sahih Muslim 234; Jami at-Tirmidhi 55 (with the addition اللهم اجعلني من التوابين...)",
+      "lines": [
+        {
+          "arabic": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ",
+          "translit": "Ash-hadu al-laa ilaaha illallaahu",
+          "urdu": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں"
+        },
+        {
+          "arabic": "وَحْدَهُ لَا شَرِيكَ لَهُ",
+          "translit": "wahdahoo laa shareeka lah",
+          "urdu": "وہ اکیلا ہے، اس کا کوئی شریک نہیں"
+        },
+        {
+          "arabic": "وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+          "translit": "wa ash-hadu anna Muhammadan 'abduhoo wa rasooluh",
+          "urdu": "اور میں گواہی دیتا ہوں کہ محمد ﷺ اس کے بندے اور رسول ہیں"
+        },
+        {
+          "arabic": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ",
+          "translit": "Allaahummaj-'alnee minat-tawwaabeena",
+          "urdu": "اے اللہ! مجھے بہت توبہ کرنے والوں میں سے بنا"
+        },
+        {
+          "arabic": "وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
+          "translit": "waj-'alnee minal-mutatahhireen",
+          "urdu": "اور مجھے خوب پاک رہنے والوں میں سے بنا"
+        }
+      ]
+    },
+    {
+      "id": "ghusl_niyyah",
+      "titleUr": "غسل کی نیت",
+      "titleEn": "Intention for Ghusl",
+      "category": "ghusl",
+      "arabic": "",
+      "translit": "",
+      "urdu": "میں ناپاکی دور کرنے اور پاکی حاصل کرنے کے لیے غسل کرتا/کرتی ہوں۔ (دل میں ارادہ کافی ہے)",
+      "english": "Intention to perform ghusl to remove impurity; it is in the heart.",
+      "whenUr": "غسل شروع کرنے سے پہلے",
+      "source": "Sahih al-Bukhari 1; Nur al-Idah (sunan of ghusl); Bahishti Zewar",
+      "lines": [
+        {
+          "arabic": "",
+          "translit": "",
+          "urdu": "میں ناپاکی دور کرنے اور پاکی حاصل کرنے کے لیے غسل کرتا/کرتی ہوں۔ (دل میں ارادہ کافی ہے)"
+        }
+      ]
+    },
+    {
+      "id": "kalima_1",
+      "titleUr": "پہلا کلمہ طیب",
+      "titleEn": "First Kalima – Tayyib",
+      "category": "kalima",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ مُحَمَّدٌ رَسُولُ اللَّهِ",
+      "translit": "Laa ilaaha illallaahu Muhammadur-Rasoolullaah",
+      "urdu": "اللہ کے سوا کوئی معبود نہیں محمد ﷺ اللہ کے رسول ہیں",
+      "english": "There is no god but Allah; Muhammad is the Messenger of Allah.",
+      "whenUr": "ہر وقت؛ ایمان کی بنیاد",
+      "source": "Quran 47:19 and 48:29; Sahih Muslim 26 (meaning); as taught in Pakistani curricula",
+      "lines": [
+        {
+          "arabic": "لَا إِلَهَ إِلَّا اللَّهُ",
+          "translit": "Laa ilaaha illallaahu",
+          "urdu": "اللہ کے سوا کوئی معبود نہیں"
+        },
+        {
+          "arabic": "مُحَمَّدٌ رَسُولُ اللَّهِ",
+          "translit": "Muhammadur-Rasoolullaah",
+          "urdu": "محمد ﷺ اللہ کے رسول ہیں"
+        }
+      ]
+    },
+    {
+      "id": "kalima_2",
+      "titleUr": "دوسرا کلمہ شہادت",
+      "titleEn": "Second Kalima – Shahadat",
+      "category": "kalima",
+      "arabic": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+      "translit": "Ash-hadu al-laa ilaaha illallaahu wahdahoo laa shareeka lahoo wa ash-hadu anna Muhammadan 'abduhoo wa rasooluh",
+      "urdu": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں وہ اکیلا ہے، اس کا کوئی شریک نہیں اور میں گواہی دیتا ہوں کہ محمد ﷺ اس کے بندے اور رسول ہیں",
+      "english": "I bear witness that there is no god but Allah alone, without partner, and I bear witness that Muhammad is His servant and Messenger.",
+      "whenUr": "ہر وقت؛ وضو کے بعد بھی",
+      "source": "Sahih Muslim 234; Sahih al-Bukhari 831",
+      "lines": [
+        {
+          "arabic": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ",
+          "translit": "Ash-hadu al-laa ilaaha illallaahu",
+          "urdu": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں"
+        },
+        {
+          "arabic": "وَحْدَهُ لَا شَرِيكَ لَهُ",
+          "translit": "wahdahoo laa shareeka lahoo",
+          "urdu": "وہ اکیلا ہے، اس کا کوئی شریک نہیں"
+        },
+        {
+          "arabic": "وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+          "translit": "wa ash-hadu anna Muhammadan 'abduhoo wa rasooluh",
+          "urdu": "اور میں گواہی دیتا ہوں کہ محمد ﷺ اس کے بندے اور رسول ہیں"
+        }
+      ]
+    },
+    {
+      "id": "kalima_3",
+      "titleUr": "تیسرا کلمہ تمجید",
+      "titleEn": "Third Kalima – Tamjeed",
+      "category": "kalima",
+      "arabic": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
+      "translit": "Subhaanallaahi wal-hamdu lillaahi wa laa ilaaha illallaahu wallaahu akbar wa laa hawla wa laa quwwata illaa billaahil-'Aliyyil-'Azeem",
+      "urdu": "اللہ پاک ہے اور سب تعریف اللہ کے لیے ہے اور اللہ کے سوا کوئی معبود نہیں اور اللہ سب سے بڑا ہے اور گناہوں سے بچنے کی طاقت اور نیکی کرنے کی قوت نہیں مگر اللہ کی مدد سے جو بلند اور عظمت والا ہے",
+      "english": "Glory be to Allah, all praise is for Allah, there is no god but Allah, and Allah is the Greatest. There is no power and no strength except with Allah, the Most High, the Magnificent.",
+      "whenUr": "ہر وقت ذکر کے طور پر",
+      "source": "Sahih Muslim 2137, 2695; Sahih al-Bukhari 6384 (component phrases)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ",
+          "translit": "Subhaanallaahi wal-hamdu lillaahi",
+          "urdu": "اللہ پاک ہے اور سب تعریف اللہ کے لیے ہے"
+        },
+        {
+          "arabic": "وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ",
+          "translit": "wa laa ilaaha illallaahu wallaahu akbar",
+          "urdu": "اور اللہ کے سوا کوئی معبود نہیں اور اللہ سب سے بڑا ہے"
+        },
+        {
+          "arabic": "وَلَا حَوْلَ وَلَا قُوَّةَ",
+          "translit": "wa laa hawla wa laa quwwata",
+          "urdu": "اور گناہوں سے بچنے کی طاقت اور نیکی کرنے کی قوت نہیں"
+        },
+        {
+          "arabic": "إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
+          "translit": "illaa billaahil-'Aliyyil-'Azeem",
+          "urdu": "مگر اللہ کی مدد سے جو بلند اور عظمت والا ہے"
+        }
+      ]
+    },
+    {
+      "id": "kalima_4",
+      "titleUr": "چوتھا کلمہ توحید",
+      "titleEn": "Fourth Kalima – Tauheed",
+      "category": "kalima",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ حَيٌّ لَا يَمُوتُ أَبَدًا أَبَدًا ذُو الْجَلَالِ وَالْإِكْرَامِ بِيَدِهِ الْخَيْرُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "translit": "Laa ilaaha illallaahu wahdahoo laa shareeka lahoo lahul-mulku wa lahul-hamdu yuhyee wa yumeetu wa huwa hayyul-laa yamootu abadan abadaa Dhul-Jalaali wal-Ikraam biyadihil-khayr wa huwa 'alaa kulli shay'in qadeer",
+      "urdu": "اللہ کے سوا کوئی معبود نہیں وہ اکیلا ہے، اس کا کوئی شریک نہیں اسی کی بادشاہی ہے اور اسی کے لیے تعریف ہے وہی زندہ کرتا ہے اور وہی مارتا ہے اور وہ ہمیشہ زندہ ہے، اسے کبھی موت نہیں کبھی بھی نہیں وہ عظمت اور عزت والا ہے اسی کے ہاتھ میں ہر بھلائی ہے اور وہ ہر چیز پر قادر ہے",
+      "english": "There is no god but Allah alone, without partner; His is the kingdom and His is the praise. He gives life and causes death, and He is Ever-Living and will never die. Possessor of majesty and honour, in His hand is all good, and He has power over all things.",
+      "whenUr": "ہر وقت ذکر کے طور پر",
+      "source": "Compiled from Jami at-Tirmidhi 3428 and Sahih al-Bukhari 6403 (component phrases); wording as in Pakistani Islamiyat curricula",
+      "lines": [
+        {
+          "arabic": "لَا إِلَهَ إِلَّا اللَّهُ",
+          "translit": "Laa ilaaha illallaahu",
+          "urdu": "اللہ کے سوا کوئی معبود نہیں"
+        },
+        {
+          "arabic": "وَحْدَهُ لَا شَرِيكَ لَهُ",
+          "translit": "wahdahoo laa shareeka lahoo",
+          "urdu": "وہ اکیلا ہے، اس کا کوئی شریک نہیں"
+        },
+        {
+          "arabic": "لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ",
+          "translit": "lahul-mulku wa lahul-hamdu",
+          "urdu": "اسی کی بادشاہی ہے اور اسی کے لیے تعریف ہے"
+        },
+        {
+          "arabic": "يُحْيِي وَيُمِيتُ",
+          "translit": "yuhyee wa yumeetu",
+          "urdu": "وہی زندہ کرتا ہے اور وہی مارتا ہے"
+        },
+        {
+          "arabic": "وَهُوَ حَيٌّ لَا يَمُوتُ",
+          "translit": "wa huwa hayyul-laa yamootu",
+          "urdu": "اور وہ ہمیشہ زندہ ہے، اسے کبھی موت نہیں"
+        },
+        {
+          "arabic": "أَبَدًا أَبَدًا",
+          "translit": "abadan abadaa",
+          "urdu": "کبھی بھی نہیں"
+        },
+        {
+          "arabic": "ذُو الْجَلَالِ وَالْإِكْرَامِ",
+          "translit": "Dhul-Jalaali wal-Ikraam",
+          "urdu": "وہ عظمت اور عزت والا ہے"
+        },
+        {
+          "arabic": "بِيَدِهِ الْخَيْرُ",
+          "translit": "biyadihil-khayr",
+          "urdu": "اسی کے ہاتھ میں ہر بھلائی ہے"
+        },
+        {
+          "arabic": "وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+          "translit": "wa huwa 'alaa kulli shay'in qadeer",
+          "urdu": "اور وہ ہر چیز پر قادر ہے"
+        }
+      ]
+    },
+    {
+      "id": "kalima_5",
+      "titleUr": "پانچواں کلمہ استغفار",
+      "titleEn": "Fifth Kalima – Astaghfar",
+      "category": "kalima",
+      "arabic": "أَسْتَغْفِرُ اللَّهَ رَبِّي مِنْ كُلِّ ذَنْبٍ أَذْنَبْتُهُ عَمْدًا أَوْ خَطَأً سِرًّا أَوْ عَلَانِيَةً وَأَتُوبُ إِلَيْهِ مِنَ الذَّنْبِ الَّذِي أَعْلَمُ وَمِنَ الذَّنْبِ الَّذِي لَا أَعْلَمُ إِنَّكَ أَنْتَ عَلَّامُ الْغُيُوبِ وَسَتَّارُ الْعُيُوبِ وَغَفَّارُ الذُّنُوبِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
+      "translit": "Astaghfirullaaha Rabbee min kulli zambin aznabtuhoo 'amdan aw khata'an sirran aw 'alaaniyatan wa atoobu ilayhi minaz-zambil-lazee a'lamu wa minaz-zambil-lazee laa a'lamu innaka anta 'allaamul-ghuyoobi wa sattaarul-'uyoobi wa ghaffaarudh-dhunoobi wa laa hawla wa laa quwwata illaa billaahil-'Aliyyil-'Azeem",
+      "urdu": "میں اپنے رب اللہ سے معافی مانگتا ہوں ہر اس گناہ سے جو میں نے کیا جان بوجھ کر یا بھول کر چھپ کر یا کھلم کھلا اور میں اس کی طرف توبہ کرتا ہوں اس گناہ سے جسے میں جانتا ہوں اور اس گناہ سے جسے میں نہیں جانتا بے شک تو ہی غیب کی باتیں خوب جاننے والا ہے اور عیبوں کو چھپانے والا ہے اور گناہوں کو بخشنے والا ہے اور گناہوں سے بچنے کی طاقت اور نیکی کرنے کی قوت نہیں مگر اللہ کی مدد سے جو بلند اور عظمت والا ہے",
+      "english": "I seek forgiveness from Allah, my Lord, for every sin I committed knowingly or unknowingly, secretly or openly, and I turn to Him in repentance from the sin I know and the sin I do not know. Surely You are the Knower of the unseen, the Concealer of faults and the Forgiver of sins. There is no power and no strength except with Allah, the Most High, the Magnificent.",
+      "whenUr": "توبہ اور استغفار کے لیے",
+      "source": "Wording as taught in Pakistani curricula (not a single hadith text; phrases supported by Quran and hadith on istighfar)",
+      "lines": [
+        {
+          "arabic": "أَسْتَغْفِرُ اللَّهَ رَبِّي",
+          "translit": "Astaghfirullaaha Rabbee",
+          "urdu": "میں اپنے رب اللہ سے معافی مانگتا ہوں"
+        },
+        {
+          "arabic": "مِنْ كُلِّ ذَنْبٍ أَذْنَبْتُهُ",
+          "translit": "min kulli zambin aznabtuhoo",
+          "urdu": "ہر اس گناہ سے جو میں نے کیا"
+        },
+        {
+          "arabic": "عَمْدًا أَوْ خَطَأً",
+          "translit": "'amdan aw khata'an",
+          "urdu": "جان بوجھ کر یا بھول کر"
+        },
+        {
+          "arabic": "سِرًّا أَوْ عَلَانِيَةً",
+          "translit": "sirran aw 'alaaniyatan",
+          "urdu": "چھپ کر یا کھلم کھلا"
+        },
+        {
+          "arabic": "وَأَتُوبُ إِلَيْهِ",
+          "translit": "wa atoobu ilayhi",
+          "urdu": "اور میں اس کی طرف توبہ کرتا ہوں"
+        },
+        {
+          "arabic": "مِنَ الذَّنْبِ الَّذِي أَعْلَمُ",
+          "translit": "minaz-zambil-lazee a'lamu",
+          "urdu": "اس گناہ سے جسے میں جانتا ہوں"
+        },
+        {
+          "arabic": "وَمِنَ الذَّنْبِ الَّذِي لَا أَعْلَمُ",
+          "translit": "wa minaz-zambil-lazee laa a'lamu",
+          "urdu": "اور اس گناہ سے جسے میں نہیں جانتا"
+        },
+        {
+          "arabic": "إِنَّكَ أَنْتَ عَلَّامُ الْغُيُوبِ",
+          "translit": "innaka anta 'allaamul-ghuyoobi",
+          "urdu": "بے شک تو ہی غیب کی باتیں خوب جاننے والا ہے"
+        },
+        {
+          "arabic": "وَسَتَّارُ الْعُيُوبِ",
+          "translit": "wa sattaarul-'uyoobi",
+          "urdu": "اور عیبوں کو چھپانے والا ہے"
+        },
+        {
+          "arabic": "وَغَفَّارُ الذُّنُوبِ",
+          "translit": "wa ghaffaarudh-dhunoobi",
+          "urdu": "اور گناہوں کو بخشنے والا ہے"
+        },
+        {
+          "arabic": "وَلَا حَوْلَ وَلَا قُوَّةَ",
+          "translit": "wa laa hawla wa laa quwwata",
+          "urdu": "اور گناہوں سے بچنے کی طاقت اور نیکی کرنے کی قوت نہیں"
+        },
+        {
+          "arabic": "إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
+          "translit": "illaa billaahil-'Aliyyil-'Azeem",
+          "urdu": "مگر اللہ کی مدد سے جو بلند اور عظمت والا ہے"
+        }
+      ]
+    },
+    {
+      "id": "kalima_6",
+      "titleUr": "چھٹا کلمہ ردِّ کفر",
+      "titleEn": "Sixth Kalima – Radd-e-Kufr",
+      "category": "kalima",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ أَنْ أُشْرِكَ بِكَ شَيْئًا وَأَنَا أَعْلَمُ بِهِ وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ بِهِ تُبْتُ عَنْهُ وَتَبَرَّأْتُ مِنَ الْكُفْرِ وَالشِّرْكِ وَالْكِذْبِ وَالْغِيبَةِ وَالْبِدْعَةِ وَالنَّمِيمَةِ وَالْفَوَاحِشِ وَالْبُهْتَانِ وَالْمَعَاصِي كُلِّهَا وَأَسْلَمْتُ وَأَقُولُ لَا إِلَهَ إِلَّا اللَّهُ مُحَمَّدٌ رَسُولُ اللَّهِ",
+      "translit": "Allaahumma innee a'oozu bika min an ushrika bika shay'an wa ana a'lamu bihee wa astaghfiruka limaa laa a'lamu bihee tubtu 'anhu wa tabarra'tu minal-kufri wash-shirki wal-kizbi wal-gheebati wal-bid'ati wan-nameemati wal-fawaahishi wal-buhtaani wal-ma'aasee kullihaa wa aslamtu wa aqoolu laa ilaaha illallaahu Muhammadur-Rasoolullaah",
+      "urdu": "اے اللہ! میں تیری پناہ مانگتا ہوں اس بات سے کہ میں کسی چیز کو تیرا شریک بناؤں جان بوجھ کر اور میں تجھ سے اس کی معافی مانگتا ہوں جو میں نہیں جانتا میں نے اس سے توبہ کی اور میں کفر اور شرک سے بیزار ہوا اور جھوٹ اور غیبت سے اور بدعت اور چغلی سے اور بے حیائی کے کاموں اور بہتان سے اور ہر قسم کے گناہوں سے اور میں اسلام لایا اور میں کہتا ہوں اللہ کے سوا کوئی معبود نہیں محمد ﷺ اللہ کے رسول ہیں",
+      "english": "O Allah, I seek refuge in You from knowingly associating anything with You, and I seek Your forgiveness for what I do not know. I repent from it and I free myself from disbelief, polytheism, lying, backbiting, innovation, tale-bearing, indecency, slander and all sins. I submit and I declare: there is no god but Allah, Muhammad is the Messenger of Allah.",
+      "whenUr": "ایمان کی حفاظت اور کفر و شرک سے بیزاری کے لیے",
+      "source": "Wording as taught in Pakistani curricula; first part based on the dua in al-Adab al-Mufrad 716 / Musnad Ahmad 19606",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ",
+          "translit": "Allaahumma innee a'oozu bika",
+          "urdu": "اے اللہ! میں تیری پناہ مانگتا ہوں"
+        },
+        {
+          "arabic": "مِنْ أَنْ أُشْرِكَ بِكَ شَيْئًا",
+          "translit": "min an ushrika bika shay'an",
+          "urdu": "اس بات سے کہ میں کسی چیز کو تیرا شریک بناؤں"
+        },
+        {
+          "arabic": "وَأَنَا أَعْلَمُ بِهِ",
+          "translit": "wa ana a'lamu bihee",
+          "urdu": "جان بوجھ کر"
+        },
+        {
+          "arabic": "وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ بِهِ",
+          "translit": "wa astaghfiruka limaa laa a'lamu bihee",
+          "urdu": "اور میں تجھ سے اس کی معافی مانگتا ہوں جو میں نہیں جانتا"
+        },
+        {
+          "arabic": "تُبْتُ عَنْهُ",
+          "translit": "tubtu 'anhu",
+          "urdu": "میں نے اس سے توبہ کی"
+        },
+        {
+          "arabic": "وَتَبَرَّأْتُ مِنَ الْكُفْرِ وَالشِّرْكِ",
+          "translit": "wa tabarra'tu minal-kufri wash-shirki",
+          "urdu": "اور میں کفر اور شرک سے بیزار ہوا"
+        },
+        {
+          "arabic": "وَالْكِذْبِ وَالْغِيبَةِ",
+          "translit": "wal-kizbi wal-gheebati",
+          "urdu": "اور جھوٹ اور غیبت سے"
+        },
+        {
+          "arabic": "وَالْبِدْعَةِ وَالنَّمِيمَةِ",
+          "translit": "wal-bid'ati wan-nameemati",
+          "urdu": "اور بدعت اور چغلی سے"
+        },
+        {
+          "arabic": "وَالْفَوَاحِشِ وَالْبُهْتَانِ",
+          "translit": "wal-fawaahishi wal-buhtaani",
+          "urdu": "اور بے حیائی کے کاموں اور بہتان سے"
+        },
+        {
+          "arabic": "وَالْمَعَاصِي كُلِّهَا",
+          "translit": "wal-ma'aasee kullihaa",
+          "urdu": "اور ہر قسم کے گناہوں سے"
+        },
+        {
+          "arabic": "وَأَسْلَمْتُ وَأَقُولُ",
+          "translit": "wa aslamtu wa aqoolu",
+          "urdu": "اور میں اسلام لایا اور میں کہتا ہوں"
+        },
+        {
+          "arabic": "لَا إِلَهَ إِلَّا اللَّهُ",
+          "translit": "laa ilaaha illallaahu",
+          "urdu": "اللہ کے سوا کوئی معبود نہیں"
+        },
+        {
+          "arabic": "مُحَمَّدٌ رَسُولُ اللَّهِ",
+          "translit": "Muhammadur-Rasoolullaah",
+          "urdu": "محمد ﷺ اللہ کے رسول ہیں"
+        }
+      ]
+    },
+    {
+      "id": "dua_before_eating",
+      "titleUr": "کھانے سے پہلے کی دعا",
+      "titleEn": "Dua before eating",
+      "category": "daily",
+      "arabic": "بِسْمِ اللَّهِ",
+      "translit": "Bismillaah",
+      "urdu": "اللہ کے نام سے",
+      "english": "In the name of Allah. (If forgotten at the start: In the name of Allah at its beginning and its end.)",
+      "whenUr": "کھانا شروع کرتے وقت",
+      "source": "Sunan Abi Dawud 3767; Jami at-Tirmidhi 1858",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللَّهِ",
+          "translit": "Bismillaah",
+          "urdu": "اللہ کے نام سے"
+        }
+      ]
+    },
+    {
+      "id": "dua_after_eating",
+      "titleUr": "کھانے کے بعد کی دعا",
+      "titleEn": "Dua after eating",
+      "category": "daily",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِينَ",
+      "translit": "Alhamdu lillaahil-lazee at'amanaa wa saqaanaa wa ja'alanaa muslimeen",
+      "urdu": "سب تعریف اللہ کے لیے ہے جس نے ہمیں کھلایا اور پلایا اور ہمیں مسلمان بنایا",
+      "english": "All praise is for Allah who fed us, gave us drink and made us Muslims.",
+      "whenUr": "کھانا ختم کرنے کے بعد",
+      "source": "Sunan Abi Dawud 3850; Jami at-Tirmidhi 3457",
+      "lines": [
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا",
+          "translit": "Alhamdu lillaahil-lazee at'amanaa wa saqaanaa",
+          "urdu": "سب تعریف اللہ کے لیے ہے جس نے ہمیں کھلایا اور پلایا"
+        },
+        {
+          "arabic": "وَجَعَلَنَا مُسْلِمِينَ",
+          "translit": "wa ja'alanaa muslimeen",
+          "urdu": "اور ہمیں مسلمان بنایا"
+        }
+      ]
+    }
+  ]
+}

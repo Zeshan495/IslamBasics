@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.IslamBasics" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#0F4C3A</item>
+        <item name="android:navigationBarColor">#FBF7EE</item>
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+</resources>

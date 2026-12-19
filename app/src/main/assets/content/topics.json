@@ -1,0 +1,1115 @@
+{
+  "topics": [
+    {
+      "id": "wudu",
+      "order": 1,
+      "titleUr": "وضو کا طریقہ",
+      "titleEn": "How to perform Wudu",
+      "subtitleUr": "نماز سے پہلے پاکی حاصل کرنے کا سنت طریقہ",
+      "introUr": "وضو کے بغیر نماز نہیں ہوتی۔ صاف پانی سے، قبلہ رخ ہو کر اور اونچی جگہ بیٹھ کر وضو کرنا بہتر ہے۔ پانی ضرورت کے مطابق استعمال کریں، ضائع نہ کریں۔",
+      "steps": [
+        {
+          "titleUr": "نیت کریں",
+          "titleEn": "Make intention",
+          "pose": "niyyah",
+          "instructionUr": "دل میں ارادہ کریں کہ میں پاکی حاصل کرنے اور نماز کے لیے وضو کر رہا/رہی ہوں۔",
+          "instructionEn": "Intend in your heart to make wudu for purity and prayer.",
+          "duaIds": [
+            "wudu_niyyah"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "بسم اللہ پڑھیں",
+          "titleEn": "Say Bismillah",
+          "pose": "stand",
+          "instructionUr": "وضو شروع کرنے سے پہلے «بسم اللہ» پڑھیں۔",
+          "instructionEn": "Say Bismillah before starting.",
+          "duaIds": [
+            "wudu_bismillah"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "ہاتھ دھوئیں",
+          "titleEn": "Wash hands",
+          "pose": "wash_hands",
+          "instructionUr": "دونوں ہاتھ کلائیوں تک تین بار دھوئیں، پہلے دایاں پھر بایاں۔ انگلیوں کا خلال کریں اور انگوٹھی ہو تو ہلا لیں۔",
+          "instructionEn": "Wash both hands up to the wrists three times, right first, and pass water between the fingers.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "کلی کریں اور مسواک",
+          "titleEn": "Rinse mouth & miswak",
+          "pose": "rinse_mouth",
+          "instructionUr": "مسواک کریں (نہ ہو تو انگلی سے دانت صاف کریں)، پھر دائیں ہاتھ سے تین بار کلی کریں۔ روزہ نہ ہو تو غرارہ بھی کریں۔",
+          "instructionEn": "Use miswak, then rinse the mouth three times (gargle if not fasting).",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "ناک میں پانی",
+          "titleEn": "Rinse nose",
+          "pose": "rinse_nose",
+          "instructionUr": "دائیں ہاتھ سے تین بار ناک میں پانی ڈالیں اور بائیں ہاتھ کی چھوٹی انگلی سے ناک صاف کریں۔ روزہ نہ ہو تو نرم ہڈی تک پانی پہنچائیں۔",
+          "instructionEn": "Sniff water into the nose with the right hand and clean it with the left, three times.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "چہرہ دھوئیں",
+          "titleEn": "Wash face",
+          "pose": "wash_face",
+          "instructionUr": "پیشانی کے بالوں سے ٹھوڑی کے نیچے تک، اور ایک کان کی لو سے دوسرے کان کی لو تک پورا چہرہ تین بار دھوئیں۔ داڑھی ہو تو انگلیوں سے خلال کریں۔",
+          "instructionEn": "Wash the whole face three times, hairline to chin and ear to ear; pass fingers through the beard.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "بازو کہنیوں سمیت دھوئیں",
+          "titleEn": "Wash arms with elbows",
+          "pose": "wash_arms",
+          "instructionUr": "پہلے دایاں بازو انگلیوں سے کہنی سمیت تین بار دھوئیں، پھر بایاں بازو اسی طرح تین بار۔",
+          "instructionEn": "Wash the right arm including the elbow three times, then the left.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "سر، کان اور گردن کا مسح",
+          "titleEn": "Masah of head, ears, neck",
+          "pose": "masah_head",
+          "instructionUr": "ہاتھ گیلے کر کے پورے سر کا ایک بار مسح کریں، پھر شہادت کی انگلیوں سے کانوں کے اندر اور انگوٹھوں سے کانوں کے پیچھے مسح کریں، پھر ہاتھوں کی پشت سے گردن کا مسح کریں۔",
+          "instructionEn": "With wet hands wipe the whole head once, then the ears inside and behind, then the back of the neck.",
+          "duaIds": [],
+          "repeatUr": "ایک بار"
+        },
+        {
+          "titleUr": "پاؤں ٹخنوں سمیت دھوئیں",
+          "titleEn": "Wash feet with ankles",
+          "pose": "wash_feet",
+          "instructionUr": "پہلے دایاں پاؤں ٹخنوں سمیت تین بار دھوئیں، پھر بایاں۔ بائیں ہاتھ کی چھوٹی انگلی سے پاؤں کی انگلیوں کا خلال کریں۔",
+          "instructionEn": "Wash the right foot including the ankle three times, then the left; pass the little finger between the toes.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "وضو کے بعد کی دعا",
+          "titleEn": "Dua after wudu",
+          "pose": "dua",
+          "instructionUr": "وضو مکمل کر کے آسمان کی طرف نظر اٹھا کر کلمۂ شہادت اور یہ دعا پڑھیں۔",
+          "instructionEn": "After finishing, look up and recite the shahada and this dua.",
+          "duaIds": [
+            "wudu_after_dua"
+          ],
+          "repeatUr": ""
+        }
+      ],
+      "notesUr": [
+        "وضو کے چار فرض ہیں (حنفی): ۱) پورا چہرہ ایک بار دھونا ۲) دونوں ہاتھ کہنیوں سمیت دھونا ۳) چوتھائی سر کا مسح کرنا ۴) دونوں پاؤں ٹخنوں سمیت دھونا۔",
+        "اگر کسی فرض عضو پر بال برابر جگہ بھی سوکھی رہ گئی تو وضو نہیں ہوگا۔ ناخن پالش یا پانی روکنے والی چیز ہو تو پہلے اتار دیں۔",
+        "نیت، بسم اللہ، مسواک، کلی، ناک میں پانی، ہر عضو تین بار دھونا، ترتیب سے دھونا، دائیں سے شروع کرنا اور پورے سر کا مسح سنت ہیں۔ گردن کا مسح مستحب ہے۔",
+        "وضو توڑنے والی چیزیں: پیشاب یا پاخانہ کے راستے سے کسی چیز کا نکلنا (ہوا سمیت)، بدن سے خون یا پیپ نکل کر بہہ جانا، منہ بھر کر قے آنا، لیٹ کر یا ٹیک لگا کر سو جانا، بے ہوش یا نشے میں ہو جانا، اور رکوع سجدے والی نماز میں بالغ کا قہقہہ لگا کر ہنسنا۔",
+        "وضو کے دوران دنیا کی باتیں نہ کریں اور پانی ضرورت سے زیادہ نہ بہائیں۔"
+      ],
+      "table": null,
+      "source": "Quran 5:6; Sahih al-Bukhari 159, 164; Sahih Muslim 226, 234; Jami at-Tirmidhi 55; Nur al-Idah (Kitab al-Taharah); Bahishti Zewar (Hissa 1)"
+    },
+    {
+      "id": "ghusl",
+      "order": 2,
+      "titleUr": "غسل کا طریقہ",
+      "titleEn": "How to perform Ghusl",
+      "subtitleUr": "پورے بدن کو پاک کرنے کا سنت طریقہ",
+      "introUr": "غسل کا مطلب ہے پورے بدن پر اس طرح پانی بہانا کہ بال برابر جگہ بھی سوکھی نہ رہے۔ غسل پردے والی جگہ پر کریں اور قبلہ کی طرف منہ یا پیٹھ نہ کریں۔",
+      "steps": [
+        {
+          "titleUr": "نیت کریں",
+          "titleEn": "Make intention",
+          "pose": "niyyah",
+          "instructionUr": "دل میں ارادہ کریں کہ میں ناپاکی دور کرنے کے لیے غسل کر رہا/رہی ہوں۔",
+          "instructionEn": "Intend in your heart to perform ghusl to remove impurity.",
+          "duaIds": [
+            "ghusl_niyyah"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "ہاتھ دھوئیں",
+          "titleEn": "Wash hands",
+          "pose": "wash_hands",
+          "instructionUr": "«بسم اللہ» پڑھ کر (بیت الخلا کے اندر ہوں تو دل میں) دونوں ہاتھ کلائیوں تک تین بار دھوئیں۔",
+          "instructionEn": "Wash both hands up to the wrists three times.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "استنجا کریں",
+          "titleEn": "Wash private parts",
+          "pose": "wash_hands",
+          "instructionUr": "بائیں ہاتھ سے شرمگاہ دھوئیں، چاہے نجاست لگی ہو یا نہ لگی ہو۔",
+          "instructionEn": "Wash the private parts with the left hand.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "نجاست دور کریں",
+          "titleEn": "Remove impurity from body",
+          "pose": "wash_hands",
+          "instructionUr": "بدن پر کہیں بھی نجاست لگی ہو تو اسے دھو کر صاف کریں۔",
+          "instructionEn": "Wash off any impurity on the body.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "مکمل وضو کریں",
+          "titleEn": "Perform full wudu",
+          "pose": "wash_face",
+          "instructionUr": "نماز والا پورا وضو کریں۔ اگر ایسی جگہ کھڑے ہیں جہاں پانی جمع ہوتا ہے تو پاؤں آخر میں دھوئیں۔",
+          "instructionEn": "Perform a complete wudu; if water collects where you stand, leave the feet for last.",
+          "duaIds": [
+            "wudu_bismillah"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "غرارہ کے ساتھ کلی (فرض)",
+          "titleEn": "Gargle – fard",
+          "pose": "rinse_mouth",
+          "instructionUr": "اچھی طرح کلی کریں کہ پورے منہ میں پانی پہنچ جائے، روزہ نہ ہو تو غرارہ کریں۔ یہ غسل کا فرض ہے۔",
+          "instructionEn": "Rinse the whole mouth thoroughly (gargle if not fasting) – this is fard in ghusl.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "ناک میں پانی (فرض)",
+          "titleEn": "Water in nose – fard",
+          "pose": "rinse_nose",
+          "instructionUr": "ناک کی نرم ہڈی تک پانی پہنچائیں۔ یہ بھی غسل کا فرض ہے۔",
+          "instructionEn": "Take water into the nose up to the soft bone – this is fard in ghusl.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "سر پر پانی",
+          "titleEn": "Water on head",
+          "pose": "pour_water",
+          "instructionUr": "سر پر تین بار پانی ڈالیں اور بالوں کی جڑوں تک پانی پہنچائیں۔",
+          "instructionEn": "Pour water over the head three times, reaching the roots of the hair.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "دائیں کندھے پر پانی",
+          "titleEn": "Right shoulder",
+          "pose": "pour_water",
+          "instructionUr": "دائیں کندھے پر تین بار پانی ڈالیں۔",
+          "instructionEn": "Pour water over the right shoulder three times.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "بائیں کندھے پر پانی",
+          "titleEn": "Left shoulder",
+          "pose": "pour_water",
+          "instructionUr": "بائیں کندھے پر تین بار پانی ڈالیں۔",
+          "instructionEn": "Pour water over the left shoulder three times.",
+          "duaIds": [],
+          "repeatUr": "۳ بار"
+        },
+        {
+          "titleUr": "پورے بدن پر پانی بہائیں",
+          "titleEn": "Water over whole body",
+          "pose": "pour_water",
+          "instructionUr": "پورے بدن پر پانی بہائیں اور ہاتھ سے ملیں۔ ناف، کان، بغل اور جسم کی سلوٹوں میں خاص خیال رکھیں کہ کوئی جگہ سوکھی نہ رہے۔",
+          "instructionEn": "Pour water over the entire body and rub it; make sure no spot stays dry.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "آخر میں پاؤں دھوئیں",
+          "titleEn": "Wash feet last",
+          "pose": "wash_feet",
+          "instructionUr": "اگر پاؤں ایسی جگہ پر تھے جہاں پانی جمع ہو رہا تھا تو وہاں سے ہٹ کر آخر میں پاؤں دھوئیں۔",
+          "instructionEn": "If water collected under your feet, move aside and wash the feet at the end.",
+          "duaIds": [],
+          "repeatUr": ""
+        }
+      ],
+      "notesUr": [
+        "غسل کے تین فرض ہیں (حنفی): ۱) کلی کرنا (غرارہ کے ساتھ اگر روزہ نہ ہو) ۲) ناک کی نرم ہڈی تک پانی پہنچانا ۳) پورے بدن پر اس طرح پانی بہانا کہ بال برابر جگہ سوکھی نہ رہے۔",
+        "غسل کب فرض ہوتا ہے: جنابت (میاں بیوی کے خاص تعلق کے بعد، یا جوشِ شہوت کے ساتھ منی نکلنے پر، جیسے سوتے میں احتلام ہو جائے)، اور عورت کے لیے حیض اور نفاس ختم ہونے کے بعد۔ بچوں کو یہ مسائل بلوغت کے قریب والدین یا استاد سمجھائیں۔",
+        "سنت غسل: جمعہ کے دن، عیدین کے دن، احرام باندھتے وقت اور عرفہ کے دن۔",
+        "عورت کے بال گندھے ہوئے (چوٹی) ہوں تو صرف جڑوں تک پانی پہنچانا کافی ہے، چوٹی کھولنا ضروری نہیں۔ بال کھلے ہوں تو سارے بال بھگونا ضروری ہے۔",
+        "ناخن پالش، آٹا یا کوئی ایسی چیز جو پانی کو جلد تک نہ پہنچنے دے، پہلے صاف کر لیں۔ غسل کے دوران بلا ضرورت باتیں نہ کریں۔",
+        "غسل میں وضو بھی ہو جاتا ہے، اس کے بعد نماز کے لیے الگ وضو ضروری نہیں جب تک وضو نہ ٹوٹے۔"
+      ],
+      "table": null,
+      "source": "Quran 5:6; Sahih al-Bukhari 248, 249; Sahih Muslim 316, 317, 330; Nur al-Idah (Fara'id and Sunan al-Ghusl); Bahishti Zewar (Hissa 1)"
+    },
+    {
+      "id": "namaz",
+      "order": 3,
+      "titleUr": "نماز کا طریقہ",
+      "titleEn": "How to pray Salah",
+      "subtitleUr": "دو رکعت نماز (فجر کے فرض) قدم بہ قدم — حنفی طریقہ",
+      "introUr": "نماز اسلام کا دوسرا رکن ہے اور ہر عاقل بالغ مسلمان پر دن میں پانچ وقت فرض ہے۔ یہاں دو رکعت (جیسے فجر کے فرض) کا مکمل طریقہ ترتیب سے دیا گیا ہے۔ نماز سے پہلے وضو کریں، کپڑے اور جگہ پاک ہوں اور قبلہ کی طرف منہ کریں۔",
+      "steps": [
+        {
+          "titleUr": "قبلہ رخ کھڑے ہوں",
+          "titleEn": "Stand facing Qibla",
+          "pose": "stand",
+          "instructionUr": "قبلہ کی طرف منہ کر کے سیدھے کھڑے ہوں۔ دونوں پاؤں کے درمیان تقریباً چار انگل کا فاصلہ رکھیں اور نظر سجدے کی جگہ پر ہو۔",
+          "instructionEn": "Stand upright facing the Qibla, feet about four fingers apart, eyes on the place of sajdah.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "نیت",
+          "titleEn": "Intention",
+          "pose": "niyyah",
+          "instructionUr": "دل میں ارادہ کریں کہ کون سی نماز پڑھ رہے ہیں۔ زبان سے کہنا ضروری نہیں۔",
+          "instructionEn": "Make the intention in your heart for the specific prayer.",
+          "duaIds": [
+            "niyyah"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "تکبیرِ تحریمہ",
+          "titleEn": "Opening Takbeer",
+          "pose": "takbeer",
+          "instructionUr": "دونوں ہاتھ کانوں تک اٹھائیں (انگوٹھے کانوں کی لو کے برابر، ہتھیلیاں قبلہ کی طرف) اور «اللہ اکبر» کہیں۔ عورتیں ہاتھ کندھوں تک اٹھائیں۔",
+          "instructionEn": "Raise both hands to the ears (women to shoulders) and say Allahu Akbar.",
+          "duaIds": [
+            "takbeer_tahrima"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "ہاتھ باندھ کر ثناء",
+          "titleEn": "Fold hands and recite Sana",
+          "pose": "qiyam",
+          "instructionUr": "مرد دایاں ہاتھ بائیں ہاتھ پر ناف کے نیچے باندھیں، عورتیں سینے پر رکھیں۔ پھر آہستہ ثناء پڑھیں۔",
+          "instructionEn": "Men fold right hand over left below the navel, women on the chest; recite Sana quietly.",
+          "duaIds": [
+            "sana"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "تعوّذ اور تسمیہ",
+          "titleEn": "Ta'awwuz and Bismillah",
+          "pose": "qiyam",
+          "instructionUr": "آہستہ «اعوذ باللہ» اور «بسم اللہ» پڑھیں۔ (جماعت میں مقتدی ثناء کے بعد خاموش رہے)",
+          "instructionEn": "Quietly recite Ta'awwuz and Bismillah (a follower in congregation stays silent after Sana).",
+          "duaIds": [
+            "taawwuz",
+            "tasmiya"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "سورۂ فاتحہ اور آمین",
+          "titleEn": "Surah al-Fatiha and Ameen",
+          "pose": "qiyam",
+          "instructionUr": "سورۂ فاتحہ پڑھیں اور آخر میں آہستہ «آمین» کہیں۔",
+          "instructionEn": "Recite al-Fatiha, then say Ameen quietly.",
+          "duaIds": [
+            "surah_fatiha",
+            "ameen"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "کوئی سورت ملائیں",
+          "titleEn": "Recite a Surah",
+          "pose": "qiyam",
+          "instructionUr": "فاتحہ کے بعد کوئی سورت یا کم از کم تین چھوٹی آیتیں پڑھیں، مثلاً سورۂ اخلاص، کوثر یا عصر۔",
+          "instructionEn": "Recite a surah after al-Fatiha, e.g. al-Ikhlas, al-Kawthar or al-Asr.",
+          "duaIds": [
+            "surah_ikhlas",
+            "surah_kausar",
+            "surah_asr"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "رکوع",
+          "titleEn": "Ruku (bowing)",
+          "pose": "ruku",
+          "instructionUr": "«اللہ اکبر» کہتے ہوئے رکوع میں جائیں۔ گھٹنوں کو ہاتھوں سے پکڑیں، کمر اور سر برابر سیدھے رکھیں اور تسبیح پڑھیں۔",
+          "instructionEn": "Say Allahu Akbar and bow, holding the knees, back and head level; recite the tasbeeh.",
+          "duaIds": [
+            "takbeer",
+            "ruku_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "قومہ",
+          "titleEn": "Qauma (standing up)",
+          "pose": "qauma",
+          "instructionUr": "«سمع اللہ لمن حمدہ» کہتے ہوئے سیدھے کھڑے ہو جائیں اور «ربنا لک الحمد» کہیں۔ ہاتھ چھوڑ کر رکھیں اور ذرا ٹھہریں۔",
+          "instructionEn": "Rise saying Sami'allahu liman hamidah, then Rabbana lakal hamd; pause standing with hands at sides.",
+          "duaIds": [
+            "tasmee",
+            "tahmeed"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "پہلا سجدہ",
+          "titleEn": "First Sajdah",
+          "pose": "sajdah",
+          "instructionUr": "«اللہ اکبر» کہتے ہوئے سجدے میں جائیں: پہلے گھٹنے، پھر ہاتھ، پھر ناک اور پیشانی زمین پر رکھیں۔ انگلیاں قبلہ رخ ہوں اور تسبیح پڑھیں۔",
+          "instructionEn": "Go into sajdah saying Allahu Akbar: knees, then hands, then nose and forehead; recite the tasbeeh.",
+          "duaIds": [
+            "takbeer",
+            "sajdah_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "جلسہ",
+          "titleEn": "Jalsa (sitting)",
+          "pose": "jalsa",
+          "instructionUr": "«اللہ اکبر» کہتے ہوئے اٹھ کر اطمینان سے بیٹھیں۔ ہاتھ رانوں پر ہوں۔ چاہیں تو «رب اغفر لی» پڑھیں۔",
+          "instructionEn": "Rise saying Allahu Akbar and sit calmly; optionally say Rabbighfir li.",
+          "duaIds": [
+            "takbeer",
+            "jalsa_dua"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دوسرا سجدہ",
+          "titleEn": "Second Sajdah",
+          "pose": "sajdah",
+          "instructionUr": "«اللہ اکبر» کہہ کر دوسرا سجدہ پہلے کی طرح کریں۔",
+          "instructionEn": "Say Allahu Akbar and make the second sajdah like the first.",
+          "duaIds": [
+            "takbeer",
+            "sajdah_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "دوسری رکعت کے لیے کھڑے ہوں",
+          "titleEn": "Stand for 2nd Rakat",
+          "pose": "qiyam",
+          "instructionUr": "«اللہ اکبر» کہتے ہوئے پنجوں کے بل سیدھے کھڑے ہوں اور ہاتھ باندھ لیں۔ اس رکعت میں ثناء اور تعوّذ نہیں پڑھتے۔",
+          "instructionEn": "Stand up saying Allahu Akbar and fold hands. Sana and Ta'awwuz are not repeated.",
+          "duaIds": [
+            "takbeer"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "بسم اللہ، فاتحہ اور سورت",
+          "titleEn": "Bismillah, Fatiha and Surah",
+          "pose": "qiyam",
+          "instructionUr": "بسم اللہ، سورۂ فاتحہ، آمین اور کوئی دوسری سورت پڑھیں۔",
+          "instructionEn": "Recite Bismillah, al-Fatiha, Ameen and another surah.",
+          "duaIds": [
+            "tasmiya",
+            "surah_fatiha",
+            "ameen",
+            "surah_kausar"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دوسری رکعت کا رکوع",
+          "titleEn": "Ruku of 2nd Rakat",
+          "pose": "ruku",
+          "instructionUr": "«اللہ اکبر» کہہ کر رکوع کریں اور تسبیح پڑھیں۔",
+          "instructionEn": "Say Allahu Akbar, bow and recite the tasbeeh.",
+          "duaIds": [
+            "takbeer",
+            "ruku_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "قومہ",
+          "titleEn": "Qauma",
+          "pose": "qauma",
+          "instructionUr": "«سمع اللہ لمن حمدہ» کہتے ہوئے کھڑے ہوں اور «ربنا لک الحمد» کہیں۔",
+          "instructionEn": "Rise with Sami'allahu liman hamidah and say Rabbana lakal hamd.",
+          "duaIds": [
+            "tasmee",
+            "tahmeed"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "پہلا سجدہ",
+          "titleEn": "First Sajdah",
+          "pose": "sajdah",
+          "instructionUr": "«اللہ اکبر» کہہ کر سجدہ کریں اور تسبیح پڑھیں۔",
+          "instructionEn": "Say Allahu Akbar, prostrate and recite the tasbeeh.",
+          "duaIds": [
+            "takbeer",
+            "sajdah_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "جلسہ",
+          "titleEn": "Jalsa",
+          "pose": "jalsa",
+          "instructionUr": "«اللہ اکبر» کہہ کر اطمینان سے بیٹھیں۔",
+          "instructionEn": "Say Allahu Akbar and sit calmly.",
+          "duaIds": [
+            "takbeer",
+            "jalsa_dua"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دوسرا سجدہ",
+          "titleEn": "Second Sajdah",
+          "pose": "sajdah",
+          "instructionUr": "«اللہ اکبر» کہہ کر دوسرا سجدہ کریں۔",
+          "instructionEn": "Say Allahu Akbar and make the second sajdah.",
+          "duaIds": [
+            "takbeer",
+            "sajdah_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "قعدہ اور تشہد",
+          "titleEn": "Qa'dah and Tashahhud",
+          "pose": "tashahhud",
+          "instructionUr": "«اللہ اکبر» کہہ کر بیٹھ جائیں۔ مرد بایاں پاؤں بچھا کر اس پر بیٹھیں اور دایاں پاؤں کھڑا رکھیں۔ التحیات پڑھیں اور «لا الٰہ» پر شہادت کی انگلی اٹھائیں، «الا اللہ» پر نیچے کر دیں۔",
+          "instructionEn": "Sit for Qa'dah and recite Tashahhud; raise the index finger at 'la ilaha' and lower it at 'illallah'.",
+          "duaIds": [
+            "takbeer",
+            "tashahhud"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "درود شریف",
+          "titleEn": "Durood Ibrahimi",
+          "pose": "jalsa",
+          "instructionUr": "آخری قعدہ میں التحیات کے بعد درودِ ابراہیمی پڑھیں۔",
+          "instructionEn": "In the final sitting, recite Durood Ibrahimi after Tashahhud.",
+          "duaIds": [
+            "durood_ibrahimi"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دعائے ماثورہ",
+          "titleEn": "Dua before Salam",
+          "pose": "jalsa",
+          "instructionUr": "درود کے بعد دعائے ماثورہ پڑھیں۔",
+          "instructionEn": "Then recite the Dua Ma'thura.",
+          "duaIds": [
+            "dua_masura"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دائیں طرف سلام",
+          "titleEn": "Salam to the right",
+          "pose": "salam_right",
+          "instructionUr": "دائیں طرف منہ پھیر کر «السلام علیکم ورحمۃ اللہ» کہیں۔",
+          "instructionEn": "Turn the face to the right saying As-salamu alaykum wa rahmatullah.",
+          "duaIds": [
+            "salam"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "بائیں طرف سلام",
+          "titleEn": "Salam to the left",
+          "pose": "salam_left",
+          "instructionUr": "پھر بائیں طرف منہ پھیر کر «السلام علیکم ورحمۃ اللہ» کہیں۔ نماز مکمل ہو گئی۔",
+          "instructionEn": "Then turn to the left with the same words. The prayer is complete.",
+          "duaIds": [
+            "salam"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "نماز کے بعد ذکر اور دعا",
+          "titleEn": "Dhikr and dua after Salah",
+          "pose": "dua",
+          "instructionUr": "تین بار «استغفر اللہ» اور «اللہم انت السلام…» پڑھیں، پھر ہاتھ اٹھا کر اپنی زبان میں دعا مانگیں۔",
+          "instructionEn": "Say Astaghfirullah three times and Allahumma antas-salam, then make dua.",
+          "duaIds": [
+            "after_salah_istighfar"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "تین یا چار رکعت والی نماز میں فرق",
+          "titleEn": "Difference in 3 or 4 Rakat prayers",
+          "pose": "tashahhud",
+          "instructionUr": "دوسری رکعت کے قعدہ (قعدۂ اولیٰ) میں صرف التحیات پڑھ کر «اللہ اکبر» کہتے ہوئے تیسری رکعت کے لیے کھڑے ہو جائیں۔ فرض کی تیسری اور چوتھی رکعت میں صرف بسم اللہ اور سورۂ فاتحہ پڑھیں، سنت، نفل اور وتر میں سورت بھی ملائیں۔ آخری رکعت کے بعد قعدۂ اخیرہ میں التحیات، درود اور دعا پڑھ کر سلام پھیریں۔",
+          "instructionEn": "In 3 or 4 rakat prayers, after Tashahhud in the first sitting stand up for the 3rd rakat. In fard, the 3rd/4th rakats have only al-Fatiha; in sunnah, nafl and witr add a surah. Finish with the final sitting.",
+          "duaIds": [
+            "tashahhud"
+          ],
+          "repeatUr": ""
+        }
+      ],
+      "notesUr": [
+        "نماز کی شرطیں (نماز سے باہر کے فرائض) سات ہیں: بدن کا پاک ہونا، کپڑوں کا پاک ہونا، جگہ کا پاک ہونا، ستر چھپانا، نماز کا وقت ہونا، قبلہ کی طرف منہ کرنا، اور نیت کرنا۔",
+        "نماز کے ارکان (نماز کے اندر کے فرائض) چھ ہیں: تکبیرِ تحریمہ، قیام، قراءت، رکوع، دونوں سجدے، اور قعدۂ اخیرہ (التحیات کی مقدار بیٹھنا)۔ کوئی فرض چھوٹ جائے تو نماز دوبارہ پڑھنی ہوگی۔",
+        "اہم واجبات: سورۂ فاتحہ پڑھنا، فرض کی پہلی دو رکعتوں میں سورت ملانا، ہر رکن اطمینان سے ادا کرنا، قعدۂ اولیٰ، التحیات پڑھنا، لفظ «السلام» سے نماز ختم کرنا، وتر میں دعائے قنوت۔ کوئی واجب بھول کر چھوٹ جائے تو آخر میں سجدۂ سہو کریں۔",
+        "حنفی مسلک میں جماعت کی نماز میں مقتدی ثناء کے بعد خاموش رہتا ہے؛ امام کے پیچھے فاتحہ اور سورت نہیں پڑھتا۔ (شافعی مسلک میں مقتدی بھی فاتحہ پڑھتا ہے)",
+        "عورتوں کی نماز میں فرق (حنفی): ہاتھ کندھوں تک اٹھائیں اور دوپٹے سے باہر نہ نکالیں؛ ہاتھ سینے پر رکھیں؛ رکوع میں تھوڑا جھکیں اور انگلیاں ملا کر رکھیں؛ سجدے میں سمٹ کر پیٹ رانوں سے اور بازو زمین سے ملا کر رکھیں؛ قعدہ میں دونوں پاؤں دائیں طرف نکال کر بائیں سرین پر بیٹھیں؛ قراءت ہمیشہ آہستہ کریں۔",
+        "وتر کی نماز (حنفی، واجب): تین رکعت ایک سلام کے ساتھ۔ تیسری رکعت میں فاتحہ اور سورت کے بعد «اللہ اکبر» کہہ کر کانوں تک ہاتھ اٹھائیں، پھر ہاتھ باندھ کر دعائے قنوت پڑھیں، پھر رکوع کریں۔ دعائے قنوت یاد نہ ہو تو «ربنا آتنا فی الدنیا حسنۃ…» یا تین بار «اللہم اغفر لی» پڑھ لیں۔",
+        "نماز توڑنے والی چیزیں: بات کرنا، کھانا پینا، بلا عذر قبلہ سے سینہ پھیرنا، آواز سے ہنسنا، عملِ کثیر (ایسا کام کہ دیکھنے والا سمجھے یہ نماز میں نہیں)، وضو ٹوٹ جانا، اور کسی فرض کا چھوٹ جانا۔",
+        "فجر، مغرب اور عشاء کی پہلی دو رکعتوں میں امام قراءت بلند آواز سے کرتا ہے، ظہر اور عصر میں آہستہ۔ اکیلا نمازی جہری نمازوں میں اختیار رکھتا ہے۔"
+      ],
+      "table": {
+        "headersUr": [
+          "نماز",
+          "سنت (پہلے)",
+          "فرض",
+          "سنت (بعد)",
+          "نفل",
+          "وتر"
+        ],
+        "rows": [
+          [
+            "فجر",
+            "۲ (مؤکدہ)",
+            "۲",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "ظہر",
+            "۴ (مؤکدہ)",
+            "۴",
+            "۲ (مؤکدہ)",
+            "۲",
+            "—"
+          ],
+          [
+            "عصر",
+            "۴ (غیر مؤکدہ)",
+            "۴",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "مغرب",
+            "—",
+            "۳",
+            "۲ (مؤکدہ)",
+            "۲",
+            "—"
+          ],
+          [
+            "عشاء",
+            "۴ (غیر مؤکدہ)",
+            "۴",
+            "۲ (مؤکدہ)",
+            "۲ + ۲ (وتر کے بعد)",
+            "۳ (واجب)"
+          ],
+          [
+            "جمعہ",
+            "۴ (مؤکدہ)",
+            "۲",
+            "۴ + ۲ (مؤکدہ)",
+            "۲",
+            "—"
+          ]
+        ]
+      },
+      "source": "Sahih al-Bukhari 757 (hadith of the man who prayed badly), 828, 831, 834; Sahih Muslim 390, 402, 498, 772; Sunan Abi Dawud 775; Jami at-Tirmidhi 243; Nur al-Idah (Kitab al-Salah); Bahishti Zewar (Hissa 2); Darul Ifta Deoband and Banuri Town fatawa on women's salah"
+    },
+    {
+      "id": "namaz_janaza",
+      "order": 4,
+      "titleUr": "نمازِ جنازہ کا طریقہ",
+      "titleEn": "How to pray Salat al-Janaza",
+      "subtitleUr": "چار تکبیروں والی نماز — حنفی طریقہ",
+      "introUr": "نمازِ جنازہ میت کے لیے دعا ہے اور فرضِ کفایہ ہے۔ اس میں رکوع اور سجدہ نہیں، صرف کھڑے ہو کر چار تکبیریں کہی جاتی ہیں۔ امام میت کے سینے کے سامنے کھڑا ہوتا ہے۔",
+      "steps": [
+        {
+          "titleUr": "صف میں کھڑے ہوں",
+          "titleEn": "Stand in rows",
+          "pose": "stand",
+          "instructionUr": "وضو کر کے قبلہ رخ صف میں کھڑے ہوں۔ صفوں کی تعداد طاق (۳، ۵، ۷) رکھنا مستحب ہے۔",
+          "instructionEn": "With wudu, stand in rows facing the Qibla; an odd number of rows is recommended.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "نیت",
+          "titleEn": "Intention",
+          "pose": "niyyah",
+          "instructionUr": "دل میں نمازِ جنازہ کی نیت کریں۔",
+          "instructionEn": "Make the intention in your heart for the funeral prayer.",
+          "duaIds": [
+            "janaza_niyyah"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "پہلی تکبیر",
+          "titleEn": "First Takbeer",
+          "pose": "takbeer",
+          "instructionUr": "کانوں تک ہاتھ اٹھا کر «اللہ اکبر» کہیں۔ امام بلند آواز سے اور مقتدی آہستہ تکبیر کہیں۔",
+          "instructionEn": "Raise hands to the ears and say Allahu Akbar (imam aloud, followers quietly).",
+          "duaIds": [
+            "takbeer_tahrima"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "ثناء",
+          "titleEn": "Sana",
+          "pose": "qiyam",
+          "instructionUr": "ہاتھ ناف کے نیچے باندھ کر آہستہ ثناء پڑھیں۔",
+          "instructionEn": "Fold hands and quietly recite the Janaza Sana.",
+          "duaIds": [
+            "janaza_sana"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دوسری تکبیر اور درود",
+          "titleEn": "Second Takbeer and Durood",
+          "pose": "qiyam",
+          "instructionUr": "ہاتھ اٹھائے بغیر «اللہ اکبر» کہیں اور درودِ ابراہیمی پڑھیں۔",
+          "instructionEn": "Say Allahu Akbar without raising the hands and recite Durood Ibrahimi.",
+          "duaIds": [
+            "takbeer",
+            "durood_ibrahimi"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "تیسری تکبیر اور میت کے لیے دعا",
+          "titleEn": "Third Takbeer and dua for the deceased",
+          "pose": "qiyam",
+          "instructionUr": "ہاتھ اٹھائے بغیر «اللہ اکبر» کہیں اور دعا پڑھیں: میت بالغ ہو تو پہلی دعا، نابالغ لڑکا ہو تو دوسری، نابالغ لڑکی ہو تو تیسری۔",
+          "instructionEn": "Say Allahu Akbar without raising the hands and recite the dua: adult, boy or girl.",
+          "duaIds": [
+            "takbeer",
+            "janaza_dua_adult",
+            "janaza_dua_boy",
+            "janaza_dua_girl"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "چوتھی تکبیر",
+          "titleEn": "Fourth Takbeer",
+          "pose": "qiyam",
+          "instructionUr": "ہاتھ اٹھائے بغیر «اللہ اکبر» کہیں۔ اس کے بعد کچھ نہیں پڑھنا۔",
+          "instructionEn": "Say Allahu Akbar without raising the hands; nothing is recited after it.",
+          "duaIds": [
+            "takbeer"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دائیں طرف سلام",
+          "titleEn": "Salam to the right",
+          "pose": "salam_right_stand",
+          "instructionUr": "دائیں طرف منہ پھیر کر سلام کہیں۔",
+          "instructionEn": "Turn to the right and say the salam.",
+          "duaIds": [
+            "salam"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "بائیں طرف سلام",
+          "titleEn": "Salam to the left",
+          "pose": "salam_left_stand",
+          "instructionUr": "بائیں طرف منہ پھیر کر سلام کہیں۔ نمازِ جنازہ مکمل ہو گئی۔",
+          "instructionEn": "Turn to the left and say the salam. The Janaza prayer is complete.",
+          "duaIds": [
+            "salam"
+          ],
+          "repeatUr": ""
+        }
+      ],
+      "notesUr": [
+        "نمازِ جنازہ فرضِ کفایہ ہے: کچھ لوگ ادا کر لیں تو سب کی طرف سے ادا ہو جاتی ہے، کوئی بھی نہ پڑھے تو سب گنہگار ہوں گے۔",
+        "نمازِ جنازہ میں دو فرض ہیں: چار تکبیریں کہنا اور کھڑے ہو کر پڑھنا۔ اس میں رکوع، سجدہ، قعدہ، اذان اور اقامت نہیں۔",
+        "حنفی مسلک میں ہاتھ صرف پہلی تکبیر پر اٹھائے جاتے ہیں، باقی تین تکبیروں پر نہیں۔ (شافعی اور حنبلی ہر تکبیر پر ہاتھ اٹھاتے ہیں اور پہلی تکبیر کے بعد سورۂ فاتحہ پڑھتے ہیں)",
+        "چوتھی تکبیر کے بعد ہاتھ سلام تک باندھے رکھیں یا چھوڑ دیں — حنفی علماء کے ہاں دونوں صورتیں منقول ہیں؛ اپنے علاقے کے امام کے طریقے پر عمل کریں۔",
+        "اگر کسی کو میت کی دعا یاد نہ ہو تو تیسری تکبیر کے بعد کوئی بھی مغفرت کی دعا پڑھ لے، مثلاً «اللہم اغفر للمؤمنین والمؤمنات»، یا جو یاد ہو؛ کچھ بھی یاد نہ ہو تو خاموش کھڑا رہے، نماز ہو جائے گی۔ البتہ دعا یاد کرنے کی کوشش کرنی چاہیے۔",
+        "جس کی کچھ تکبیریں چھوٹ گئیں (مسبوق) وہ امام کی اگلی تکبیر کا انتظار کر کے شامل ہو، اور امام کے سلام کے بعد جنازہ اٹھائے جانے سے پہلے باقی تکبیریں جلدی سے کہہ کر سلام پھیر دے۔",
+        "ثناء میں «وجل ثناؤک» کا اضافہ بعض حنفی کتب (در مختار) میں جنازہ کے لیے مذکور ہے؛ علامہ شامی نے نہ پڑھنا بہتر کہا ہے۔ دونوں صورتوں میں نماز درست ہے۔",
+        "نابالغ بچے کے لیے بالغ والی دعا کی جگہ بچوں والی دعا پڑھی جاتی ہے۔ جو بچہ زندہ پیدا ہو کر فوت ہوا اس کی نمازِ جنازہ پڑھی جائے گی۔"
+      ],
+      "table": null,
+      "source": "Sahih al-Bukhari 1245, 1333, 1335 (ta'liq of al-Hasan); Sahih Muslim 951, 963; Jami at-Tirmidhi 1024; Sunan Abi Dawud 3201, 3166 (three rows); al-Hidayah; al-Durr al-Mukhtar with Radd al-Muhtar 1/488; Nur al-Idah (Bab al-Jana'iz); Bahishti Zewar; islamqa.org (Hanafi) on 'wa jalla thana'uka' and child's janaza dua"
+    },
+    {
+      "id": "eid_namaz",
+      "order": 5,
+      "titleUr": "نمازِ عید کا طریقہ",
+      "titleEn": "How to pray Eid Salah",
+      "subtitleUr": "دو رکعت، چھ زائد تکبیروں کے ساتھ — حنفی طریقہ",
+      "introUr": "عید الفطر اور عید الاضحیٰ کی نماز دو رکعت ہے جو جماعت کے ساتھ پڑھی جاتی ہے۔ اس میں عام نماز سے چھ تکبیریں زیادہ ہوتی ہیں: تین پہلی رکعت میں اور تین دوسری رکعت میں۔ اس کے لیے اذان اور اقامت نہیں۔",
+      "steps": [
+        {
+          "titleUr": "نیت",
+          "titleEn": "Intention",
+          "pose": "niyyah",
+          "instructionUr": "دل میں دو رکعت نمازِ عید واجب، چھ زائد تکبیروں کے ساتھ، امام کے پیچھے پڑھنے کی نیت کریں۔",
+          "instructionEn": "Intend two wajib rakats of Eid with six extra takbeers behind the imam.",
+          "duaIds": [
+            "eid_niyyah"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "تکبیرِ تحریمہ",
+          "titleEn": "Opening Takbeer",
+          "pose": "takbeer",
+          "instructionUr": "کانوں تک ہاتھ اٹھا کر «اللہ اکبر» کہیں اور ہاتھ باندھ لیں۔",
+          "instructionEn": "Raise hands to the ears, say Allahu Akbar and fold the hands.",
+          "duaIds": [
+            "takbeer_tahrima"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "ثناء",
+          "titleEn": "Sana",
+          "pose": "qiyam",
+          "instructionUr": "ہاتھ باندھ کر آہستہ ثناء پڑھیں۔",
+          "instructionEn": "Recite Sana quietly with hands folded.",
+          "duaIds": [
+            "sana"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "پہلی زائد تکبیر",
+          "titleEn": "1st extra Takbeer",
+          "pose": "takbeer",
+          "instructionUr": "امام کے ساتھ کانوں تک ہاتھ اٹھا کر «اللہ اکبر» کہیں۔",
+          "instructionEn": "With the imam, raise the hands to the ears saying Allahu Akbar.",
+          "duaIds": [
+            "takbeer"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "ہاتھ چھوڑ دیں",
+          "titleEn": "Drop the hands",
+          "pose": "stand",
+          "instructionUr": "ہاتھ نیچے چھوڑ دیں۔ ہر تکبیر کے بعد تقریباً تین بار «سبحان اللہ» کہنے جتنا ٹھہرتے ہیں۔",
+          "instructionEn": "Let the hands hang at the sides; pause about three tasbeehs between takbeers.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دوسری زائد تکبیر",
+          "titleEn": "2nd extra Takbeer",
+          "pose": "takbeer",
+          "instructionUr": "پھر کانوں تک ہاتھ اٹھا کر «اللہ اکبر» کہیں۔",
+          "instructionEn": "Again raise the hands saying Allahu Akbar.",
+          "duaIds": [
+            "takbeer"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "ہاتھ چھوڑ دیں",
+          "titleEn": "Drop the hands",
+          "pose": "stand",
+          "instructionUr": "ہاتھ دوبارہ نیچے چھوڑ دیں۔",
+          "instructionEn": "Let the hands hang again.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "تیسری زائد تکبیر اور ہاتھ باندھیں",
+          "titleEn": "3rd extra Takbeer, fold hands",
+          "pose": "takbeer",
+          "instructionUr": "تیسری بار ہاتھ اٹھا کر «اللہ اکبر» کہیں اور اس بار ہاتھ باندھ لیں۔",
+          "instructionEn": "Raise the hands a third time saying Allahu Akbar, then fold them.",
+          "duaIds": [
+            "takbeer"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "قراءت (امام پڑھے گا)",
+          "titleEn": "Recitation (by imam)",
+          "pose": "qiyam",
+          "instructionUr": "امام تعوّذ، بسم اللہ، سورۂ فاتحہ اور کوئی سورت بلند آواز سے پڑھے گا۔ مقتدی خاموشی سے سنیں۔",
+          "instructionEn": "The imam recites al-Fatiha and a surah aloud; followers listen silently.",
+          "duaIds": [
+            "taawwuz",
+            "tasmiya",
+            "surah_fatiha",
+            "ameen"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "رکوع",
+          "titleEn": "Ruku",
+          "pose": "ruku",
+          "instructionUr": "«اللہ اکبر» کہہ کر رکوع کریں اور تسبیح پڑھیں۔",
+          "instructionEn": "Say Allahu Akbar, bow and recite the tasbeeh.",
+          "duaIds": [
+            "takbeer",
+            "ruku_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "قومہ",
+          "titleEn": "Qauma",
+          "pose": "qauma",
+          "instructionUr": "رکوع سے سیدھے کھڑے ہوں اور «ربنا لک الحمد» کہیں۔",
+          "instructionEn": "Rise from ruku and say Rabbana lakal hamd.",
+          "duaIds": [
+            "tasmee",
+            "tahmeed"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "پہلا سجدہ",
+          "titleEn": "First Sajdah",
+          "pose": "sajdah",
+          "instructionUr": "«اللہ اکبر» کہہ کر سجدہ کریں۔",
+          "instructionEn": "Say Allahu Akbar and prostrate.",
+          "duaIds": [
+            "takbeer",
+            "sajdah_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "جلسہ",
+          "titleEn": "Jalsa",
+          "pose": "jalsa",
+          "instructionUr": "«اللہ اکبر» کہہ کر اطمینان سے بیٹھیں۔",
+          "instructionEn": "Say Allahu Akbar and sit calmly.",
+          "duaIds": [
+            "takbeer"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دوسرا سجدہ",
+          "titleEn": "Second Sajdah",
+          "pose": "sajdah",
+          "instructionUr": "«اللہ اکبر» کہہ کر دوسرا سجدہ کریں۔",
+          "instructionEn": "Say Allahu Akbar and make the second sajdah.",
+          "duaIds": [
+            "takbeer",
+            "sajdah_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "دوسری رکعت — پہلے قراءت",
+          "titleEn": "2nd Rakat – recitation first",
+          "pose": "qiyam",
+          "instructionUr": "«اللہ اکبر» کہہ کر کھڑے ہوں اور ہاتھ باندھیں۔ امام پہلے فاتحہ اور سورت پڑھے گا، مقتدی خاموش رہیں۔",
+          "instructionEn": "Stand and fold hands; the imam recites al-Fatiha and a surah first.",
+          "duaIds": [
+            "takbeer",
+            "tasmiya",
+            "surah_fatiha",
+            "ameen"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "پہلی زائد تکبیر",
+          "titleEn": "1st extra Takbeer",
+          "pose": "takbeer",
+          "instructionUr": "قراءت کے بعد کانوں تک ہاتھ اٹھا کر «اللہ اکبر» کہیں۔",
+          "instructionEn": "After the recitation, raise the hands saying Allahu Akbar.",
+          "duaIds": [
+            "takbeer"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "ہاتھ چھوڑ دیں",
+          "titleEn": "Drop the hands",
+          "pose": "stand",
+          "instructionUr": "ہاتھ نیچے چھوڑ دیں۔",
+          "instructionEn": "Let the hands hang.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دوسری زائد تکبیر",
+          "titleEn": "2nd extra Takbeer",
+          "pose": "takbeer",
+          "instructionUr": "ہاتھ اٹھا کر «اللہ اکبر» کہیں۔",
+          "instructionEn": "Raise the hands saying Allahu Akbar.",
+          "duaIds": [
+            "takbeer"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "ہاتھ چھوڑ دیں",
+          "titleEn": "Drop the hands",
+          "pose": "stand",
+          "instructionUr": "ہاتھ نیچے چھوڑ دیں۔",
+          "instructionEn": "Let the hands hang.",
+          "duaIds": [],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "تیسری زائد تکبیر",
+          "titleEn": "3rd extra Takbeer",
+          "pose": "takbeer",
+          "instructionUr": "ہاتھ اٹھا کر «اللہ اکبر» کہیں اور ہاتھ چھوڑ دیں۔",
+          "instructionEn": "Raise the hands saying Allahu Akbar and let them hang.",
+          "duaIds": [
+            "takbeer"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "چوتھی تکبیر پر رکوع",
+          "titleEn": "4th Takbeer – go to Ruku",
+          "pose": "ruku",
+          "instructionUr": "چوتھی تکبیر ہاتھ اٹھائے بغیر کہتے ہوئے سیدھے رکوع میں چلے جائیں اور تسبیح پڑھیں۔",
+          "instructionEn": "With the fourth takbeer, without raising the hands, go directly into ruku.",
+          "duaIds": [
+            "takbeer",
+            "ruku_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "قومہ",
+          "titleEn": "Qauma",
+          "pose": "qauma",
+          "instructionUr": "رکوع سے کھڑے ہو کر «ربنا لک الحمد» کہیں۔",
+          "instructionEn": "Rise and say Rabbana lakal hamd.",
+          "duaIds": [
+            "tasmee",
+            "tahmeed"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "پہلا سجدہ",
+          "titleEn": "First Sajdah",
+          "pose": "sajdah",
+          "instructionUr": "«اللہ اکبر» کہہ کر سجدہ کریں۔",
+          "instructionEn": "Prostrate saying Allahu Akbar.",
+          "duaIds": [
+            "takbeer",
+            "sajdah_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "جلسہ",
+          "titleEn": "Jalsa",
+          "pose": "jalsa",
+          "instructionUr": "«اللہ اکبر» کہہ کر بیٹھیں۔",
+          "instructionEn": "Sit saying Allahu Akbar.",
+          "duaIds": [
+            "takbeer"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دوسرا سجدہ",
+          "titleEn": "Second Sajdah",
+          "pose": "sajdah",
+          "instructionUr": "«اللہ اکبر» کہہ کر دوسرا سجدہ کریں۔",
+          "instructionEn": "Make the second sajdah.",
+          "duaIds": [
+            "takbeer",
+            "sajdah_tasbeeh"
+          ],
+          "repeatUr": "تسبیح ۳ بار"
+        },
+        {
+          "titleUr": "قعدہ اور تشہد",
+          "titleEn": "Qa'dah and Tashahhud",
+          "pose": "tashahhud",
+          "instructionUr": "بیٹھ کر التحیات پڑھیں۔",
+          "instructionEn": "Sit and recite Tashahhud.",
+          "duaIds": [
+            "takbeer",
+            "tashahhud"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "درود اور دعا",
+          "titleEn": "Durood and dua",
+          "pose": "jalsa",
+          "instructionUr": "درودِ ابراہیمی اور دعائے ماثورہ پڑھیں۔",
+          "instructionEn": "Recite Durood Ibrahimi and the Dua Ma'thura.",
+          "duaIds": [
+            "durood_ibrahimi",
+            "dua_masura"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "دائیں طرف سلام",
+          "titleEn": "Salam to the right",
+          "pose": "salam_right",
+          "instructionUr": "دائیں طرف سلام پھیریں۔",
+          "instructionEn": "Give salam to the right.",
+          "duaIds": [
+            "salam"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "بائیں طرف سلام",
+          "titleEn": "Salam to the left",
+          "pose": "salam_left",
+          "instructionUr": "بائیں طرف سلام پھیریں۔",
+          "instructionEn": "Give salam to the left.",
+          "duaIds": [
+            "salam"
+          ],
+          "repeatUr": ""
+        },
+        {
+          "titleUr": "خطبہ سنیں",
+          "titleEn": "Listen to the Khutbah",
+          "pose": "jalsa",
+          "instructionUr": "نماز کے بعد امام خطبہ دیتا ہے۔ خطبہ سننا سنت ہے؛ خاموشی سے بیٹھ کر سنیں، پھر دعا کریں۔",
+          "instructionEn": "After the prayer the imam gives the khutbah; listening to it is sunnah.",
+          "duaIds": [],
+          "repeatUr": ""
+        }
+      ],
+      "notesUr": [
+        "حنفی مسلک میں نمازِ عید ہر اس شخص پر واجب ہے جس پر جمعہ فرض ہے۔ اس کا وقت سورج اچھی طرح نکلنے (تقریباً اشراق) سے زوال سے پہلے تک ہے۔",
+        "عید کے دن کی سنتیں: غسل کرنا، مسواک کرنا، اپنے پاس موجود سب سے اچھے (نئے یا دھلے ہوئے) کپڑے پہننا، خوشبو لگانا، صبح جلدی اٹھنا، عیدگاہ جلدی جانا، ایک راستے سے جانا اور دوسرے سے واپس آنا، اور ہو سکے تو پیدل جانا۔",
+        "عید الفطر: نماز سے پہلے کوئی میٹھی چیز کھانا (طاق عدد میں کھجوریں سنت ہیں)، راستے میں آہستہ تکبیر کہنا، اور صدقۂ فطر نماز سے پہلے ادا کرنا۔",
+        "عید الاضحیٰ: نماز سے پہلے کچھ نہ کھانا اور نماز کے بعد ہو سکے تو قربانی کے گوشت سے کھانا مستحب ہے، راستے میں بلند آواز سے تکبیر کہنا، اور نماز کے بعد قربانی کرنا۔ عید الاضحیٰ کی نماز جلدی پڑھنا مستحب ہے۔",
+        "تکبیرِ تشریق: ۹ ذوالحجہ کی فجر سے ۱۳ ذوالحجہ کی عصر تک ہر فرض نماز کے بعد ایک بار تکبیر کہنا واجب ہے؛ مرد بلند آواز سے اور عورتیں آہستہ۔",
+        "اگر کوئی زائد تکبیروں کے بعد جماعت میں شامل ہو تو تکبیرِ تحریمہ کے بعد اپنی تین زائد تکبیریں خود کہہ لے۔ رکوع میں ملے تو رکوع ہی میں تکبیریں کہہ لے (ہاتھ اٹھائے بغیر)۔",
+        "اگر امام زائد تکبیریں بھول جائے تو اصل حکم سجدۂ سہو ہے، لیکن عید کے بڑے مجمع میں فتنہ اور گڑبڑ کے خوف سے فقہاء نے سجدۂ سہو نہ کرنے کی گنجائش دی ہے۔",
+        "دوسرے مسالک میں زائد تکبیروں کی تعداد مختلف ہے (مثلاً شافعی: پہلی رکعت میں سات، دوسری میں پانچ)؛ یہاں حنفی طریقہ (کل چھ زائد تکبیریں) بیان کیا گیا ہے۔"
+      ],
+      "table": null,
+      "source": "Sahih al-Bukhari 953 (eating dates before Eid al-Fitr), 956, 986 (different route); Jami at-Tirmidhi 542; Sunan Abi Dawud 1153 (four takbeers like janaza, Abu Musa and Hudhayfah); Musannaf Ibn Abi Shaybah (Ibn Mas'ud's practice of takbeers and takbeer wording); al-Hidayah (Bab al-Idayn); Nur al-Idah; Bahishti Zewar"
+    }
+  ]
+}
